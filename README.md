@@ -15,6 +15,7 @@
   <img src="https://img.shields.io/badge/iOS-Скоро-475569?style=flat-square&logo=apple" alt="iOS Soon" />
   <img src="https://img.shields.io/badge/macOS-Скоро-475569?style=flat-square&logo=apple" alt="macOS Soon" />
   <a href="https://t.me/SpaceraySupport"><img src="https://img.shields.io/badge/Telegram-Поддержка-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases"><img src="https://img.shields.io/github/downloads/Spaceray-VPN-Client/spaceray-vpn-client/total?style=flat-square&label=Downloads&color=f97316" alt="Downloads" /></a>
 </p>
 
 ## Downloads
@@ -42,6 +43,23 @@
 Поскольку установщик пока не подписан платным EV-сертификатом, Windows Defender SmartScreen при первом запуске может показать окно защиты. Нажмите **«Подробнее» → «Выполнить в любом случае»**. Проверить целостность файла всегда можно по `SHA256SUMS.txt` из релиза.
 
 </details>
+
+---
+
+## Preview
+
+<table>
+  <tr>
+    <td><img src="./assets/preview-windows.jpg" alt="Spaceray Windows" /></td>
+    <td width="220"><img src="./assets/preview-android.jpg" alt="Spaceray Android" /></td>
+  </tr>
+</table>
+
+## Как подключиться
+
+1. Скачайте и установите клиент для **Windows** или **Android**.
+2. Вставьте ссылку вашей подписки при первом запуске или в настройках.
+3. Выберите «Автовыбор локации» или нужную страну и нажмите подключение.
 
 ---
 

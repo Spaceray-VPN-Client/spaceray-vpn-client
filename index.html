@@ -263,7 +263,7 @@
       color: var(--muted);
     }
 
-    .changelog-box, .faq-box {
+    .changelog-box, .faq-box, .steps-box {
       margin-bottom: 14px;
       border-radius: 14px;
       background: rgba(13, 20, 34, 0.68);
@@ -271,6 +271,58 @@
       padding: 12px 15px;
       font-size: 12px;
       color: var(--muted);
+    }
+
+    .previews {
+      display: grid;
+      grid-template-columns: 1.55fr 0.72fr;
+      gap: 14px;
+      margin-bottom: 18px;
+      align-items: stretch;
+    }
+
+    @media (max-width: 720px) {
+      .previews { grid-template-columns: 1fr; }
+    }
+
+    .preview-card {
+      background: rgba(13, 20, 34, 0.78);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .preview-card span {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 0 4px;
+    }
+
+    .preview-card img {
+      width: 100%;
+      height: 290px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 10px;
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      display: block;
+    }
+
+    .preview-card.android img {
+      object-fit: contain;
+      background: #070b14;
+    }
+
+    .steps-box ol {
+      padding-left: 18px;
+      display: grid;
+      gap: 4px;
+      color: #cbd5e1;
+      font-size: 12px;
     }
 
     .changelog-title {
@@ -407,6 +459,7 @@
             <a id="winPortableLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.0/Spaceray-1.0.0-win-x64.zip" target="_blank" rel="noreferrer">
               Portable (.zip) <span id="winZipSize"></span>
             </a>
+            <span id="winDownloadsCount" style="color:var(--muted)"></span>
             <a id="winShaLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.0/SHA256SUMS.txt" target="_blank" rel="noreferrer">SHA-256</a>
           </div>
         </article>
@@ -427,6 +480,7 @@
 
           <div class="sub-links">
             <span>Universal APK</span>
+            <span id="andDownloadsCount" style="color:var(--muted)"></span>
             <a id="andShaLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.0/SHA256SUMS.txt" target="_blank" rel="noreferrer">SHA-256</a>
           </div>
         </article>
@@ -436,6 +490,26 @@
         <span class="soon-pill" data-i18n="iosSoon">iOS — Скоро</span>
         <span class="soon-pill" data-i18n="macSoon">macOS — Скоро</span>
       </div>
+
+      <section class="previews">
+        <div class="preview-card">
+          <span>Windows</span>
+          <img src="./assets/preview-windows.jpg" alt="Spaceray Windows" />
+        </div>
+        <div class="preview-card android">
+          <span>Android</span>
+          <img src="./assets/preview-android.jpg" alt="Spaceray Android" />
+        </div>
+      </section>
+
+      <section class="steps-box">
+        <div class="changelog-title" data-i18n="howTitle">Как подключиться</div>
+        <ol>
+          <li data-i18n="step1">Скачайте и установите приложение для Windows или Android.</li>
+          <li data-i18n="step2">Вставьте ссылку вашей подписки при первом запуске или в настройках.</li>
+          <li data-i18n="step3">Выберите «Автовыбор локации» или нужную страну и нажмите подключение.</li>
+        </ol>
+      </section>
 
       <section id="changelogSection" class="changelog-box" style="display:none">
         <div class="changelog-title" data-i18n="changelogTitle">Что нового</div>
@@ -507,7 +581,9 @@
         andVersionBadge: document.getElementById('andVersionBadge'),
         winSize: document.getElementById('winSize'),
         winZipSize: document.getElementById('winZipSize'),
+        winDownloadsCount: document.getElementById('winDownloadsCount'),
         andSize: document.getElementById('andSize'),
+        andDownloadsCount: document.getElementById('andDownloadsCount'),
         changelogSection: document.getElementById('changelogSection'),
         winChangelogItem: document.getElementById('winChangelogItem'),
         winChangelogHead: document.getElementById('winChangelogHead'),
@@ -558,6 +634,8 @@
             els.winVersionBadge.textContent = wv;
             els.winDownloadBtn.href = winRel.asset.browser_download_url;
             els.winSize.textContent = formatMb(winRel.asset.size);
+            var wTotal = (winRel.asset.download_count || 0) + (winRel.zip ? (winRel.zip.download_count || 0) : 0);
+            if (wTotal > 0) els.winDownloadsCount.textContent = wTotal + (cur === 'ru' ? ' скач.' : ' dl');
             if (winRel.zip) {
               els.winPortableLink.href = winRel.zip.browser_download_url;
               els.winZipSize.textContent = formatMb(winRel.zip.size);
@@ -583,6 +661,8 @@
             els.andVersionBadge.textContent = av;
             els.andDownloadBtn.href = andRel.asset.browser_download_url;
             els.andSize.textContent = formatMb(andRel.asset.size);
+            var aTotal = andRel.asset.download_count || 0;
+            if (aTotal > 0) els.andDownloadsCount.textContent = aTotal + (cur === 'ru' ? ' скач.' : ' dl');
             if (andRel.sha) {
               els.andShaLink.href = andRel.sha.browser_download_url;
               els.andShaLink.style.display = '';
@@ -611,6 +691,10 @@
           downloadAnd: 'Последняя версия для Android',
           iosSoon: 'iOS — Скоро',
           macSoon: 'macOS — Скоро',
+          howTitle: 'Как подключиться',
+          step1: 'Скачайте и установите приложение для Windows или Android.',
+          step2: 'Вставьте ссылку вашей подписки при первом запуске или в настройках.',
+          step3: 'Выберите «Автовыбор локации» или нужную страну и нажмите подключение.',
           changelogTitle: 'Что нового',
           smartScreenTitle: 'Если Windows SmartScreen показывает предупреждение при запуске',
           smartScreenBody: 'Пока установщик не подписан платным EV-сертификатом, Windows Defender SmartScreen может выдать предупреждение. Нажмите «Подробнее» → «Выполнить в любом случае». Сверить контрольную сумму файла можно по SHA256SUMS.txt в релизе.',
@@ -628,6 +712,10 @@
           downloadAnd: 'Latest for Android',
           iosSoon: 'iOS — Coming Soon',
           macSoon: 'macOS — Coming Soon',
+          howTitle: 'How to connect',
+          step1: 'Download and install the app for Windows or Android.',
+          step2: 'Paste your subscription link on first launch or in Settings.',
+          step3: 'Select Auto Location or any server and connect.',
           changelogTitle: 'Changelog',
           smartScreenTitle: 'Windows SmartScreen warning on first launch',
           smartScreenBody: 'Because the installer is not yet signed with a paid EV code-signing certificate, Windows Defender SmartScreen may show a warning. Click "More info" → "Run anyway". You can verify integrity via SHA256SUMS.txt in the release.',
