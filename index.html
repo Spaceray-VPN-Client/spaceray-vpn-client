@@ -525,6 +525,29 @@
         </div>
       </section>
 
+      <section class="steps-box">
+        <div class="changelog-title" data-i18n="reqTitle">Системные требования и поддержка форматов</div>
+        <ol style="list-style:none;padding-left:0">
+          <li data-i18n="reqWin">• Windows: Windows 10 / 11 (x64), права администратора для режима TUN</li>
+          <li data-i18n="reqAnd">• Android: Android 8.0 и выше</li>
+          <li data-i18n="reqProto">• Форматы и протоколы: ссылки подписок, JSON-подписки с балансировщиками, VLESS (Reality, XHTTP, WS, gRPC), VMess, Trojan, Clash</li>
+        </ol>
+      </section>
+
+      <details class="faq-box">
+        <summary data-i18n="faqProxyTitle">В чём разница между режимами Proxy и TUN на Windows?</summary>
+        <p data-i18n="faqProxyBody">
+          Proxy подходит для браузеров и выбранных приложений, а TUN (Wintun) направляет через туннель весь сетевой трафик компьютера, включая игры и программы без поддержки системного прокси.
+        </p>
+      </details>
+
+      <details class="faq-box">
+        <summary data-i18n="faqRepairTitle">Что делать, если после сбоя не открываются сайты или где взять подписку?</summary>
+        <p data-i18n="faqRepairBody">
+          Откройте «Настройки → Восстановить настройки Windows» — это сбросит зависший системный прокси, маршруты и кэш DNS. Ссылку подписки можно получить через поддержку в Telegram.
+        </p>
+      </details>
+
       <details class="faq-box">
         <summary data-i18n="smartScreenTitle">Если Windows SmartScreen показывает предупреждение при запуске</summary>
         <p data-i18n="smartScreenBody">
@@ -695,6 +718,14 @@
           step1: 'Скачайте и установите приложение для Windows или Android.',
           step2: 'Вставьте ссылку вашей подписки при первом запуске или в настройках.',
           step3: 'Выберите «Автовыбор локации» или нужную страну и нажмите подключение.',
+          reqTitle: 'Системные требования и поддержка форматов',
+          reqWin: '• Windows: Windows 10 / 11 (x64), права администратора для режима TUN',
+          reqAnd: '• Android: Android 8.0 и выше',
+          reqProto: '• Форматы и протоколы: ссылки подписок, JSON-подписки с балансировщиками, VLESS (Reality, XHTTP, WS, gRPC), VMess, Trojan, Clash',
+          faqProxyTitle: 'В чём разница между режимами Proxy и TUN на Windows?',
+          faqProxyBody: 'Proxy подходит для браузеров и выбранных приложений, а TUN (Wintun) направляет через туннель весь сетевой трафик компьютера, включая игры и программы без поддержки системного прокси.',
+          faqRepairTitle: 'Что делать, если после сбоя не открываются сайты или где взять подписку?',
+          faqRepairBody: 'Откройте «Настройки → Восстановить настройки Windows» — это сбросит зависший системный прокси, маршруты и кэш DNS. Ссылку подписки можно получить через поддержку в Telegram.',
           changelogTitle: 'Что нового',
           smartScreenTitle: 'Если Windows SmartScreen показывает предупреждение при запуске',
           smartScreenBody: 'Пока установщик не подписан платным EV-сертификатом, Windows Defender SmartScreen может выдать предупреждение. Нажмите «Подробнее» → «Выполнить в любом случае». Сверить контрольную сумму файла можно по SHA256SUMS.txt в релизе.',
@@ -716,6 +747,14 @@
           step1: 'Download and install the app for Windows or Android.',
           step2: 'Paste your subscription link on first launch or in Settings.',
           step3: 'Select Auto Location or any server and connect.',
+          reqTitle: 'System Requirements & Supported Formats',
+          reqWin: '• Windows: Windows 10 / 11 (x64), administrator privileges for TUN mode',
+          reqAnd: '• Android: Android 8.0 and higher',
+          reqProto: '• Formats & protocols: subscription links, native JSON subscriptions with balancers, VLESS (Reality, XHTTP, WS, gRPC), VMess, Trojan, Clash',
+          faqProxyTitle: 'What is the difference between Proxy and TUN modes on Windows?',
+          faqProxyBody: 'Proxy handles browsers and selected apps, while TUN (Wintun) routes all system network traffic including games and apps that ignore system proxy settings.',
+          faqRepairTitle: 'Sites stopped opening after a crash, or where to get a subscription?',
+          faqRepairBody: 'Go to Settings → Repair Windows Network to reset stuck proxy, routes and DNS cache. You can get a subscription link via Telegram Support.',
           changelogTitle: 'Changelog',
           smartScreenTitle: 'Windows SmartScreen warning on first launch',
           smartScreenBody: 'Because the installer is not yet signed with a paid EV code-signing certificate, Windows Defender SmartScreen may show a warning. Click "More info" → "Run anyway". You can verify integrity via SHA256SUMS.txt in the release.',
