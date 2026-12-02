@@ -24,17 +24,24 @@
 
 ### Mobile
 
-| Platform | Link | Version |
-| :--- | :--- | :--- |
-| Android (APK) | [Download APK](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.0/Spaceray-1.0.0.apk) | `v1.0.0` |
-| iOS | Скоро | — |
+| Platform | Link | Checksum | Version |
+| :--- | :--- | :--- | :--- |
+| Android (APK) | [Download APK](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.0/Spaceray-1.0.0.apk) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.0/SHA256SUMS.txt) | `v1.0.0` |
+| iOS | Скоро | — | — |
 
 ### Desktop
 
-| Platform | Installer | Version |
-| :--- | :--- | :--- |
-| Windows (x64) | [Setup](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.0/Spaceray-1.0.0-setup.exe) | `v1.0.0` |
-| macOS (Apple Silicon / Intel) | Скоро | — |
+| Platform | Installer | Portable | Checksum | Version |
+| :--- | :--- | :--- | :--- | :--- |
+| Windows (x64) | [Setup](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.0/Spaceray-1.0.0-setup.exe) | [ZIP](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.0/Spaceray-1.0.0-win-x64.zip) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.0/SHA256SUMS.txt) | `v1.0.0` |
+| macOS (Apple Silicon / Intel) | Скоро | — | — | — |
+
+<details>
+<summary>Если Windows SmartScreen показывает предупреждение при запуске</summary>
+
+Поскольку установщик пока не подписан платным EV-сертификатом, Windows Defender SmartScreen при первом запуске может показать окно защиты. Нажмите **«Подробнее» → «Выполнить в любом случае»**. Проверить целостность файла всегда можно по `SHA256SUMS.txt` из релиза.
+
+</details>
 
 ---
 

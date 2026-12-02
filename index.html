@@ -139,7 +139,7 @@
     }
 
     .beta-banner {
-      margin: 0 auto 22px;
+      margin: 0 auto 20px;
       padding: 12px 15px;
       border-radius: 12px;
       background: rgba(234, 179, 8, 0.08);
@@ -168,7 +168,7 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 18px;
+      gap: 14px;
     }
 
     .dl-head {
@@ -224,13 +224,33 @@
       transform: scale(0.99);
     }
 
+    .sub-links {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 11.5px;
+      color: var(--subtle);
+      padding: 0 2px;
+    }
+
+    .sub-links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .sub-links a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
     .upcoming-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: center;
       gap: 10px;
-      margin-bottom: 28px;
+      margin-bottom: 20px;
       font-size: 12px;
       color: var(--muted);
     }
@@ -240,6 +260,63 @@
       border-radius: 999px;
       background: rgba(13, 20, 34, 0.8);
       border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .changelog-box, .faq-box {
+      margin-bottom: 14px;
+      border-radius: 14px;
+      background: rgba(13, 20, 34, 0.68);
+      border: 1px solid var(--border);
+      padding: 12px 15px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .changelog-title {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #cbd5e1;
+      margin-bottom: 8px;
+    }
+
+    .changelog-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    @media (max-width: 680px) {
+      .changelog-grid { grid-template-columns: 1fr; }
+    }
+
+    .changelog-item h4 {
+      font-size: 12px;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .changelog-item pre {
+      font-family: inherit;
+      white-space: pre-wrap;
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    details summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: #cbd5e1;
+      outline: none;
+    }
+
+    details p {
+      margin-top: 8px;
+      font-size: 11.5px;
+      line-height: 1.5;
       color: var(--muted);
     }
 
@@ -325,6 +402,13 @@
             <span data-i18n="downloadWin">Последняя версия для Windows</span>
             <span id="winSize" style="font-size:12px;opacity:.9;font-weight:500">(162 MB)</span>
           </a>
+
+          <div class="sub-links">
+            <a id="winPortableLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.0/Spaceray-1.0.0-win-x64.zip" target="_blank" rel="noreferrer">
+              Portable (.zip) <span id="winZipSize"></span>
+            </a>
+            <a id="winShaLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.0/SHA256SUMS.txt" target="_blank" rel="noreferrer">SHA-256</a>
+          </div>
         </article>
 
         <article class="dl-card">
@@ -340,6 +424,11 @@
             <span data-i18n="downloadAnd">Последняя версия для Android</span>
             <span id="andSize" style="font-size:12px;opacity:.9;font-weight:500">(57 MB)</span>
           </a>
+
+          <div class="sub-links">
+            <span>Universal APK</span>
+            <a id="andShaLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.0/SHA256SUMS.txt" target="_blank" rel="noreferrer">SHA-256</a>
+          </div>
         </article>
       </section>
 
@@ -347,6 +436,27 @@
         <span class="soon-pill" data-i18n="iosSoon">iOS — Скоро</span>
         <span class="soon-pill" data-i18n="macSoon">macOS — Скоро</span>
       </div>
+
+      <section id="changelogSection" class="changelog-box" style="display:none">
+        <div class="changelog-title" data-i18n="changelogTitle">Что нового</div>
+        <div class="changelog-grid">
+          <div id="winChangelogItem" class="changelog-item" style="display:none">
+            <h4 id="winChangelogHead">Windows</h4>
+            <pre id="winChangelogBody"></pre>
+          </div>
+          <div id="andChangelogItem" class="changelog-item" style="display:none">
+            <h4 id="andChangelogHead">Android</h4>
+            <pre id="andChangelogBody"></pre>
+          </div>
+        </div>
+      </section>
+
+      <details class="faq-box">
+        <summary data-i18n="smartScreenTitle">Если Windows SmartScreen показывает предупреждение при запуске</summary>
+        <p data-i18n="smartScreenBody">
+          Пока установщик не подписан платным EV-сертификатом, Windows Defender SmartScreen может выдать предупреждение. Нажмите «Подробнее» → «Выполнить в любом случае». Сверить контрольную сумму файла можно по SHA256SUMS.txt в релизе.
+        </p>
+      </details>
     </main>
 
     <section class="legal">
@@ -389,11 +499,22 @@
         footerReleases: document.getElementById('footerReleases'),
         profileLink: document.getElementById('profileLink'),
         winDownloadBtn: document.getElementById('winDownloadBtn'),
+        winPortableLink: document.getElementById('winPortableLink'),
+        winShaLink: document.getElementById('winShaLink'),
         andDownloadBtn: document.getElementById('andDownloadBtn'),
+        andShaLink: document.getElementById('andShaLink'),
         winVersionBadge: document.getElementById('winVersionBadge'),
         andVersionBadge: document.getElementById('andVersionBadge'),
         winSize: document.getElementById('winSize'),
-        andSize: document.getElementById('andSize')
+        winZipSize: document.getElementById('winZipSize'),
+        andSize: document.getElementById('andSize'),
+        changelogSection: document.getElementById('changelogSection'),
+        winChangelogItem: document.getElementById('winChangelogItem'),
+        winChangelogHead: document.getElementById('winChangelogHead'),
+        winChangelogBody: document.getElementById('winChangelogBody'),
+        andChangelogItem: document.getElementById('andChangelogItem'),
+        andChangelogHead: document.getElementById('andChangelogHead'),
+        andChangelogBody: document.getElementById('andChangelogBody')
       };
 
       els.releasesLink.href = repoBase + '/releases';
@@ -421,24 +542,59 @@
             var tag = String(rel.tag_name || '');
             var assets = Array.isArray(rel.assets) ? rel.assets : [];
             var exeAsset = assets.find(function (a) { return /\.exe$/i.test(String(a.name || '')); });
+            var zipAsset = assets.find(function (a) { return /\.zip$/i.test(String(a.name || '')); });
+            var shaAsset = assets.find(function (a) { return /sha256/i.test(String(a.name || '')); });
             var apkAsset = assets.find(function (a) { return /\.apk$/i.test(String(a.name || '')); });
             if (!winRel && (/^win/i.test(tag) || exeAsset) && exeAsset) {
-              winRel = { tag: tag, asset: exeAsset };
+              winRel = { tag: tag, body: String(rel.body || '').trim(), asset: exeAsset, zip: zipAsset, sha: shaAsset };
             }
             if (!andRel && (/^android/i.test(tag) || apkAsset) && apkAsset) {
-              andRel = { tag: tag, asset: apkAsset };
+              andRel = { tag: tag, body: String(rel.body || '').trim(), asset: apkAsset, sha: shaAsset };
             }
             if (winRel && andRel) break;
           }
           if (winRel) {
-            els.winVersionBadge.textContent = 'v' + cleanVer(winRel.tag);
+            var wv = 'v' + cleanVer(winRel.tag);
+            els.winVersionBadge.textContent = wv;
             els.winDownloadBtn.href = winRel.asset.browser_download_url;
             els.winSize.textContent = formatMb(winRel.asset.size);
+            if (winRel.zip) {
+              els.winPortableLink.href = winRel.zip.browser_download_url;
+              els.winZipSize.textContent = formatMb(winRel.zip.size);
+              els.winPortableLink.style.display = '';
+            } else {
+              els.winPortableLink.style.display = 'none';
+            }
+            if (winRel.sha) {
+              els.winShaLink.href = winRel.sha.browser_download_url;
+              els.winShaLink.style.display = '';
+            } else {
+              els.winShaLink.style.display = 'none';
+            }
+            if (winRel.body) {
+              els.changelogSection.style.display = '';
+              els.winChangelogItem.style.display = '';
+              els.winChangelogHead.textContent = 'Windows ' + wv;
+              els.winChangelogBody.textContent = winRel.body;
+            }
           }
           if (andRel) {
-            els.andVersionBadge.textContent = 'v' + cleanVer(andRel.tag);
+            var av = 'v' + cleanVer(andRel.tag);
+            els.andVersionBadge.textContent = av;
             els.andDownloadBtn.href = andRel.asset.browser_download_url;
             els.andSize.textContent = formatMb(andRel.asset.size);
+            if (andRel.sha) {
+              els.andShaLink.href = andRel.sha.browser_download_url;
+              els.andShaLink.style.display = '';
+            } else {
+              els.andShaLink.style.display = 'none';
+            }
+            if (andRel.body) {
+              els.changelogSection.style.display = '';
+              els.andChangelogItem.style.display = '';
+              els.andChangelogHead.textContent = 'Android ' + av;
+              els.andChangelogBody.textContent = andRel.body;
+            }
           }
         })
         .catch(function () {});
@@ -455,6 +611,9 @@
           downloadAnd: 'Последняя версия для Android',
           iosSoon: 'iOS — Скоро',
           macSoon: 'macOS — Скоро',
+          changelogTitle: 'Что нового',
+          smartScreenTitle: 'Если Windows SmartScreen показывает предупреждение при запуске',
+          smartScreenBody: 'Пока установщик не подписан платным EV-сертификатом, Windows Defender SmartScreen может выдать предупреждение. Нажмите «Подробнее» → «Выполнить в любом случае». Сверить контрольную сумму файла можно по SHA256SUMS.txt в релизе.',
           legalTitle: 'Правовая информация',
           legalText: 'Клиент Spaceray создан исключительно для работы с пользовательскими подписками в образовательных и научных целях. Пользователи полностью несут ответственность за свои действия и обязаны соблюдать местное законодательство.'
         },
@@ -469,6 +628,9 @@
           downloadAnd: 'Latest for Android',
           iosSoon: 'iOS — Coming Soon',
           macSoon: 'macOS — Coming Soon',
+          changelogTitle: 'Changelog',
+          smartScreenTitle: 'Windows SmartScreen warning on first launch',
+          smartScreenBody: 'Because the installer is not yet signed with a paid EV code-signing certificate, Windows Defender SmartScreen may show a warning. Click "More info" → "Run anyway". You can verify integrity via SHA256SUMS.txt in the release.',
           legalTitle: 'Legal Notice',
           legalText: 'Spaceray is built strictly as a client for user-provided subscriptions for educational and research purposes. Users bear full responsibility for their actions and must comply with local laws and regulations.'
         }
