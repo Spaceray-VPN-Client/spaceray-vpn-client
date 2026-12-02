@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SpacerayVPN — Скачать для Windows и Android</title>
+  <title>Spaceray — Клиент на базе Xray-core</title>
   <link rel="icon" type="image/png" href="./assets/icon.png" />
   <style>
     @font-face {
@@ -115,14 +115,14 @@
 
     .hero {
       text-align: center;
-      padding: 40px 12px 26px;
+      padding: 36px 12px 20px;
     }
 
     .hero-logo {
-      width: 96px;
-      height: 96px;
+      width: 92px;
+      height: 92px;
       object-fit: contain;
-      margin: 0 auto 18px;
+      margin: 0 auto 16px;
       display: block;
       filter: drop-shadow(0 14px 30px rgba(249, 115, 22, 0.22));
     }
@@ -138,11 +138,22 @@
       font-size: 15px;
     }
 
+    .beta-banner {
+      margin: 0 auto 22px;
+      padding: 12px 15px;
+      border-radius: 12px;
+      background: rgba(234, 179, 8, 0.08);
+      border: 1px solid rgba(234, 179, 8, 0.35);
+      color: #fde68a;
+      font-size: 12.5px;
+      line-height: 1.5;
+    }
+
     .downloads {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 16px;
-      margin: 18px 0 36px;
+      margin: 0 0 14px;
     }
 
     @media (max-width: 680px) {
@@ -213,6 +224,45 @@
       transform: scale(0.99);
     }
 
+    .upcoming-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 28px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .soon-pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(13, 20, 34, 0.8);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .legal {
+      margin-bottom: 18px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(13, 20, 34, 0.58);
+      border: 1px solid var(--border);
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+
+    .legal strong {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #cbd5e1;
+      margin-bottom: 4px;
+    }
+
     .footer {
       padding-top: 18px;
       border-top: 1px solid var(--border);
@@ -239,8 +289,8 @@
   <div class="container">
     <header class="topbar">
       <a class="brand" href="./">
-        <img src="./assets/icon.png" alt="SpacerayVPN" />
-        <span class="pixel-brand topbar-title">SPACERAY VPN</span>
+        <img src="./assets/icon.png" alt="Spaceray" />
+        <span class="pixel-brand topbar-title">SPACERAY</span>
       </a>
 
       <div class="top-actions">
@@ -252,22 +302,26 @@
 
     <main>
       <section class="hero">
-        <img class="hero-logo" src="./assets/icon.png" alt="SpacerayVPN Logo" />
-        <h1 class="pixel-brand">SPACERAY VPN</h1>
-        <p data-i18n="subtitle">Официальный клиент для Windows и Android</p>
+        <img class="hero-logo" src="./assets/icon.png" alt="Spaceray Logo" />
+        <h1 class="pixel-brand">SPACERAY</h1>
+        <p data-i18n="subtitle">Кроссплатформенный прокси-клиент на базе Xray-core</p>
       </section>
+
+      <div class="beta-banner" data-i18n="betaNotice">
+        Приложение находится в бета-версии. В дальнейшем появятся версии для iOS и macOS.
+      </div>
 
       <section class="downloads">
         <article class="dl-card">
           <div class="dl-head">
             <div>
               <div class="dl-platform">Windows</div>
-              <div class="dl-meta" data-i18n="winMeta">Windows 10 / 11 • x64</div>
+              <div class="dl-meta" data-i18n="winMeta">Windows 10 / 11 • x64 • Setup</div>
             </div>
             <span id="winVersionBadge" class="ver-badge">v1.0.0</span>
           </div>
 
-          <a id="winDownloadBtn" class="btn-primary" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.0/SpacerayVPN-1.0.0.exe" target="_blank" rel="noreferrer">
+          <a id="winDownloadBtn" class="btn-primary" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.0/Spaceray-1.0.0-setup.exe" target="_blank" rel="noreferrer">
             <span data-i18n="downloadWin">Последняя версия для Windows</span>
             <span id="winSize" style="font-size:12px;opacity:.9;font-weight:500">(162 MB)</span>
           </a>
@@ -282,16 +336,28 @@
             <span id="andVersionBadge" class="ver-badge">v1.0.0</span>
           </div>
 
-          <a id="andDownloadBtn" class="btn-primary" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.0/SpacerayVPN-1.0.0.apk" target="_blank" rel="noreferrer">
+          <a id="andDownloadBtn" class="btn-primary" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.0/Spaceray-1.0.0.apk" target="_blank" rel="noreferrer">
             <span data-i18n="downloadAnd">Последняя версия для Android</span>
             <span id="andSize" style="font-size:12px;opacity:.9;font-weight:500">(57 MB)</span>
           </a>
         </article>
       </section>
+
+      <div class="upcoming-row">
+        <span class="soon-pill" data-i18n="iosSoon">iOS — Скоро</span>
+        <span class="soon-pill" data-i18n="macSoon">macOS — Скоро</span>
+      </div>
     </main>
 
+    <section class="legal">
+      <strong data-i18n="legalTitle">Правовая информация</strong>
+      <span data-i18n="legalText">
+        Клиент Spaceray создан исключительно для работы с пользовательскими подписками в образовательных и научных целях. Пользователи полностью несут ответственность за свои действия и обязаны соблюдать местное законодательство.
+      </span>
+    </section>
+
     <footer class="footer">
-      <a id="profileLink" href="https://github.com/Spaceray-VPN-Client" target="_blank" rel="noreferrer">Spaceray VPN</a>
+      <a id="profileLink" href="https://github.com/Spaceray-VPN-Client" target="_blank" rel="noreferrer">Spaceray</a>
       <div style="display:flex;gap:16px">
         <a id="footerReleases" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases" target="_blank" rel="noreferrer">GitHub Releases</a>
         <a href="https://t.me/SpaceraySupport" target="_blank" rel="noreferrer">Telegram</a>
@@ -381,20 +447,30 @@
         ru: {
           allReleases: 'Все версии',
           support: 'Поддержка',
-          subtitle: 'Официальный клиент для Windows и Android',
-          winMeta: 'Windows 10 / 11 • x64',
+          subtitle: 'Кроссплатформенный прокси-клиент на базе Xray-core',
+          betaNotice: 'Приложение находится в бета-версии. В дальнейшем появятся версии для iOS и macOS.',
+          winMeta: 'Windows 10 / 11 • x64 • Setup',
           andMeta: 'Android 8.0+ • APK',
           downloadWin: 'Последняя версия для Windows',
-          downloadAnd: 'Последняя версия для Android'
+          downloadAnd: 'Последняя версия для Android',
+          iosSoon: 'iOS — Скоро',
+          macSoon: 'macOS — Скоро',
+          legalTitle: 'Правовая информация',
+          legalText: 'Клиент Spaceray создан исключительно для работы с пользовательскими подписками в образовательных и научных целях. Пользователи полностью несут ответственность за свои действия и обязаны соблюдать местное законодательство.'
         },
         en: {
           allReleases: 'Releases',
           support: 'Support',
-          subtitle: 'Official client for Windows and Android',
-          winMeta: 'Windows 10 / 11 • x64',
+          subtitle: 'Cross-platform proxy client built on Xray-core',
+          betaNotice: 'The application is currently in beta. Versions for iOS and macOS will be available in the future.',
+          winMeta: 'Windows 10 / 11 • x64 • Setup',
           andMeta: 'Android 8.0+ • APK',
           downloadWin: 'Latest for Windows',
-          downloadAnd: 'Latest for Android'
+          downloadAnd: 'Latest for Android',
+          iosSoon: 'iOS — Coming Soon',
+          macSoon: 'macOS — Coming Soon',
+          legalTitle: 'Legal Notice',
+          legalText: 'Spaceray is built strictly as a client for user-provided subscriptions for educational and research purposes. Users bear full responsibility for their actions and must comply with local laws and regulations.'
         }
       };
 

@@ -1,20 +1,43 @@
 <p align="center">
-  <img src="./assets/icon.png" width="96" alt="SpacerayVPN" />
+  <img src="./assets/icon.png" width="84" alt="Spaceray" />
 </p>
 
-<h1 align="center">SpacerayVPN</h1>
+<h1 align="center">Spaceray</h1>
 
 <p align="center">
-  Официальный клиент для Windows и Android.
+  Кроссплатформенный прокси-клиент на базе <a href="https://github.com/XTLS/Xray-core">Xray-core</a>
 </p>
 
-## Скачать последнюю версию
+<p align="center">
+  <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/"><img src="https://img.shields.io/badge/Website-Spaceray-f97316?style=flat-square" alt="Website" /></a>
+  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.0"><img src="https://img.shields.io/badge/Windows-v1.0.0-0078D6?style=flat-square&logo=windows" alt="Windows" /></a>
+  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.0"><img src="https://img.shields.io/badge/Android-v1.0.0-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" /></a>
+  <img src="https://img.shields.io/badge/iOS-Скоро-475569?style=flat-square&logo=apple" alt="iOS Soon" />
+  <img src="https://img.shields.io/badge/macOS-Скоро-475569?style=flat-square&logo=apple" alt="macOS Soon" />
+  <a href="https://t.me/SpaceraySupport"><img src="https://img.shields.io/badge/Telegram-Поддержка-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
+</p>
 
-- **Windows:** [Последняя версия (`.exe`)](../../releases) — файлы формата `SpacerayVPN-<версия>.exe` (теги `win-v*`)
-- **Android:** [Последняя версия (`.apk`)](../../releases) — файлы формата `SpacerayVPN-<версия>.apk` (теги `android-v*`)
+## Downloads
 
-Страница загрузки: https://spaceray-vpn-client.github.io/spaceray-vpn-client/
+> [!WARNING]
+> Приложение находится в **бета-версии**. Основные функции работают стабильно, но в отдельных сценариях возможны мелкие недочёты. В дальнейшем выйдут версии для **iOS** и **macOS**.
 
-## Поддержка
+### Mobile
 
-[Telegram Support](https://t.me/SpaceraySupport)
+| Platform | Link | Version |
+| :--- | :--- | :--- |
+| Android (APK) | [Download APK](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.0/Spaceray-1.0.0.apk) | `v1.0.0` |
+| iOS | Скоро | — |
+
+### Desktop
+
+| Platform | Installer | Version |
+| :--- | :--- | :--- |
+| Windows (x64) | [Setup](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.0/Spaceray-1.0.0-setup.exe) | `v1.0.0` |
+| macOS (Apple Silicon / Intel) | Скоро | — |
+
+---
+
+## Правовая информация
+
+Клиент **Spaceray** создан исключительно для работы с пользовательскими подписками в образовательных и научных целях. Пользователи полностью несут ответственность за свои действия и обязаны соблюдать местное законодательство.
