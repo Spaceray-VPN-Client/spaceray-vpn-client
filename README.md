@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/"><img src="https://img.shields.io/badge/Website-Spaceray-f97316?style=flat-square" alt="Website" /></a>
   <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.1"><img src="https://img.shields.io/badge/Windows-v1.0.1-0078D6?style=flat-square&logo=windows" alt="Windows" /></a>
-  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.0"><img src="https://img.shields.io/badge/Android-v1.0.0-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" /></a>
+  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.5"><img src="https://img.shields.io/badge/Android-v1.0.5-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" /></a>
   <img src="https://img.shields.io/badge/iOS-Скоро-475569?style=flat-square&logo=apple" alt="iOS Soon" />
   <img src="https://img.shields.io/badge/macOS-Скоро-475569?style=flat-square&logo=apple" alt="macOS Soon" />
   <a href="https://t.me/SpaceraySupport"><img src="https://img.shields.io/badge/Telegram-Поддержка-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
@@ -27,7 +27,7 @@
 
 | Platform | Link | Checksum | Version |
 | :--- | :--- | :--- | :--- |
-| Android (APK) | [Download APK](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.0/Spaceray-1.0.0.apk) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.0/SHA256SUMS.txt) | `v1.0.0` |
+| Android (APK) | [Download APK](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.5/Spaceray-1.0.5.apk) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.5/SHA256SUMS.txt) | `v1.0.5` |
 | iOS | Скоро | — | — |
 
 ### Desktop
@@ -45,15 +45,6 @@
 </details>
 
 ---
-
-## Preview
-
-<table>
-  <tr>
-    <td><img src="./assets/preview-windows.jpg" alt="Spaceray Windows" /></td>
-    <td width="220"><img src="./assets/preview-android.jpg" alt="Spaceray Android" /></td>
-  </tr>
-</table>
 
 ## Как подключиться
 
