@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-08T02:58:45.763Z",
+  "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
+  "total_downloads": 39,
+  "windows": {
+    "tag": "win-v1.0.1",
+    "version": "1.0.1",
+    "name": "Spaceray Windows 1.0.1",
+    "published_at": "2026-12-02T21:18:48Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.1",
+    "changelog": "Были проведены работы по исправлению ошибок, улучшению дизайна и стабильности приложения.",
+    "installer": {
+      "name": "Spaceray-1.0.1-setup.exe",
+      "size": 170717689,
+      "downloads": 3,
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/Spaceray-1.0.1-setup.exe",
+      "sha256": "ea888c3a5b5c001cc218d74a6035e02fb64011d733570d01ab0e93bd7f3a952b"
+    },
+    "portable": {
+      "name": "Spaceray-1.0.1-win-x64.zip",
+      "size": 227002713,
+      "downloads": 1,
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/Spaceray-1.0.1-win-x64.zip",
+      "sha256": "3893fcdb61fdaf611321cd82455353ac3cf6888ecf2cae4bcd1c1a3c532c2ec6"
+    },
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/SHA256SUMS.txt"
+  },
+  "android": {
+    "tag": "android-v1.0.5",
+    "version": "1.0.5",
+    "name": "Spaceray Android 1.0.5",
+    "published_at": "2026-12-07T16:02:09Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.5",
+    "changelog": "- Переработан раздел «Подписка»: обзор статуса, трафика LTE / Wi-Fi и ID в одной карточке.\n- Ссылка подписки скрыта по умолчанию, изменить её можно кнопкой «Изменить ссылку».\n- Срок подписки отображается полной датой, остаток дней подсвечивается цветом.\n- Добавлено ежедневное уведомление, если до окончания подписки осталось меньше 5 дней.\n- Название приложения изменено на «Spaceray VPN», логотип на главном экране стал объёмным.\n- Исправлены ошибки и повышена стабильность работы.",
+    "apk": {
+      "name": "Spaceray-1.0.5.apk",
+      "size": 21955868,
+      "downloads": 6,
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.5/Spaceray-1.0.5.apk",
+      "sha256": "21c7128bbe8e340892c44541d46f610b787dfe8abb6f1c23eb524912132b2583"
+    },
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.5/SHA256SUMS.txt"
+  }
+}

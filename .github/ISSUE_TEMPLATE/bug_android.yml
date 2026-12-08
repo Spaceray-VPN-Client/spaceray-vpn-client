@@ -1,0 +1,63 @@
+name: Ошибка в Android-клиенте
+description: Сообщить о проблеме в Spaceray VPN для Android
+title: "[Android] "
+labels: ["bug", "android"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Важно:** никогда не вставляйте сюда приватные ссылки подписок, ключи (`vless://`, `vmess://`, `trojan://`) или полные JSON-конфигурации.
+        > Перед созданием тикета проверьте [Помощь и FAQ](https://spaceray-vpn-client.github.io/spaceray-vpn-client/help.html).
+
+  - type: input
+    id: app_version
+    attributes:
+      label: Версия Spaceray VPN
+      placeholder: например, 1.0.5
+    validations:
+      required: true
+
+  - type: input
+    id: device_os
+    attributes:
+      label: Устройство и версия Android
+      placeholder: например, Samsung Galaxy S23, Android 14
+    validations:
+      required: true
+
+  - type: dropdown
+    id: network
+    attributes:
+      label: Тип сети
+      options:
+        - Wi-Fi
+        - Мобильная сеть (LTE / 5G)
+        - Проблема в обеих сетях
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+      placeholder: |
+        1. Открыл приложение...
+        2. Нажал подключение...
+        3. Произошло...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Ожидаемый и фактический результат
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: Проверка приватности
+      options:
+        - label: Я проверил(а), что в описании и на скриншотах нет приватных ссылок подписок, ключей и секретов.
+          required: true

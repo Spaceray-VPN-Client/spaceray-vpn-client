@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Помощь и FAQ — Spaceray</title>
+  <meta name="description" content="Инструкции по установке Spaceray на Windows и Android, права для TUN, выборочный режим для игр, импорт подписки, восстановление сети и проверка SHA-256." />
+  <meta name="theme-color" content="#070b14" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Помощь и FAQ — Spaceray" />
+  <meta property="og:description" content="Установка на Windows и Android, настройка TUN/Proxy, восстановление сети и проверка SHA-256." />
+  <meta property="og:image" content="./assets/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon-180.png" />
+  <link rel="manifest" href="./site.webmanifest" />
+  <link rel="stylesheet" href="./assets/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToMain">Перейти к содержимому</a>
+
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="./">
+        <img src="./assets/icon.png" alt="Spaceray" width="34" height="34" />
+        <span class="pixel-brand topbar-title">SPACERAY</span>
+      </a>
+
+      <nav class="top-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="./" data-i18n="navDownload">Скачать</a>
+        <a class="nav-link active" href="./help.html" aria-current="page" data-i18n="navHelp">Помощь и FAQ</a>
+        <a class="nav-link" href="./privacy.html" data-i18n="navPrivacy">Конфиденциальность</a>
+        <a class="nav-link" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases" target="_blank" rel="noreferrer" data-i18n="allReleases">Все версии</a>
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">EN</button>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="page-header">
+        <h1 data-i18n="pageTitle">Помощь и подробный FAQ</h1>
+        <p data-i18n="pageSub">Пошаговые инструкции для Windows и Android: установка, права администратора для TUN, импорт подписки, восстановление сети и проверка контрольной суммы SHA-256.</p>
+      </section>
+
+      <nav class="jump-pills" aria-label="Разделы помощи">
+        <a class="jump-pill" href="#windows" data-i18n="jumpWin">Windows и TUN</a>
+        <a class="jump-pill" href="#apps-mode" data-i18n="jumpApps">Игры и приложения</a>
+        <a class="jump-pill" href="#subscription" data-i18n="jumpSub">Импорт подписки</a>
+        <a class="jump-pill" href="#repair" data-i18n="jumpRepair">Восстановление сети</a>
+        <a class="jump-pill" href="#android" data-i18n="jumpAnd">Android</a>
+        <a class="jump-pill" href="#verify" data-i18n="jumpSha">Проверка SHA-256</a>
+      </nav>
+
+      <div class="faq-list">
+        <details id="windows" class="faq-item" open>
+          <summary>
+            <span data-i18n="q1Title">1. Установка на Windows и предупреждение SmartScreen</span>
+            <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="faq-body">
+            <ol>
+              <li data-i18n="q1s1">Скачайте установщик Setup (.exe) с главной страницы или из GitHub Releases.</li>
+              <li data-i18n="q1s2">Если Windows Defender SmartScreen показывает окно «Система Windows защитила ваш компьютер», нажмите «Подробнее» → «Выполнить в любом случае». Это связано с тем, что на этапе беты установщик ещё не подписан платным EV-сертификатом.</li>
+              <li data-i18n="q1s3">Подтвердите запрос UAC (права администратора) — они нужны для установки и работы виртуального сетевого адаптера Wintun (режим TUN).</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span data-i18n="q2Title">2. Выдача разрешений для режима TUN и отличие от Proxy</span>
+            <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="faq-body">
+            <p data-i18n="q2p1"><strong>Режим TUN (рекомендуется):</strong> создаёт системный сетевой интерфейс Wintun. Через него работают любые программы, включая игры, лаунчеры и IDE. Для создания интерфейса приложению требуются права администратора Windows.</p>
+            <p data-i18n="q2p2"><strong>Режим Proxy:</strong> настраивает системный прокси Windows. Подходит для браузеров и Telegram, но игры и часть десктопных программ игнорируют системный прокси.</p>
+          </div>
+        </details>
+
+        <details id="apps-mode" class="faq-item">
+          <summary>
+            <span data-i18n="q3Title">3. Как пустить через VPN только одну игру или выбранные программы?</span>
+            <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="faq-body">
+            <ol>
+              <li data-i18n="q3s1">Откройте вкладку «Приложения» в левом меню клиента Windows.</li>
+              <li data-i18n="q3s2">Переключите режим сверху на «Только выбранные программы».</li>
+              <li data-i18n="q3s3">Добавьте нужную игру через «С Рабочего стола» или «Выбрать .exe на ПК» и оставьте включённым тумблер только у нужных приложений.</li>
+              <li data-i18n="q3s4">Подключитесь в режиме TUN — через VPN пойдёт только выбранная игра, а Windows, браузеры и остальные программы останутся напрямую без VPN.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details id="subscription" class="faq-item">
+          <summary>
+            <span data-i18n="q4Title">4. Импорт и обновление ссылки подписки</span>
+            <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="faq-body">
+            <p data-i18n="q4p1">При первом запуске вставьте ссылку подписки в поле на экране входа и нажмите «Подключить». Изменить ссылку позже можно в разделе «Настройки → Ключ подписки».</p>
+            <p>
+              <span data-i18n="q4p2">Поддерживаются обычные ссылки подписок, JSON-подписки с балансировщиками, VLESS, VMess, Trojan и Clash. Получить подписку можно в</span>
+              <a class="inline-link" href="https://t.me/SpacerayBot" target="_blank" rel="noreferrer">Telegram</a>.
+            </p>
+          </div>
+        </details>
+
+        <details id="repair" class="faq-item">
+          <summary>
+            <span data-i18n="q5Title">5. Восстановление сети Windows и типовые ошибки подключения</span>
+            <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="faq-body">
+            <ul>
+              <li data-i18n="q5s1"><strong>После сбоя не открываются сайты:</strong> откройте «Настройки → Восстановить настройки Windows». Инструмент сбросит системный прокси, зависшие маршруты и кэш DNS.</li>
+              <li data-i18n="q5s2"><strong>Долгое подключение или высокий пинг:</strong> нажмите обновление списка серверов и замер пинга, затем выберите «Автовыбор локации» или ближайшую страну.</li>
+              <li data-i18n="q5s3"><strong>Конфликт с другим VPN:</strong> перед запуском TUN полностью закройте другие VPN-клиенты, чтобы избежать конфликта сетевых адаптеров.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details id="android" class="faq-item">
+          <summary>
+            <span data-i18n="q6Title">6. Установка и настройка на Android (APK)</span>
+            <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="faq-body">
+            <ol>
+              <li data-i18n="q6s1">Скачайте Universal APK с главной страницы (поддерживается Android 8.0 и выше).</li>
+              <li data-i18n="q6s2">Если система запросит разрешение на установку из неизвестных источников для браузера — разрешите его.</li>
+              <li data-i18n="q6s3">При первом подключении подтвердите системный запрос Android на создание VPN-подключения.</li>
+              <li data-i18n="q6s4">Чтобы VPN не отключался в фоне на Xiaomi, Samsung и Huawei, отключите жёсткую оптимизацию батареи для Spaceray VPN.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details id="verify" class="faq-item">
+          <summary>
+            <span data-i18n="q7Title">7. Как проверить контрольную сумму SHA-256?</span>
+            <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="faq-body">
+            <p data-i18n="q7p1">Откройте PowerShell в папке со скачанным файлом на Windows и выполните:</p>
+            <div class="code-block">
+              <code>Get-FileHash .\Spaceray-1.0.1-setup.exe -Algorithm SHA256</code>
+            </div>
+            <p style="margin-top:8px" data-i18n="q7p2">Сравните полученную строку (регистр букв не важен) со значением SHA-256 на главной странице или в файле SHA256SUMS.txt в релизе. На Android можно проверить APK через любой файловый менеджер с функцией SHA-256 (например, Material Files или Termux: sha256sum).</p>
+          </div>
+        </details>
+      </div>
+
+      <section class="card-box">
+        <h2 class="card-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <span data-i18n="bugBoxTitle">Не нашли ответ? Сообщите об ошибке</span>
+        </h2>
+        <p data-i18n="bugBoxBody">
+          Создайте обращение через шаблон GitHub Issues (укажите версию клиента, версию ОС и шаги воспроизведения) или напишите в Telegram-поддержку. Никогда не прикладывайте приватные ссылки подписок и ключи в публичные тикеты.
+        </p>
+        <p style="margin-top:10px;display:flex;flex-wrap:wrap;gap:14px">
+          <a class="inline-link" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/issues/new/choose" target="_blank" rel="noreferrer" data-i18n="openIssue">Открыть GitHub Issues</a>
+          <a class="inline-link" href="https://t.me/SpaceraySupport" target="_blank" rel="noreferrer" data-i18n="openTg">Написать в Telegram</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a href="./">Spaceray</a>
+      <div class="footer-links">
+        <a href="./" data-i18n="navDownload">Скачать</a>
+        <a href="./privacy.html" data-i18n="navPrivacy">Конфиденциальность</a>
+        <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases" target="_blank" rel="noreferrer">GitHub Releases</a>
+        <a href="https://t.me/SpaceraySupport" target="_blank" rel="noreferrer">Telegram</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var cur = (function () {
+        try {
+          var saved = localStorage.getItem('spaceray_site_lang');
+          if (saved === 'ru' || saved === 'en') return saved;
+        } catch (e) {}
+        return (navigator.language || '').toLowerCase().startsWith('ru') ? 'ru' : 'en';
+      })();
+
+      var dict = {
+        ru: {
+          skipToMain: 'Перейти к содержимому',
+          navDownload: 'Скачать',
+          navHelp: 'Помощь и FAQ',
+          navPrivacy: 'Конфиденциальность',
+          allReleases: 'Все версии',
+          pageTitle: 'Помощь и подробный FAQ',
+          pageSub: 'Пошаговые инструкции для Windows и Android: установка, права администратора для TUN, импорт подписки, восстановление сети и проверка контрольной суммы SHA-256.',
+          jumpWin: 'Windows и TUN',
+          jumpApps: 'Игры и приложения',
+          jumpSub: 'Импорт подписки',
+          jumpRepair: 'Восстановление сети',
+          jumpAnd: 'Android',
+          jumpSha: 'Проверка SHA-256',
+          q1Title: '1. Установка на Windows и предупреждение SmartScreen',
+          q2Title: '2. Выдача разрешений для режима TUN и отличие от Proxy',
+          q3Title: '3. Как пустить через VPN только одну игру или выбранные программы?',
+          q4Title: '4. Импорт и обновление ссылки подписки',
+          q5Title: '5. Восстановление сети Windows и типовые ошибки подключения',
+          q6Title: '6. Установка и настройка на Android (APK)',
+          q7Title: '7. Как проверить контрольную сумму SHA-256?',
+          bugBoxTitle: 'Не нашли ответ? Сообщите об ошибке',
+          bugBoxBody: 'Создайте обращение через шаблон GitHub Issues (укажите версию клиента, версию ОС и шаги воспроизведения) или напишите в Telegram-поддержку. Никогда не прикладывайте приватные ссылки подписок и ключи в публичные тикеты.',
+          openIssue: 'Открыть GitHub Issues',
+          openTg: 'Написать в Telegram'
+        },
+        en: {
+          skipToMain: 'Skip to main content',
+          navDownload: 'Download',
+          navHelp: 'Help & FAQ',
+          navPrivacy: 'Privacy',
+          allReleases: 'Releases',
+          pageTitle: 'Help & Detailed FAQ',
+          pageSub: 'Step-by-step guides for Windows and Android: installation, TUN admin permissions, subscription import, network recovery, and SHA-256 verification.',
+          jumpWin: 'Windows & TUN',
+          jumpApps: 'Games & Apps',
+          jumpSub: 'Subscriptions',
+          jumpRepair: 'Network Repair',
+          jumpAnd: 'Android',
+          jumpSha: 'SHA-256 Check',
+          q1Title: '1. Windows Installation & SmartScreen Warning',
+          q2Title: '2. TUN Permissions & Proxy vs TUN Difference',
+          q3Title: '3. How to route only one game or selected apps through VPN?',
+          q4Title: '4. Importing & Updating a Subscription Link',
+          q5Title: '5. Repairing Windows Network & Common Connection Errors',
+          q6Title: '6. Installing & Setting Up on Android (APK)',
+          q7Title: '7. How to Verify a SHA-256 Checksum?',
+          bugBoxTitle: 'Still need help? Report an issue',
+          bugBoxBody: 'Open a GitHub Issue using our Windows or Android template (include app version, OS version, and steps to reproduce), or message Telegram support. Never paste private subscription links or keys into public issues.',
+          openIssue: 'Open GitHub Issues',
+          openTg: 'Contact Telegram Support'
+        }
+      };
+
+      var btn = document.getElementById('langToggle');
+      function applyLang(l) {
+        cur = l;
+        try { localStorage.setItem('spaceray_site_lang', l); } catch (e) {}
+        document.documentElement.lang = l;
+        btn.textContent = l === 'ru' ? 'EN' : 'RU';
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n');
+          if (dict[l] && dict[l][key]) el.textContent = dict[l][key];
+        });
+      }
+      btn.addEventListener('click', function () {
+        applyLang(cur === 'ru' ? 'en' : 'ru');
+      });
+      applyLang(cur);
+    })();
+  </script>
+</body>
+</html>

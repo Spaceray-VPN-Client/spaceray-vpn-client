@@ -1,0 +1,32 @@
+name: Предложение или улучшение
+description: Предложить новую функцию для Windows, Android или сайта загрузки
+title: "[Идея] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Платформа
+      options:
+        - Windows
+        - Android
+        - Обе платформы
+        - Сайт загрузки / документация
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую задачу это решает?
+      placeholder: Опишите сценарий использования или неудобство, с которым столкнулись.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Предлагаемое решение
+      placeholder: Как вы видите реализацию этой возможности?
+    validations:
+      required: true

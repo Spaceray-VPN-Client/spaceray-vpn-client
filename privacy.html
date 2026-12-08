@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Политика конфиденциальности — Spaceray</title>
+  <meta name="description" content="Политика конфиденциальности клиента Spaceray и сайта загрузки: локальное хранение настроек, отсутствие скрытой телеметрии и порядок отправки добровольных отчётов." />
+  <meta name="theme-color" content="#070b14" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Политика конфиденциальности — Spaceray" />
+  <meta property="og:description" content="Какие данные хранятся локально в Spaceray, как работают сетевые запросы и сайт загрузки." />
+  <meta property="og:image" content="./assets/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon-180.png" />
+  <link rel="manifest" href="./site.webmanifest" />
+  <link rel="stylesheet" href="./assets/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToMain">Перейти к содержимому</a>
+
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="./">
+        <img src="./assets/icon.png" alt="Spaceray" width="34" height="34" />
+        <span class="pixel-brand topbar-title">SPACERAY</span>
+      </a>
+
+      <nav class="top-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="./" data-i18n="navDownload">Скачать</a>
+        <a class="nav-link" href="./help.html" data-i18n="navHelp">Помощь и FAQ</a>
+        <a class="nav-link active" href="./privacy.html" aria-current="page" data-i18n="navPrivacy">Конфиденциальность</a>
+        <a class="nav-link" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases" target="_blank" rel="noreferrer" data-i18n="allReleases">Все версии</a>
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">EN</button>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="page-header">
+        <h1 data-i18n="pageTitle">Политика конфиденциальности</h1>
+        <p data-i18n="pageSub">Обновлено: 8 декабря 2026 г. Кратко и честно о том, какие данные хранятся в приложении Spaceray и на сайте загрузки.</p>
+      </section>
+
+      <div class="policy-grid">
+        <article class="policy-card">
+          <h2>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <span data-i18n="c1Title">Что хранится локально</span>
+          </h2>
+          <p data-i18n="c1Intro">Все пользовательские данные сохраняются на вашем устройстве:</p>
+          <ul>
+            <li data-i18n="c1l1">ссылка вашей подписки и список локаций;</li>
+            <li data-i18n="c1l2">список приложений и правила маршрутизации;</li>
+            <li data-i18n="c1l3">настройки интерфейса, автозапуска и режимов TUN / Proxy.</li>
+          </ul>
+          <p style="margin-top:8px" data-i18n="c1Note">На Windows чувствительные параметры локального прокси шифруются средствами ОС (safeStorage) и удаляются при сбросе настроек.</p>
+        </article>
+
+        <article class="policy-card">
+          <h2>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span data-i18n="c2Title">Сетевые запросы клиента</span>
+          </h2>
+          <p data-i18n="c2Intro">Приложение выполняет только необходимые для работы соединения:</p>
+          <ul>
+            <li data-i18n="c2l1">обращение к серверу вашей подписки при её обновлении;</li>
+            <li data-i18n="c2l2">подключение к выбранному VPN-узлу и замер пинга;</li>
+            <li data-i18n="c2l3">проверка новых версий через GitHub Releases.</li>
+          </ul>
+        </article>
+
+        <article class="policy-card">
+          <h2>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span data-i18n="c3Title">Телеметрия и отчёты об ошибках</span>
+          </h2>
+          <p data-i18n="c3p1">Скрытая рекламная или поведенческая телеметрия в Spaceray отсутствует.</p>
+          <p style="margin-top:8px" data-i18n="c3p2">Пожелания по приложению и ручные диагностические отчёты отправляются только по вашему явному действию в настройках. Не вставляйте приватные ссылки подписок в текст отчётов.</p>
+        </article>
+
+        <article class="policy-card">
+          <h2>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <span data-i18n="c4Title">Сайт загрузки (GitHub Pages)</span>
+          </h2>
+          <ul>
+            <li data-i18n="c4l1">На сайте нет рекламных трекеров, пикселей и маркетинговых cookies.</li>
+            <li data-i18n="c4l2">В localStorage браузера хранится только выбранный язык (RU / EN).</li>
+            <li data-i18n="c4l3">Технические логи доставки страниц и скачивания файлов обрабатываются инфраструктурой GitHub Pages / GitHub Releases.</li>
+          </ul>
+        </article>
+      </div>
+
+      <section class="card-box">
+        <h2 class="card-title" data-i18n="contactTitle">Контакты по вопросам приватности и безопасности</h2>
+        <p>
+          <span data-i18n="contactBody">Если у вас есть вопросы по обработке данных или вы обнаружили уязвимость, напишите напрямую в</span>
+          <a class="inline-link" href="https://t.me/SpaceraySupport" target="_blank" rel="noreferrer">Telegram (@SpaceraySupport)</a>
+          <span data-i18n="contactOr">или ознакомьтесь с</span>
+          <a class="inline-link" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/blob/main/SECURITY.md" target="_blank" rel="noreferrer">SECURITY.md</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a href="./">Spaceray</a>
+      <div class="footer-links">
+        <a href="./" data-i18n="navDownload">Скачать</a>
+        <a href="./help.html" data-i18n="navHelp">Помощь и FAQ</a>
+        <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases" target="_blank" rel="noreferrer">GitHub Releases</a>
+        <a href="https://t.me/SpaceraySupport" target="_blank" rel="noreferrer">Telegram</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var cur = (function () {
+        try {
+          var saved = localStorage.getItem('spaceray_site_lang');
+          if (saved === 'ru' || saved === 'en') return saved;
+        } catch (e) {}
+        return (navigator.language || '').toLowerCase().startsWith('ru') ? 'ru' : 'en';
+      })();
+
+      var dict = {
+        ru: {
+          skipToMain: 'Перейти к содержимому',
+          navDownload: 'Скачать',
+          navHelp: 'Помощь и FAQ',
+          navPrivacy: 'Конфиденциальность',
+          allReleases: 'Все версии',
+          pageTitle: 'Политика конфиденциальности',
+          pageSub: 'Обновлено: 8 декабря 2026 г. Кратко и честно о том, какие данные хранятся в приложении Spaceray и на сайте загрузки.',
+          c1Title: 'Что хранится локально',
+          c1Intro: 'Все пользовательские данные сохраняются на вашем устройстве:',
+          c1l1: 'ссылка вашей подписки и список локаций;',
+          c1l2: 'список приложений и правила маршрутизации;',
+          c1l3: 'настройки интерфейса, автозапуска и режимов TUN / Proxy.',
+          c1Note: 'На Windows чувствительные параметры локального прокси шифруются средствами ОС (safeStorage) и удаляются при сбросе настроек.',
+          c2Title: 'Сетевые запросы клиента',
+          c2Intro: 'Приложение выполняет только необходимые для работы соединения:',
+          c2l1: 'обращение к серверу вашей подписки при её обновлении;',
+          c2l2: 'подключение к выбранному VPN-узлу и замер пинга;',
+          c2l3: 'проверка новых версий через GitHub Releases.',
+          c3Title: 'Телеметрия и отчёты об ошибках',
+          c3p1: 'Скрытая рекламная или поведенческая телеметрия в Spaceray отсутствует.',
+          c3p2: 'Пожелания по приложению и ручные диагностические отчёты отправляются только по вашему явному действию в настройках. Не вставляйте приватные ссылки подписок в текст отчётов.',
+          c4Title: 'Сайт загрузки (GitHub Pages)',
+          c4l1: 'На сайте нет рекламных трекеров, пикселей и маркетинговых cookies.',
+          c4l2: 'В localStorage браузера хранится только выбранный язык (RU / EN).',
+          c4l3: 'Технические логи доставки страниц и скачивания файлов обрабатываются инфраструктурой GitHub Pages / GitHub Releases.',
+          contactTitle: 'Контакты по вопросам приватности и безопасности',
+          contactBody: 'Если у вас есть вопросы по обработке данных или вы обнаружили уязвимость, напишите напрямую в',
+          contactOr: 'или ознакомьтесь с'
+        },
+        en: {
+          skipToMain: 'Skip to main content',
+          navDownload: 'Download',
+          navHelp: 'Help & FAQ',
+          navPrivacy: 'Privacy',
+          allReleases: 'Releases',
+          pageTitle: 'Privacy Policy',
+          pageSub: 'Updated: December 8, 2026. Clear summary of what Spaceray stores locally and how the download website works.',
+          c1Title: 'Stored Locally on Your Device',
+          c1Intro: 'Your personal settings remain on your device:',
+          c1l1: 'your subscription URL and fetched server list;',
+          c1l2: 'per-app routing selections and custom domain/IP rules;',
+          c1l3: 'UI preferences, autostart, and TUN / Proxy mode settings.',
+          c1Note: 'On Windows, sensitive local proxy credentials are encrypted using OS storage (safeStorage) and cleared when resetting settings.',
+          c2Title: 'Client Network Requests',
+          c2Intro: 'The client only connects to endpoints required to operate:',
+          c2l1: 'your subscription server when importing or refreshing nodes;',
+          c2l2: 'your chosen VPN server and ping checks;',
+          c2l3: 'GitHub Releases when checking for app updates.',
+          c3Title: 'Telemetry & Error Reports',
+          c3p1: 'Spaceray contains no hidden advertising or behavioral telemetry.',
+          c3p2: 'Feedback and manual diagnostic reports are sent only when explicitly triggered by you in Settings. Never include private subscription URLs in reports.',
+          c4Title: 'Download Website (GitHub Pages)',
+          c4l1: 'No ad trackers, analytics pixels, or marketing cookies are used.',
+          c4l2: 'Browser localStorage only stores your chosen language (RU / EN).',
+          c4l3: 'Standard page delivery and file download logs are handled by GitHub Pages / GitHub Releases.',
+          contactTitle: 'Privacy & Security Contacts',
+          contactBody: 'For privacy questions or responsible vulnerability disclosure, contact',
+          contactOr: 'or review'
+        }
+      };
+
+      var btn = document.getElementById('langToggle');
+      function applyLang(l) {
+        cur = l;
+        try { localStorage.setItem('spaceray_site_lang', l); } catch (e) {}
+        document.documentElement.lang = l;
+        btn.textContent = l === 'ru' ? 'EN' : 'RU';
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n');
+          if (dict[l] && dict[l][key]) el.textContent = dict[l][key];
+        });
+      }
+      btn.addEventListener('click', function () {
+        applyLang(cur === 'ru' ? 'en' : 'ru');
+      });
+      applyLang(cur);
+    })();
+  </script>
+</body>
+</html>

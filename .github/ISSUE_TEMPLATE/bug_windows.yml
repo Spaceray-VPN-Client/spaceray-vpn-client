@@ -1,0 +1,65 @@
+name: Ошибка в Windows-клиенте
+description: Сообщить о проблеме в SpacerayVPN для Windows
+title: "[Windows] "
+labels: ["bug", "windows"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Важно:** никогда не вставляйте сюда приватные ссылки подписок, ключи (`vless://`, `vmess://`, `trojan://`) или полные JSON-конфигурации.
+        > Перед созданием тикета проверьте [Помощь и FAQ](https://spaceray-vpn-client.github.io/spaceray-vpn-client/help.html).
+
+  - type: input
+    id: app_version
+    attributes:
+      label: Версия SpacerayVPN
+      placeholder: например, 1.0.2
+    validations:
+      required: true
+
+  - type: input
+    id: os_version
+    attributes:
+      label: Версия Windows
+      placeholder: например, Windows 11 23H2 x64
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Режим подключения
+      options:
+        - TUN (Весь компьютер)
+        - TUN (Только выбранные программы)
+        - Proxy
+        - Не подключается ни в одном режиме
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+      placeholder: |
+        1. Открыл приложение и выбрал режим...
+        2. Нажал подключение...
+        3. Возникла ошибка...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Ожидаемый и фактический результат
+      placeholder: Что должно было произойти и что произошло на самом деле.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: Проверка приватности
+      options:
+        - label: Я проверил(а), что в описании и на скриншотах нет приватных ссылок подписок, ключей и секретов.
+          required: true

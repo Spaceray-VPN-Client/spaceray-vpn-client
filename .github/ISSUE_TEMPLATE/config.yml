@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Помощь и FAQ
+    url: https://spaceray-vpn-client.github.io/spaceray-vpn-client/help.html
+    about: Инструкции по установке, TUN, импорту подписки, восстановлению сети и проверке SHA-256
+  - name: Поддержка в Telegram
+    url: https://t.me/SpaceraySupport
+    about: Быстрая помощь по подключению и приватным вопросам (не публикуйте подписки на GitHub)

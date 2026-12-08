@@ -1,0 +1,21 @@
+{
+  "name": "Spaceray VPN",
+  "short_name": "Spaceray",
+  "description": "Кроссплатформенный прокси-клиент на базе Xray-core для Windows и Android",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#f97316",
+  "icons": [
+    {
+      "src": "./assets/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

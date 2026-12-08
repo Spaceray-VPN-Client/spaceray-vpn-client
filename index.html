@@ -3,485 +3,116 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Spaceray — Клиент на базе Xray-core</title>
-  <link rel="icon" type="image/png" href="./assets/icon.png" />
-  <style>
-    @font-face {
-      font-family: 'SpacerayPixel';
-      src: url('./assets/press_start_2p.ttf') format('truetype');
-      font-weight: normal;
-      font-style: normal;
-      font-display: swap;
-    }
-
-    :root {
-      --bg: #070b14;
-      --card: #0d1422;
-      --card-2: #090e1a;
-      --border: rgba(148, 163, 184, 0.14);
-      --border-accent: rgba(249, 115, 22, 0.45);
-      --accent: #f97316;
-      --accent-hover: #ea580c;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --subtle: #64748b;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      min-height: 100vh;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-      background:
-        radial-gradient(860px 440px at 50% -120px, rgba(249, 115, 22, 0.14), transparent 65%),
-        var(--bg);
-      color: var(--text);
-      line-height: 1.5;
-      display: flex;
-      flex-direction: column;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 820px;
-      margin: 0 auto;
-      padding: 24px 20px 40px;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 20px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: inherit;
-    }
-
-    .brand img {
-      width: 34px;
-      height: 34px;
-      object-fit: contain;
-    }
-
-    .pixel-brand {
-      font-family: 'SpacerayPixel', monospace;
-      color: var(--accent);
-      text-shadow: 1.5px 1.5px 0 #090f1a, 3px 3px 0 #7c2d12;
-      letter-spacing: 0.04em;
-    }
-
-    .topbar-title {
-      font-size: 12px;
-      line-height: 1.2;
-    }
-
-    .top-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .lang-btn, .ghost-link {
-      background: var(--card);
-      border: 1px solid var(--border);
-      color: var(--muted);
-      padding: 7px 12px;
-      border-radius: 10px;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      text-decoration: none;
-      transition: border-color .15s ease, color .15s ease, background .15s ease;
-    }
-
-    .lang-btn:hover, .ghost-link:hover {
-      color: var(--text);
-      border-color: rgba(148, 163, 184, 0.35);
-      background: #111b2e;
-    }
-
-    .hero {
-      text-align: center;
-      padding: 36px 12px 20px;
-    }
-
-    .hero-logo {
-      width: 92px;
-      height: 92px;
-      object-fit: contain;
-      margin: 0 auto 16px;
-      display: block;
-      filter: drop-shadow(0 14px 30px rgba(249, 115, 22, 0.22));
-    }
-
-    .hero h1 {
-      font-size: clamp(20px, 3.6vw, 28px);
-      line-height: 1.35;
-      margin-bottom: 10px;
-    }
-
-    .hero p {
-      color: var(--muted);
-      font-size: 15px;
-    }
-
-    .beta-banner {
-      margin: 0 auto 20px;
-      padding: 12px 15px;
-      border-radius: 12px;
-      background: rgba(234, 179, 8, 0.08);
-      border: 1px solid rgba(234, 179, 8, 0.35);
-      color: #fde68a;
-      font-size: 12.5px;
-      line-height: 1.5;
-    }
-
-    .downloads {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-      margin: 0 0 14px;
-    }
-
-    @media (max-width: 680px) {
-      .downloads { grid-template-columns: 1fr; }
-    }
-
-    .dl-card {
-      background: rgba(13, 20, 34, 0.92);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-    }
-
-    .dl-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .dl-platform {
-      font-size: 18px;
-      font-weight: 700;
-    }
-
-    .dl-meta {
-      font-size: 12px;
-      color: var(--muted);
-      margin-top: 3px;
-    }
-
-    .ver-badge {
-      font-size: 11px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      color: #fdba74;
-      background: rgba(249, 115, 22, 0.12);
-      border: 1px solid var(--border-accent);
-      padding: 4px 9px;
-      border-radius: 999px;
-      white-space: nowrap;
-    }
-
-    .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      width: 100%;
-      padding: 13px 16px;
-      border-radius: 12px;
-      background: var(--accent);
-      color: #fff;
-      font-weight: 700;
-      font-size: 14px;
-      text-decoration: none;
-      transition: background .15s ease, transform .1s ease;
-    }
-
-    .btn-primary:hover {
-      background: var(--accent-hover);
-    }
-
-    .btn-primary:active {
-      transform: scale(0.99);
-    }
-
-    .sub-links {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 11.5px;
-      color: var(--subtle);
-      padding: 0 2px;
-    }
-
-    .sub-links a {
-      color: var(--muted);
-      text-decoration: none;
-    }
-
-    .sub-links a:hover {
-      color: #fff;
-      text-decoration: underline;
-    }
-
-    .upcoming-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      margin-bottom: 20px;
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .soon-pill {
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: rgba(13, 20, 34, 0.8);
-      border: 1px solid var(--border);
-      color: var(--muted);
-    }
-
-    .changelog-box, .faq-box, .steps-box {
-      margin-bottom: 14px;
-      border-radius: 14px;
-      background: rgba(13, 20, 34, 0.68);
-      border: 1px solid var(--border);
-      padding: 12px 15px;
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .previews {
-      display: grid;
-      grid-template-columns: 1.55fr 0.72fr;
-      gap: 14px;
-      margin-bottom: 18px;
-      align-items: stretch;
-    }
-
-    @media (max-width: 720px) {
-      .previews { grid-template-columns: 1fr; }
-    }
-
-    .preview-card {
-      background: rgba(13, 20, 34, 0.78);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 10px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .preview-card span {
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--muted);
-      padding: 0 4px;
-    }
-
-    .preview-card img {
-      width: 100%;
-      height: 290px;
-      object-fit: cover;
-      object-position: center;
-      border-radius: 10px;
-      border: 1px solid rgba(148, 163, 184, 0.12);
-      display: block;
-    }
-
-    .preview-card.android img {
-      object-fit: contain;
-      background: #070b14;
-    }
-
-    .steps-box ol {
-      padding-left: 18px;
-      display: grid;
-      gap: 4px;
-      color: #cbd5e1;
-      font-size: 12px;
-    }
-
-    .changelog-title {
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: #cbd5e1;
-      margin-bottom: 8px;
-    }
-
-    .changelog-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
-
-    @media (max-width: 680px) {
-      .changelog-grid { grid-template-columns: 1fr; }
-    }
-
-    .changelog-item h4 {
-      font-size: 12px;
-      color: #fff;
-      margin-bottom: 4px;
-    }
-
-    .changelog-item pre {
-      font-family: inherit;
-      white-space: pre-wrap;
-      font-size: 11.5px;
-      color: var(--muted);
-      line-height: 1.45;
-    }
-
-    details summary {
-      cursor: pointer;
-      font-weight: 600;
-      color: #cbd5e1;
-      outline: none;
-    }
-
-    details p {
-      margin-top: 8px;
-      font-size: 11.5px;
-      line-height: 1.5;
-      color: var(--muted);
-    }
-
-    .legal {
-      margin-bottom: 18px;
-      padding: 14px 16px;
-      border-radius: 14px;
-      background: rgba(13, 20, 34, 0.58);
-      border: 1px solid var(--border);
-      font-size: 11.5px;
-      line-height: 1.55;
-      color: var(--muted);
-    }
-
-    .legal strong {
-      display: block;
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: #cbd5e1;
-      margin-bottom: 4px;
-    }
-
-    .footer {
-      padding-top: 18px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 12px;
-      color: var(--subtle);
-    }
-
-    .footer a {
-      color: var(--muted);
-      text-decoration: none;
-    }
-
-    .footer a:hover {
-      color: #fff;
-    }
-  </style>
+  <title>Spaceray — Клиент для Windows и Android на базе Xray-core</title>
+  <meta name="description" content="Официальная страница загрузки Spaceray VPN для Windows и Android на базе Xray-core. Проверенные релизы с SHA-256, режимы TUN и Proxy, помощь и политика конфиденциальности." />
+  <meta name="theme-color" content="#070b14" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Spaceray — Клиент на базе Xray-core" />
+  <meta property="og:description" content="Загрузка официальных версий Spaceray для Windows и Android с проверкой контрольных сумм SHA-256." />
+  <meta property="og:image" content="./assets/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Spaceray — Клиент на базе Xray-core" />
+  <meta name="twitter:description" content="Официальные загрузки для Windows и Android с SHA-256." />
+  <meta name="twitter:image" content="./assets/og-preview.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon-180.png" />
+  <link rel="manifest" href="./site.webmanifest" />
+  <link rel="stylesheet" href="./assets/site.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToMain">Перейти к содержимому</a>
+
   <div class="container">
     <header class="topbar">
       <a class="brand" href="./">
-        <img src="./assets/icon.png" alt="Spaceray" />
+        <img src="./assets/icon.png" alt="Spaceray" width="34" height="34" />
         <span class="pixel-brand topbar-title">SPACERAY</span>
       </a>
 
-      <div class="top-actions">
-        <a id="releasesLink" class="ghost-link" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases" target="_blank" rel="noreferrer" data-i18n="allReleases">Все версии</a>
-        <a class="ghost-link" href="https://t.me/SpaceraySupport" target="_blank" rel="noreferrer" data-i18n="support">Поддержка</a>
-        <button id="langToggle" class="lang-btn" type="button">EN</button>
-      </div>
+      <nav class="top-nav" aria-label="Основная навигация">
+        <a class="nav-link active" href="./" aria-current="page" data-i18n="navDownload">Скачать</a>
+        <a class="nav-link" href="./help.html" data-i18n="navHelp">Помощь и FAQ</a>
+        <a class="nav-link" href="./privacy.html" data-i18n="navPrivacy">Конфиденциальность</a>
+        <a id="releasesLink" class="nav-link" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases" target="_blank" rel="noreferrer" data-i18n="allReleases">Все версии</a>
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">EN</button>
+      </nav>
     </header>
 
-    <main>
+    <main id="main-content">
       <section class="hero">
-        <img class="hero-logo" src="./assets/icon.png" alt="Spaceray Logo" />
+        <img class="hero-logo" src="./assets/icon.png" alt="Логотип Spaceray" width="88" height="88" />
         <h1 class="pixel-brand">SPACERAY</h1>
         <p data-i18n="subtitle">Кроссплатформенный прокси-клиент на базе Xray-core</p>
       </section>
 
-      <div class="beta-banner" data-i18n="betaNotice">
-        Приложение находится в бета-версии и будет активно дорабатываться — в первую очередь учитываются ваши пожелания. Отправить пожелания и предложения можно анонимно прямо в приложении (Настройки → Пожелания по приложению). В дальнейшем появятся версии для iOS и macOS.
+      <div class="beta-banner" role="note">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;margin-top:2px" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        <span data-i18n="betaNotice">
+          Приложение находится в бета-версии и активно дорабатывается — в первую очередь учитываются ваши пожелания. Отправить идеи можно прямо в приложении (Настройки → Пожелания по приложению) или через GitHub Issues.
+        </span>
       </div>
 
-      <section class="downloads">
+      <section class="downloads" aria-label="Загрузки">
         <article class="dl-card">
           <div class="dl-head">
             <div>
-              <div class="dl-platform">Windows</div>
+              <div class="dl-platform">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                <span>Windows</span>
+              </div>
               <div class="dl-meta" data-i18n="winMeta">Windows 10 / 11 • x64 • Setup</div>
             </div>
             <span id="winVersionBadge" class="ver-badge">v1.0.1</span>
           </div>
 
           <a id="winDownloadBtn" class="btn-primary" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/Spaceray-1.0.1-setup.exe" target="_blank" rel="noreferrer">
-            <span data-i18n="downloadWin">Последняя версия для Windows</span>
-            <span id="winSize" style="font-size:12px;opacity:.9;font-weight:500">(163 MB)</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span data-i18n="downloadWin">Скачать для Windows</span>
+            <span id="winSize" class="dl-size">(163 MB)</span>
           </a>
+
+          <div id="winShaRow" class="sha-row" style="display:none">
+            <span id="winShaText" class="sha-val" title="SHA-256">SHA-256: —</span>
+            <button id="winShaCopy" class="copy-btn" type="button" data-i18n="copySha">Копировать</button>
+          </div>
 
           <div class="sub-links">
             <a id="winPortableLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/Spaceray-1.0.1-win-x64.zip" target="_blank" rel="noreferrer">
-              Portable (.zip) <span id="winZipSize"></span>
+              Portable <span id="winZipSize"></span>
             </a>
             <span id="winDownloadsCount" style="color:var(--muted)"></span>
-            <a id="winShaLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/SHA256SUMS.txt" target="_blank" rel="noreferrer">SHA-256</a>
+            <a id="winShaLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/SHA256SUMS.txt" target="_blank" rel="noreferrer">SHA256SUMS.txt</a>
           </div>
         </article>
 
         <article class="dl-card">
           <div class="dl-head">
             <div>
-              <div class="dl-platform">Android</div>
-              <div class="dl-meta" data-i18n="andMeta">Android 8.0+ • APK</div>
+              <div class="dl-platform">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                <span>Android</span>
+              </div>
+              <div class="dl-meta" data-i18n="andMeta">Android 8.0+ • Universal APK</div>
             </div>
-            <span id="andVersionBadge" class="ver-badge">v1.0.1</span>
+            <span id="andVersionBadge" class="ver-badge">v1.0.5</span>
           </div>
 
-          <a id="andDownloadBtn" class="btn-primary" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.1/Spaceray-1.0.1.apk" target="_blank" rel="noreferrer">
-            <span data-i18n="downloadAnd">Последняя версия для Android</span>
-            <span id="andSize" style="font-size:12px;opacity:.9;font-weight:500">(57 MB)</span>
+          <a id="andDownloadBtn" class="btn-primary" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.5/Spaceray-1.0.5.apk" target="_blank" rel="noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span data-i18n="downloadAnd">Скачать для Android</span>
+            <span id="andSize" class="dl-size">(21 MB)</span>
           </a>
+
+          <div id="andShaRow" class="sha-row" style="display:none">
+            <span id="andShaText" class="sha-val" title="SHA-256">SHA-256: —</span>
+            <button id="andShaCopy" class="copy-btn" type="button" data-i18n="copySha">Копировать</button>
+          </div>
 
           <div class="sub-links">
             <span>Universal APK</span>
             <span id="andDownloadsCount" style="color:var(--muted)"></span>
-            <a id="andShaLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.1/SHA256SUMS.txt" target="_blank" rel="noreferrer">SHA-256</a>
+            <a id="andShaLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.5/SHA256SUMS.txt" target="_blank" rel="noreferrer">SHA256SUMS.txt</a>
           </div>
         </article>
       </section>
@@ -491,8 +122,29 @@
         <span class="soon-pill" data-i18n="macSoon">macOS — Скоро</span>
       </div>
 
-      <section class="steps-box">
-        <div class="changelog-title" data-i18n="howTitle">Как подключиться</div>
+      <section class="card-box">
+        <h2 class="card-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          <span data-i18n="verifyTitle">Проверка подлинности загрузок (SHA-256)</span>
+        </h2>
+        <p data-i18n="verifyIntro">
+          Каждая сборка публикуется с контрольной суммой SHA-256. На этапе бета-версии установщик Windows пока не подписан платным EV-сертификатом (подпись планируется после выхода из беты), поэтому сверка SHA-256 гарантирует, что файл совпадает с официальным релизом.
+        </p>
+        <div class="code-block">
+          <code id="psVerifyCmd">Get-FileHash .\Spaceray-1.0.1-setup.exe -Algorithm SHA256</code>
+          <button id="copyPsCmd" class="copy-btn" type="button" data-i18n="copyCmd">Копировать</button>
+        </div>
+        <p style="margin-top:8px">
+          <span data-i18n="verifyMorePrefix">Подробная инструкция по проверке, правам TUN и решению ошибок — на странице</span>
+          <a class="inline-link" href="./help.html" data-i18n="navHelp">Помощь и FAQ</a>.
+        </p>
+      </section>
+
+      <section class="card-box">
+        <h2 class="card-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2" aria-hidden="true"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          <span data-i18n="howTitle">Как подключиться</span>
+        </h2>
         <ol>
           <li data-i18n="step1">Скачайте и установите приложение для Windows или Android.</li>
           <li data-i18n="step2">Вставьте ссылку вашей подписки при первом запуске или в настройках.</li>
@@ -500,62 +152,76 @@
         </ol>
       </section>
 
-      <section id="changelogSection" class="changelog-box" style="display:none">
-        <div class="changelog-title" data-i18n="changelogTitle">Что нового</div>
+      <section id="changelogSection" class="card-box" style="display:none">
+        <h2 class="card-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span data-i18n="changelogTitle">Что нового в последних версиях</span>
+        </h2>
         <div class="changelog-grid">
           <div id="winChangelogItem" class="changelog-item" style="display:none">
-            <h4 id="winChangelogHead">Windows</h4>
+            <h3 id="winChangelogHead">Windows</h3>
             <pre id="winChangelogBody"></pre>
           </div>
           <div id="andChangelogItem" class="changelog-item" style="display:none">
-            <h4 id="andChangelogHead">Android</h4>
+            <h3 id="andChangelogHead">Android</h3>
             <pre id="andChangelogBody"></pre>
           </div>
         </div>
       </section>
 
-      <section class="steps-box">
-        <div class="changelog-title" data-i18n="reqTitle">Системные требования и поддержка форматов</div>
-        <ol style="list-style:none;padding-left:0">
-          <li data-i18n="reqWin">• Windows: Windows 10 / 11 (x64), права администратора для режима TUN</li>
-          <li data-i18n="reqAnd">• Android: Android 8.0 и выше</li>
-          <li data-i18n="reqProto">• Форматы и протоколы: ссылки подписок, JSON-подписки с балансировщиками, VLESS (Reality, XHTTP, WS, gRPC), VMess, Trojan, Clash</li>
-        </ol>
+      <section class="card-box">
+        <h2 class="card-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>
+          <span data-i18n="reqTitle">Системные требования и протоколы</span>
+        </h2>
+        <ul>
+          <li data-i18n="reqWin">Windows: Windows 10 / 11 (x64), права администратора для режима TUN</li>
+          <li data-i18n="reqAnd">Android: Android 8.0 и выше</li>
+          <li data-i18n="reqProto">Поддержка: ссылки подписок, JSON-подписки с балансировщиками, VLESS (Reality, XHTTP, WS, gRPC), VMess, Trojan, Clash</li>
+        </ul>
       </section>
 
-      <details class="faq-box">
-        <summary data-i18n="faqProxyTitle">В чём разница между режимами Proxy и TUN на Windows?</summary>
-        <p data-i18n="faqProxyBody">
-          Proxy подходит для браузеров и выбранных приложений, а TUN (Wintun) направляет через туннель весь сетевой трафик компьютера, включая игры и программы без поддержки системного прокси.
-        </p>
-      </details>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>
+            <span data-i18n="faqProxyTitle">В чём разница между режимами Proxy и TUN на Windows?</span>
+            <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="faq-body">
+            <p data-i18n="faqProxyBody">
+              Режим Proxy работает только для программ, поддерживающих системный прокси Windows (браузеры, Telegram). Режим TUN (Wintun) работает для любых программ, включая игры и IDE, и поддерживает выбор «Весь компьютер» или «Только выбранные программы».
+            </p>
+          </div>
+        </details>
 
-      <details class="faq-box">
-        <summary data-i18n="faqRepairTitle">Что делать, если после сбоя не открываются сайты или где взять подписку?</summary>
-        <p>
-          <span data-i18n="faqRepairBody">Откройте «Настройки → Восстановить настройки Windows» — это сбросит зависший системный прокси, маршруты и кэш DNS. Получить подписку можно в</span>
-          <a href="https://t.me/SpacerayBot" target="_blank" rel="noreferrer" style="color:#fdba74;text-decoration:underline">Telegram</a>.
-        </p>
-      </details>
-
-      <details class="faq-box">
-        <summary data-i18n="smartScreenTitle">Если Windows SmartScreen показывает предупреждение при запуске</summary>
-        <p data-i18n="smartScreenBody">
-          Пока установщик не подписан платным EV-сертификатом, Windows Defender SmartScreen может выдать предупреждение. Нажмите «Подробнее» → «Выполнить в любом случае». Сверить контрольную сумму файла можно по SHA256SUMS.txt в релизе.
-        </p>
-      </details>
+        <details class="faq-item">
+          <summary>
+            <span data-i18n="smartScreenTitle">Если Windows SmartScreen показывает предупреждение при запуске</span>
+            <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="faq-body">
+            <p data-i18n="smartScreenBody">
+              Нажмите «Подробнее» → «Выполнить в любом случае». Перед запуском вы можете сверить контрольную сумму файла с SHA-256 на этой странице или в файле SHA256SUMS.txt в релизе.
+            </p>
+          </div>
+        </details>
+      </div>
     </main>
 
     <section class="legal">
-      <strong data-i18n="legalTitle">Правовая информация</strong>
+      <strong data-i18n="legalTitle">Правовая информация и приватность</strong>
       <span data-i18n="legalText">
         Клиент Spaceray создан исключительно для работы с пользовательскими подписками в образовательных и научных целях. Пользователи полностью несут ответственность за свои действия и обязаны соблюдать местное законодательство.
       </span>
+      <a class="inline-link" href="./privacy.html" data-i18n="navPrivacy" style="margin-left:6px">Политика конфиденциальности</a>
     </section>
 
     <footer class="footer">
       <a id="profileLink" href="https://github.com/Spaceray-VPN-Client" target="_blank" rel="noreferrer">Spaceray</a>
-      <div style="display:flex;gap:16px">
+      <div class="footer-links">
+        <a href="./help.html" data-i18n="navHelp">Помощь и FAQ</a>
+        <a href="./privacy.html" data-i18n="navPrivacy">Конфиденциальность</a>
+        <a id="issuesLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/issues/new/choose" target="_blank" rel="noreferrer" data-i18n="reportBug">Сообщить об ошибке</a>
         <a id="footerReleases" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases" target="_blank" rel="noreferrer">GitHub Releases</a>
         <a href="https://t.me/SpaceraySupport" target="_blank" rel="noreferrer">Telegram</a>
       </div>
@@ -584,12 +250,19 @@
       var els = {
         releasesLink: document.getElementById('releasesLink'),
         footerReleases: document.getElementById('footerReleases'),
+        issuesLink: document.getElementById('issuesLink'),
         profileLink: document.getElementById('profileLink'),
         winDownloadBtn: document.getElementById('winDownloadBtn'),
         winPortableLink: document.getElementById('winPortableLink'),
         winShaLink: document.getElementById('winShaLink'),
+        winShaRow: document.getElementById('winShaRow'),
+        winShaText: document.getElementById('winShaText'),
+        winShaCopy: document.getElementById('winShaCopy'),
         andDownloadBtn: document.getElementById('andDownloadBtn'),
         andShaLink: document.getElementById('andShaLink'),
+        andShaRow: document.getElementById('andShaRow'),
+        andShaText: document.getElementById('andShaText'),
+        andShaCopy: document.getElementById('andShaCopy'),
         winVersionBadge: document.getElementById('winVersionBadge'),
         andVersionBadge: document.getElementById('andVersionBadge'),
         winSize: document.getElementById('winSize'),
@@ -597,6 +270,8 @@
         winDownloadsCount: document.getElementById('winDownloadsCount'),
         andSize: document.getElementById('andSize'),
         andDownloadsCount: document.getElementById('andDownloadsCount'),
+        psVerifyCmd: document.getElementById('psVerifyCmd'),
+        copyPsCmd: document.getElementById('copyPsCmd'),
         changelogSection: document.getElementById('changelogSection'),
         winChangelogItem: document.getElementById('winChangelogItem'),
         winChangelogHead: document.getElementById('winChangelogHead'),
@@ -608,161 +283,254 @@
 
       els.releasesLink.href = repoBase + '/releases';
       els.footerReleases.href = repoBase + '/releases';
+      els.issuesLink.href = repoBase + '/issues/new/choose';
       els.profileLink.href = 'https://github.com/' + repoInfo.owner;
+
+      var cur = (function () {
+        try {
+          var saved = localStorage.getItem('spaceray_site_lang');
+          if (saved === 'ru' || saved === 'en') return saved;
+        } catch (e) {}
+        return (navigator.language || '').toLowerCase().startsWith('ru') ? 'ru' : 'en';
+      })();
+
+      var cachedData = null;
 
       function formatMb(bytes) {
         if (!bytes || bytes <= 0) return '';
         return '(' + Math.round(bytes / (1024 * 1024)) + ' MB)';
       }
 
-      function cleanVer(tag) {
-        return String(tag || '').replace(/^(win|windows|android)-/i, '').replace(/^v/i, '');
+      function wireCopyButton(btn, getText) {
+        btn.addEventListener('click', function () {
+          var val = getText();
+          if (!val) return;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(val).catch(function () {});
+          }
+          btn.classList.add('copied');
+          btn.textContent = cur === 'ru' ? 'Скопировано' : 'Copied';
+          setTimeout(function () {
+            btn.classList.remove('copied');
+            btn.textContent = cur === 'ru' ? 'Копировать' : 'Copy';
+          }, 1800);
+        });
       }
 
-      fetch('https://api.github.com/repos/' + repoInfo.owner + '/' + repoInfo.repo + '/releases?per_page=30')
+      var winShaValue = '';
+      var andShaValue = '';
+      wireCopyButton(els.winShaCopy, function () { return winShaValue; });
+      wireCopyButton(els.andShaCopy, function () { return andShaValue; });
+      wireCopyButton(els.copyPsCmd, function () { return els.psVerifyCmd.textContent; });
+
+      function renderReleaseData(data) {
+        if (!data) return;
+        cachedData = data;
+        var win = data.windows;
+        var andr = data.android;
+
+        if (win && win.installer) {
+          var wv = 'v' + win.version;
+          els.winVersionBadge.textContent = wv;
+          els.winDownloadBtn.href = win.installer.url;
+          els.winSize.textContent = formatMb(win.installer.size);
+          els.psVerifyCmd.textContent = 'Get-FileHash .\\' + win.installer.name + ' -Algorithm SHA256';
+          var wTotal = (win.installer.downloads || 0) + (win.portable ? (win.portable.downloads || 0) : 0);
+          if (wTotal > 0) els.winDownloadsCount.textContent = wTotal + (cur === 'ru' ? ' скач.' : ' dl');
+          if (win.installer.sha256) {
+            winShaValue = win.installer.sha256;
+            els.winShaText.textContent = 'SHA-256: ' + win.installer.sha256;
+            els.winShaText.title = win.installer.sha256;
+            els.winShaRow.style.display = 'flex';
+          }
+          if (win.portable && win.portable.url) {
+            els.winPortableLink.href = win.portable.url;
+            els.winZipSize.textContent = formatMb(win.portable.size);
+            els.winPortableLink.style.display = '';
+          } else {
+            els.winPortableLink.style.display = 'none';
+          }
+          if (win.checksums_url) {
+            els.winShaLink.href = win.checksums_url;
+            els.winShaLink.style.display = '';
+          } else {
+            els.winShaLink.style.display = 'none';
+          }
+          if (win.changelog) {
+            els.changelogSection.style.display = '';
+            els.winChangelogItem.style.display = '';
+            els.winChangelogHead.textContent = 'Windows ' + wv;
+            els.winChangelogBody.textContent = win.changelog;
+          }
+        }
+
+        if (andr && andr.apk) {
+          var av = 'v' + andr.version;
+          els.andVersionBadge.textContent = av;
+          els.andDownloadBtn.href = andr.apk.url;
+          els.andSize.textContent = formatMb(andr.apk.size);
+          var aTotal = andr.apk.downloads || 0;
+          if (aTotal > 0) els.andDownloadsCount.textContent = aTotal + (cur === 'ru' ? ' скач.' : ' dl');
+          if (andr.apk.sha256) {
+            andShaValue = andr.apk.sha256;
+            els.andShaText.textContent = 'SHA-256: ' + andr.apk.sha256;
+            els.andShaText.title = andr.apk.sha256;
+            els.andShaRow.style.display = 'flex';
+          }
+          if (andr.checksums_url) {
+            els.andShaLink.href = andr.checksums_url;
+            els.andShaLink.style.display = '';
+          } else {
+            els.andShaLink.style.display = 'none';
+          }
+          if (andr.changelog) {
+            els.changelogSection.style.display = '';
+            els.andChangelogItem.style.display = '';
+            els.andChangelogHead.textContent = 'Android ' + av;
+            els.andChangelogBody.textContent = andr.changelog;
+          }
+        }
+      }
+
+      // 1) Читаем локальный releases.json (не зависит от лимитов GitHub API)
+      // 2) Фолбэк на GitHub API, если releases.json недоступен
+      fetch('./releases.json', { cache: 'no-cache' })
         .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) {
+          if (data && (data.windows || data.android)) {
+            renderReleaseData(data);
+            return null;
+          }
+          return fetch('https://api.github.com/repos/' + repoInfo.owner + '/' + repoInfo.repo + '/releases?per_page=20')
+            .then(function (r) { return r.ok ? r.json() : null; });
+        })
         .then(function (releases) {
           if (!Array.isArray(releases)) return;
-          var winRel = null;
-          var andRel = null;
+          var cleanVer = function (t) { return String(t || '').replace(/^(win|windows|android)-/i, '').replace(/^v/i, ''); };
+          var getSha = function (a) {
+            var m = String(a && a.digest || '').match(/^sha256:([a-f0-9]{64})$/i);
+            return m ? m[1].toLowerCase() : '';
+          };
+          var out = { windows: null, android: null };
           for (var i = 0; i < releases.length; i++) {
             var rel = releases[i];
             if (!rel || rel.draft || rel.prerelease) continue;
             var tag = String(rel.tag_name || '');
             var assets = Array.isArray(rel.assets) ? rel.assets : [];
-            var exeAsset = assets.find(function (a) { return /\.exe$/i.test(String(a.name || '')); });
-            var zipAsset = assets.find(function (a) { return /\.zip$/i.test(String(a.name || '')); });
-            var shaAsset = assets.find(function (a) { return /sha256/i.test(String(a.name || '')); });
-            var apkAsset = assets.find(function (a) { return /\.apk$/i.test(String(a.name || '')); });
-            if (!winRel && (/^win/i.test(tag) || exeAsset) && exeAsset) {
-              winRel = { tag: tag, body: String(rel.body || '').trim(), asset: exeAsset, zip: zipAsset, sha: shaAsset };
+            var exe = assets.find(function (a) { return /\.exe$/i.test(a.name || ''); });
+            var zip = assets.find(function (a) { return /\.zip$/i.test(a.name || ''); });
+            var sha = assets.find(function (a) { return /sha256/i.test(a.name || ''); });
+            var apk = assets.find(function (a) { return /\.apk$/i.test(a.name || ''); });
+            if (!out.windows && (/^win/i.test(tag) || exe) && exe) {
+              out.windows = {
+                tag: tag,
+                version: cleanVer(tag),
+                changelog: String(rel.body || '').trim(),
+                installer: { name: exe.name, size: exe.size, downloads: exe.download_count, url: exe.browser_download_url, sha256: getSha(exe) },
+                portable: zip ? { name: zip.name, size: zip.size, downloads: zip.download_count, url: zip.browser_download_url, sha256: getSha(zip) } : null,
+                checksums_url: sha ? sha.browser_download_url : ''
+              };
             }
-            if (!andRel && (/^android/i.test(tag) || apkAsset) && apkAsset) {
-              andRel = { tag: tag, body: String(rel.body || '').trim(), asset: apkAsset, sha: shaAsset };
-            }
-            if (winRel && andRel) break;
-          }
-          if (winRel) {
-            var wv = 'v' + cleanVer(winRel.tag);
-            els.winVersionBadge.textContent = wv;
-            els.winDownloadBtn.href = winRel.asset.browser_download_url;
-            els.winSize.textContent = formatMb(winRel.asset.size);
-            var wTotal = (winRel.asset.download_count || 0) + (winRel.zip ? (winRel.zip.download_count || 0) : 0);
-            if (wTotal > 0) els.winDownloadsCount.textContent = wTotal + (cur === 'ru' ? ' скач.' : ' dl');
-            if (winRel.zip) {
-              els.winPortableLink.href = winRel.zip.browser_download_url;
-              els.winZipSize.textContent = formatMb(winRel.zip.size);
-              els.winPortableLink.style.display = '';
-            } else {
-              els.winPortableLink.style.display = 'none';
-            }
-            if (winRel.sha) {
-              els.winShaLink.href = winRel.sha.browser_download_url;
-              els.winShaLink.style.display = '';
-            } else {
-              els.winShaLink.style.display = 'none';
-            }
-            if (winRel.body) {
-              els.changelogSection.style.display = '';
-              els.winChangelogItem.style.display = '';
-              els.winChangelogHead.textContent = 'Windows ' + wv;
-              els.winChangelogBody.textContent = winRel.body;
+            if (!out.android && (/^android/i.test(tag) || apk) && apk) {
+              out.android = {
+                tag: tag,
+                version: cleanVer(tag),
+                changelog: String(rel.body || '').trim(),
+                apk: { name: apk.name, size: apk.size, downloads: apk.download_count, url: apk.browser_download_url, sha256: getSha(apk) },
+                checksums_url: sha ? sha.browser_download_url : ''
+              };
             }
           }
-          if (andRel) {
-            var av = 'v' + cleanVer(andRel.tag);
-            els.andVersionBadge.textContent = av;
-            els.andDownloadBtn.href = andRel.asset.browser_download_url;
-            els.andSize.textContent = formatMb(andRel.asset.size);
-            var aTotal = andRel.asset.download_count || 0;
-            if (aTotal > 0) els.andDownloadsCount.textContent = aTotal + (cur === 'ru' ? ' скач.' : ' dl');
-            if (andRel.sha) {
-              els.andShaLink.href = andRel.sha.browser_download_url;
-              els.andShaLink.style.display = '';
-            } else {
-              els.andShaLink.style.display = 'none';
-            }
-            if (andRel.body) {
-              els.changelogSection.style.display = '';
-              els.andChangelogItem.style.display = '';
-              els.andChangelogHead.textContent = 'Android ' + av;
-              els.andChangelogBody.textContent = andRel.body;
-            }
-          }
+          renderReleaseData(out);
         })
         .catch(function () {});
 
       var dict = {
         ru: {
+          skipToMain: 'Перейти к содержимому',
+          navDownload: 'Скачать',
+          navHelp: 'Помощь и FAQ',
+          navPrivacy: 'Конфиденциальность',
           allReleases: 'Все версии',
-          support: 'Поддержка',
+          reportBug: 'Сообщить об ошибке',
           subtitle: 'Кроссплатформенный прокси-клиент на базе Xray-core',
-          betaNotice: 'Приложение находится в бета-версии и будет активно дорабатываться — в первую очередь учитываются ваши пожелания. Отправить пожелания и предложения можно анонимно прямо в приложении (Настройки → Пожелания по приложению). В дальнейшем появятся версии для iOS и macOS.',
+          betaNotice: 'Приложение находится в бета-версии и активно дорабатывается — в первую очередь учитываются ваши пожелания. Отправить идеи можно прямо в приложении (Настройки → Пожелания по приложению) или через GitHub Issues.',
           winMeta: 'Windows 10 / 11 • x64 • Setup',
-          andMeta: 'Android 8.0+ • APK',
-          downloadWin: 'Последняя версия для Windows',
-          downloadAnd: 'Последняя версия для Android',
+          andMeta: 'Android 8.0+ • Universal APK',
+          downloadWin: 'Скачать для Windows',
+          downloadAnd: 'Скачать для Android',
+          copySha: 'Копировать',
+          copyCmd: 'Копировать',
           iosSoon: 'iOS — Скоро',
           macSoon: 'macOS — Скоро',
+          verifyTitle: 'Проверка подлинности загрузок (SHA-256)',
+          verifyIntro: 'Каждая сборка публикуется с контрольной суммой SHA-256. На этапе бета-версии установщик Windows пока не подписан платным EV-сертификатом (подпись планируется после выхода из беты), поэтому сверка SHA-256 гарантирует, что файл совпадает с официальным релизом.',
+          verifyMorePrefix: 'Подробная инструкция по проверке, правам TUN и решению ошибок — на странице',
           howTitle: 'Как подключиться',
           step1: 'Скачайте и установите приложение для Windows или Android.',
           step2: 'Вставьте ссылку вашей подписки при первом запуске или в настройках.',
           step3: 'Выберите «Автовыбор локации» или нужную страну и нажмите подключение.',
-          reqTitle: 'Системные требования и поддержка форматов',
-          reqWin: '• Windows: Windows 10 / 11 (x64), права администратора для режима TUN',
-          reqAnd: '• Android: Android 8.0 и выше',
-          reqProto: '• Форматы и протоколы: ссылки подписок, JSON-подписки с балансировщиками, VLESS (Reality, XHTTP, WS, gRPC), VMess, Trojan, Clash',
+          changelogTitle: 'Что нового в последних версиях',
+          reqTitle: 'Системные требования и протоколы',
+          reqWin: 'Windows: Windows 10 / 11 (x64), права администратора для режима TUN',
+          reqAnd: 'Android: Android 8.0 и выше',
+          reqProto: 'Поддержка: ссылки подписок, JSON-подписки с балансировщиками, VLESS (Reality, XHTTP, WS, gRPC), VMess, Trojan, Clash',
           faqProxyTitle: 'В чём разница между режимами Proxy и TUN на Windows?',
-          faqProxyBody: 'Proxy подходит для браузеров и выбранных приложений, а TUN (Wintun) направляет через туннель весь сетевой трафик компьютера, включая игры и программы без поддержки системного прокси.',
-          faqRepairTitle: 'Что делать, если после сбоя не открываются сайты или где взять подписку?',
-          faqRepairBody: 'Откройте «Настройки → Восстановить настройки Windows» — это сбросит зависший системный прокси, маршруты и кэш DNS. Получить подписку можно в',
-          changelogTitle: 'Что нового',
+          faqProxyBody: 'Режим Proxy работает только для программ, поддерживающих системный прокси Windows (браузеры, Telegram). Режим TUN (Wintun) работает для любых программ, включая игры и IDE, и поддерживает выбор «Весь компьютер» или «Только выбранные программы».',
           smartScreenTitle: 'Если Windows SmartScreen показывает предупреждение при запуске',
-          smartScreenBody: 'Пока установщик не подписан платным EV-сертификатом, Windows Defender SmartScreen может выдать предупреждение. Нажмите «Подробнее» → «Выполнить в любом случае». Сверить контрольную сумму файла можно по SHA256SUMS.txt в релизе.',
-          legalTitle: 'Правовая информация',
+          smartScreenBody: 'Нажмите «Подробнее» → «Выполнить в любом случае». Перед запуском вы можете сверить контрольную сумму файла с SHA-256 на этой странице или в файле SHA256SUMS.txt в релизе.',
+          legalTitle: 'Правовая информация и приватность',
           legalText: 'Клиент Spaceray создан исключительно для работы с пользовательскими подписками в образовательных и научных целях. Пользователи полностью несут ответственность за свои действия и обязаны соблюдать местное законодательство.'
         },
         en: {
+          skipToMain: 'Skip to main content',
+          navDownload: 'Download',
+          navHelp: 'Help & FAQ',
+          navPrivacy: 'Privacy',
           allReleases: 'Releases',
-          support: 'Support',
+          reportBug: 'Report a bug',
           subtitle: 'Cross-platform proxy client built on Xray-core',
-          betaNotice: 'The app is in beta and actively developed — your feedback is prioritized first. You can send suggestions anonymously right inside the app (Settings → App Feedback). iOS and macOS versions are coming next.',
+          betaNotice: 'The app is in beta and actively developed — your feedback is prioritized first. Share suggestions inside the app (Settings → App Feedback) or via GitHub Issues.',
           winMeta: 'Windows 10 / 11 • x64 • Setup',
-          andMeta: 'Android 8.0+ • APK',
-          downloadWin: 'Latest for Windows',
-          downloadAnd: 'Latest for Android',
+          andMeta: 'Android 8.0+ • Universal APK',
+          downloadWin: 'Download for Windows',
+          downloadAnd: 'Download for Android',
+          copySha: 'Copy',
+          copyCmd: 'Copy',
           iosSoon: 'iOS — Coming Soon',
           macSoon: 'macOS — Coming Soon',
+          verifyTitle: 'Verify Download Integrity (SHA-256)',
+          verifyIntro: 'Every release publishes a SHA-256 checksum. During beta, the Windows installer is not yet signed with a paid EV code-signing certificate (planned after beta), so verifying SHA-256 confirms the file matches the official release.',
+          verifyMorePrefix: 'Detailed verification steps, TUN permissions and troubleshooting are available on the',
           howTitle: 'How to connect',
           step1: 'Download and install the app for Windows or Android.',
           step2: 'Paste your subscription link on first launch or in Settings.',
           step3: 'Select Auto Location or any server and connect.',
-          reqTitle: 'System Requirements & Supported Formats',
-          reqWin: '• Windows: Windows 10 / 11 (x64), administrator privileges for TUN mode',
-          reqAnd: '• Android: Android 8.0 and higher',
-          reqProto: '• Formats & protocols: subscription links, native JSON subscriptions with balancers, VLESS (Reality, XHTTP, WS, gRPC), VMess, Trojan, Clash',
+          changelogTitle: 'Latest Changelog',
+          reqTitle: 'System Requirements & Protocols',
+          reqWin: 'Windows: Windows 10 / 11 (x64), administrator privileges for TUN mode',
+          reqAnd: 'Android: Android 8.0 and higher',
+          reqProto: 'Supported: subscription links, native JSON subscriptions with balancers, VLESS (Reality, XHTTP, WS, gRPC), VMess, Trojan, Clash',
           faqProxyTitle: 'What is the difference between Proxy and TUN modes on Windows?',
-          faqProxyBody: 'Proxy handles browsers and selected apps, while TUN (Wintun) routes all system network traffic including games and apps that ignore system proxy settings.',
-          faqRepairTitle: 'Sites stopped opening after a crash, or where to get a subscription?',
-          faqRepairBody: 'Go to Settings → Repair Windows Network to reset stuck proxy, routes and DNS cache. You can get a subscription in',
-          changelogTitle: 'Changelog',
+          faqProxyBody: 'Proxy mode only works for apps following the Windows system proxy (browsers, Telegram). TUN mode (Wintun) works for all apps including games and IDEs, and supports both "Entire PC" and "Only selected apps" routing.',
           smartScreenTitle: 'Windows SmartScreen warning on first launch',
-          smartScreenBody: 'Because the installer is not yet signed with a paid EV code-signing certificate, Windows Defender SmartScreen may show a warning. Click "More info" → "Run anyway". You can verify integrity via SHA256SUMS.txt in the release.',
-          legalTitle: 'Legal Notice',
+          smartScreenBody: 'Click "More info" → "Run anyway". Before launching, you can verify the file checksum against the SHA-256 shown on this page or SHA256SUMS.txt in the release.',
+          legalTitle: 'Legal Notice & Privacy',
           legalText: 'Spaceray is built strictly as a client for user-provided subscriptions for educational and research purposes. Users bear full responsibility for their actions and must comply with local laws and regulations.'
         }
       };
 
-      var cur = (navigator.language || '').toLowerCase().startsWith('ru') ? 'ru' : 'en';
       var btn = document.getElementById('langToggle');
       function applyLang(l) {
         cur = l;
+        try { localStorage.setItem('spaceray_site_lang', l); } catch (e) {}
         document.documentElement.lang = l;
         btn.textContent = l === 'ru' ? 'EN' : 'RU';
         document.querySelectorAll('[data-i18n]').forEach(function (el) {
           var key = el.getAttribute('data-i18n');
           if (dict[l] && dict[l][key]) el.textContent = dict[l][key];
         });
+        if (cachedData) renderReleaseData(cachedData);
       }
       btn.addEventListener('click', function () {
         applyLang(cur === 'ru' ? 'en' : 'ru');
