@@ -63,10 +63,10 @@
               </div>
               <div class="dl-meta" data-i18n="winMeta">Windows 10 / 11 • x64 • Setup</div>
             </div>
-            <span id="winVersionBadge" class="ver-badge">v1.0.1</span>
+            <span id="winVersionBadge" class="ver-badge">v1.0.3</span>
           </div>
 
-          <a id="winDownloadBtn" class="btn-primary" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/Spaceray-1.0.1-setup.exe" target="_blank" rel="noreferrer">
+          <a id="winDownloadBtn" class="btn-primary" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SpacerayVPN-Setup-1.0.3.exe" target="_blank" rel="noreferrer">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span data-i18n="downloadWin">Скачать для Windows</span>
             <span id="winSize" class="dl-size">(163 MB)</span>
@@ -78,11 +78,11 @@
           </div>
 
           <div class="sub-links">
-            <a id="winPortableLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/Spaceray-1.0.1-win-x64.zip" target="_blank" rel="noreferrer">
+            <a id="winPortableLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SpacerayVPN-1.0.3-win-x64.zip" target="_blank" rel="noreferrer">
               Portable <span id="winZipSize"></span>
             </a>
             <span id="winDownloadsCount" style="color:var(--muted)"></span>
-            <a id="winShaLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/SHA256SUMS.txt" target="_blank" rel="noreferrer">SHA256SUMS.txt</a>
+            <a id="winShaLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SHA256SUMS.txt" target="_blank" rel="noreferrer">SHA256SUMS.txt</a>
           </div>
         </article>
 
@@ -121,6 +121,24 @@
         <span class="soon-pill" data-i18n="iosSoon">iOS — Скоро</span>
         <span class="soon-pill" data-i18n="macSoon">macOS — Скоро</span>
       </div>
+
+      <section class="card-box android-showcase" aria-label="Spaceray для Windows">
+        <h2 class="card-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          <span data-i18n="winSecTitle">Spaceray для Windows</span>
+        </h2>
+        <p data-i18n="winSecIntro" style="margin-bottom:12px">
+          Десктоп-клиент с 3D-глобусом, режимами <strong>TUN</strong> и <strong>Proxy</strong>, выборочным туннелированием приложений и фирменной панелью в трее.
+        </p>
+        <div class="feature-pills">
+          <span class="feature-pill" data-i18n="winPillTun">Режимы TUN и Proxy</span>
+          <span class="feature-pill" data-i18n="winPillApps">Выборочно для программ</span>
+          <span class="feature-pill" data-i18n="winPillTray">Кастомный трей и проверка сервисов</span>
+        </div>
+        <article class="shot-card">
+          <img src="./assets/screenshots/windows-home.jpg" alt="Главный экран SpacerayVPN для Windows" width="1024" height="553" loading="lazy" />
+        </article>
+      </section>
 
       <section class="card-box android-showcase" aria-label="Spaceray для Android">
         <h2 class="card-title">
@@ -169,7 +187,7 @@
           Каждая сборка публикуется с контрольной суммой SHA-256. На этапе бета-версии установщик Windows пока не подписан платным EV-сертификатом (подпись планируется после выхода из беты), поэтому сверка SHA-256 гарантирует, что файл совпадает с официальным релизом.
         </p>
         <div class="code-block">
-          <code id="psVerifyCmd">Get-FileHash .\Spaceray-1.0.1-setup.exe -Algorithm SHA256</code>
+          <code id="psVerifyCmd">Get-FileHash .\SpacerayVPN-Setup-1.0.3.exe -Algorithm SHA256</code>
           <button id="copyPsCmd" class="copy-btn" type="button" data-i18n="copyCmd">Копировать</button>
         </div>
         <p style="margin-top:8px">
@@ -501,6 +519,11 @@
           copyCmd: 'Копировать',
           iosSoon: 'iOS — Скоро',
           macSoon: 'macOS — Скоро',
+          winSecTitle: 'Spaceray для Windows',
+          winSecIntro: 'Десктоп-клиент с 3D-глобусом, режимами TUN и Proxy, выборочным туннелированием приложений и фирменной панелью в трее.',
+          winPillTun: 'Режимы TUN и Proxy',
+          winPillApps: 'Выборочно для программ',
+          winPillTray: 'Кастомный трей и проверка сервисов',
           andSecTitle: 'Spaceray для Android',
           andSecIntro: 'В приложении доступны два режима главного экрана — Лёгкий и Классический, а также встроенный раздел проверки доступности сервисов прямо через VPN.',
           andPillLight: 'Лёгкий и Классический экраны',
@@ -548,6 +571,11 @@
           copyCmd: 'Copy',
           iosSoon: 'iOS — Coming Soon',
           macSoon: 'macOS — Coming Soon',
+          winSecTitle: 'Spaceray for Windows',
+          winSecIntro: 'Desktop client with interactive 3D globe, TUN and Proxy modes, per-app split tunneling, and a customizable tray panel.',
+          winPillTun: 'TUN & Proxy Modes',
+          winPillApps: 'Per-App Routing',
+          winPillTray: 'Custom Tray & Service Check',
           andSecTitle: 'Spaceray for Android',
           andSecIntro: 'Choose between two home screen layouts — Light and Classic — and check real-time availability of popular services directly through the active VPN.',
           andPillLight: 'Light & Classic Home Modes',
