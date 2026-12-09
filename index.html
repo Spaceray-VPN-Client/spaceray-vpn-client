@@ -95,13 +95,13 @@
               </div>
               <div class="dl-meta" data-i18n="andMeta">Android 8.0+ • Universal APK</div>
             </div>
-            <span id="andVersionBadge" class="ver-badge">v1.0.5</span>
+            <span id="andVersionBadge" class="ver-badge">v1.0.10</span>
           </div>
 
-          <a id="andDownloadBtn" class="btn-primary" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.5/Spaceray-1.0.5.apk" target="_blank" rel="noreferrer">
+          <a id="andDownloadBtn" class="btn-primary" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.10/Spaceray-1.0.10.apk" target="_blank" rel="noreferrer">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span data-i18n="downloadAnd">Скачать для Android</span>
-            <span id="andSize" class="dl-size">(21 MB)</span>
+            <span id="andSize" class="dl-size">(22 MB)</span>
           </a>
 
           <div id="andShaRow" class="sha-row" style="display:none">
@@ -112,7 +112,7 @@
           <div class="sub-links">
             <span>Universal APK</span>
             <span id="andDownloadsCount" style="color:var(--muted)"></span>
-            <a id="andShaLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.5/SHA256SUMS.txt" target="_blank" rel="noreferrer">SHA256SUMS.txt</a>
+            <a id="andShaLink" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.10/SHA256SUMS.txt" target="_blank" rel="noreferrer">SHA256SUMS.txt</a>
           </div>
         </article>
       </section>
@@ -121,6 +121,44 @@
         <span class="soon-pill" data-i18n="iosSoon">iOS — Скоро</span>
         <span class="soon-pill" data-i18n="macSoon">macOS — Скоро</span>
       </div>
+
+      <section class="card-box android-showcase" aria-label="Spaceray для Android">
+        <h2 class="card-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3DDC84" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          <span data-i18n="andSecTitle">Spaceray для Android</span>
+        </h2>
+        <p data-i18n="andSecIntro" style="margin-bottom:12px">
+          В приложении доступны два режима главного экрана — <strong>Лёгкий</strong> и <strong>Классический</strong>, а также встроенный раздел проверки доступности сервисов прямо через VPN.
+        </p>
+        <div class="feature-pills">
+          <span class="feature-pill" data-i18n="andPillLight">Лёгкий и Классический экраны</span>
+          <span class="feature-pill" data-i18n="andPillCheck">Проверка доступности сервисов</span>
+          <span class="feature-pill" data-i18n="andPillSwitch">Быстрый переход LTE / Wi-Fi</span>
+        </div>
+        <div class="shots-grid">
+          <article class="shot-card">
+            <img src="./assets/screenshots/android-home-light.jpg" alt="Главный экран — Лёгкий режим" loading="lazy" />
+            <div class="shot-cap">
+              <h3 data-i18n="shotLightTitle">Лёгкий режим</h3>
+              <p data-i18n="shotLightDesc">Минималистичный главный экран с таймером, выбранной локацией и быстрыми профилями LTE / Wi-Fi.</p>
+            </div>
+          </article>
+          <article class="shot-card">
+            <img src="./assets/screenshots/android-home-classic.jpg" alt="Главный экран — Классический режим" loading="lazy" />
+            <div class="shot-cap">
+              <h3 data-i18n="shotClassicTitle">Классический режим</h3>
+              <p data-i18n="shotClassicDesc">Весь список локаций с пингом, избранным и переключателем LTE / Wi-Fi сразу на одном экране.</p>
+            </div>
+          </article>
+          <article class="shot-card">
+            <img src="./assets/screenshots/android-service-check.jpg" alt="Раздел доступности сервисов" loading="lazy" />
+            <div class="shot-cap">
+              <h3 data-i18n="shotCheckTitle">Доступность сервисов</h3>
+              <p data-i18n="shotCheckDesc">Встроенная проверка YouTube, Instagram, TikTok, X, ChatGPT, Gemini, Claude и других сервисов через VPN.</p>
+            </div>
+          </article>
+        </div>
+      </section>
 
       <section class="card-box">
         <h2 class="card-title">
@@ -463,6 +501,17 @@
           copyCmd: 'Копировать',
           iosSoon: 'iOS — Скоро',
           macSoon: 'macOS — Скоро',
+          andSecTitle: 'Spaceray для Android',
+          andSecIntro: 'В приложении доступны два режима главного экрана — Лёгкий и Классический, а также встроенный раздел проверки доступности сервисов прямо через VPN.',
+          andPillLight: 'Лёгкий и Классический экраны',
+          andPillCheck: 'Проверка доступности сервисов',
+          andPillSwitch: 'Быстрый переход LTE / Wi-Fi',
+          shotLightTitle: 'Лёгкий режим',
+          shotLightDesc: 'Минималистичный главный экран с таймером, выбранной локацией и быстрыми профилями LTE / Wi-Fi.',
+          shotClassicTitle: 'Классический режим',
+          shotClassicDesc: 'Весь список локаций с пингом, избранным и переключателем LTE / Wi-Fi сразу на одном экране.',
+          shotCheckTitle: 'Доступность сервисов',
+          shotCheckDesc: 'Встроенная проверка YouTube, Instagram, TikTok, X, ChatGPT, Gemini, Claude и других сервисов через VPN.',
           verifyTitle: 'Проверка подлинности загрузок (SHA-256)',
           verifyIntro: 'Каждая сборка публикуется с контрольной суммой SHA-256. На этапе бета-версии установщик Windows пока не подписан платным EV-сертификатом (подпись планируется после выхода из беты), поэтому сверка SHA-256 гарантирует, что файл совпадает с официальным релизом.',
           verifyMorePrefix: 'Подробная инструкция по проверке, правам TUN и решению ошибок — на странице',
@@ -499,6 +548,17 @@
           copyCmd: 'Copy',
           iosSoon: 'iOS — Coming Soon',
           macSoon: 'macOS — Coming Soon',
+          andSecTitle: 'Spaceray for Android',
+          andSecIntro: 'Choose between two home screen layouts — Light and Classic — and check real-time availability of popular services directly through the active VPN.',
+          andPillLight: 'Light & Classic Home Modes',
+          andPillCheck: 'Service Availability Check',
+          andPillSwitch: 'Instant LTE / Wi-Fi Switch',
+          shotLightTitle: 'Light Mode',
+          shotLightDesc: 'Clean minimal home screen with session timer, active location card, and quick LTE / Wi-Fi toggle.',
+          shotClassicTitle: 'Classic Mode',
+          shotClassicDesc: 'Full server list with live ping, favorites, and LTE / Wi-Fi profiles right on the home screen.',
+          shotCheckTitle: 'Service Availability',
+          shotCheckDesc: 'Built-in checker for YouTube, Instagram, TikTok, X, ChatGPT, Gemini, Claude, and more through VPN.',
           verifyTitle: 'Verify Download Integrity (SHA-256)',
           verifyIntro: 'Every release publishes a SHA-256 checksum. During beta, the Windows installer is not yet signed with a paid EV code-signing certificate (planned after beta), so verifying SHA-256 confirms the file matches the official release.',
           verifyMorePrefix: 'Detailed verification steps, TUN permissions and troubleshooting are available on the',

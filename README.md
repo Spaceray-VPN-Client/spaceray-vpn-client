@@ -13,7 +13,7 @@
   <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/help.html"><img src="https://img.shields.io/badge/Help_%26_FAQ-Docs-0ea5e9?style=flat-square" alt="Help and FAQ" /></a>
   <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/privacy.html"><img src="https://img.shields.io/badge/Privacy-Policy-10b981?style=flat-square" alt="Privacy Policy" /></a>
   <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.1"><img src="https://img.shields.io/badge/Windows-v1.0.1-0078D6?style=flat-square&logo=windows" alt="Windows" /></a>
-  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.5"><img src="https://img.shields.io/badge/Android-v1.0.5-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" /></a>
+  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.10"><img src="https://img.shields.io/badge/Android-v1.0.10-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" /></a>
   <a href="https://t.me/SpaceraySupport"><img src="https://img.shields.io/badge/Telegram-Поддержка-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases"><img src="https://img.shields.io/github/downloads/Spaceray-VPN-Client/spaceray-vpn-client/total?style=flat-square&label=Downloads&color=f97316" alt="Downloads" /></a>
 </p>
@@ -29,7 +29,7 @@
 
 | Платформа | Ссылка | Контрольная сумма | Версия |
 | :--- | :--- | :--- | :--- |
-| Android (APK) | [Скачать APK](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.5/Spaceray-1.0.5.apk) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.5/SHA256SUMS.txt) | `v1.0.5` |
+| Android (APK) | [Скачать APK](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.10/Spaceray-1.0.10.apk) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.10/SHA256SUMS.txt) | `v1.0.10` |
 | iOS | Скоро | — | — |
 
 ### Desktop
@@ -38,6 +38,35 @@
 | :--- | :--- | :--- | :--- | :--- |
 | Windows (x64) | [Setup (.exe)](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/Spaceray-1.0.1-setup.exe) | [Portable (.zip)](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/Spaceray-1.0.1-win-x64.zip) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/SHA256SUMS.txt) | `v1.0.1` |
 | macOS (Apple Silicon / Intel) | Скоро | — | — | — |
+
+---
+
+## Spaceray для Android
+
+Быстрый и настраиваемый клиент для Android на базе **Xray-core** с раздельным туннелированием, быстрыми профилями **LTE / Wi-Fi** и встроенными инструментами диагностики:
+
+- **2 режима главного экрана:**
+  - **Лёгкий** — минималистичный главный экран с крупной кнопкой подключения, таймером сессии, выбранной локацией и быстрым переключением **LTE / Wi-Fi**.
+  - **Классический** — полный список всех доступных локаций с пингом, избранным и профилями **LTE / Wi-Fi** сразу на главном экране.
+- **Раздел «Доступность сервисов»:** встроенная проверка популярных сервисов (YouTube, Instagram, TikTok, X, ChatGPT, Gemini, Claude, Notion и других) прямо через активный VPN с замером отклика в миллисекундах.
+- **Удобное управление:** кастомизация оформления (темы, акцентные цвета, стиль кнопок, зимний режим), быстрая плитка в шторке и настраиваемое уведомление с управлением **LTE / Wi-Fi**.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./assets/screenshots/android-home-light.jpg" alt="Главный экран — Лёгкий режим" width="240" /><br />
+      <sub><strong>Лёгкий режим</strong><br />Компактный главный экран и быстрый выбор локации</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/screenshots/android-home-classic.jpg" alt="Главный экран — Классический режим" width="240" /><br />
+      <sub><strong>Классический режим</strong><br />Все локации, пинг и LTE / Wi-Fi сразу на экране</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/screenshots/android-service-check.jpg" alt="Проверка доступности сервисов" width="240" /><br />
+      <sub><strong>Доступность сервисов</strong><br />Проверка соцсетей, AI и стриминга через VPN</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
