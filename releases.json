@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-09T22:50:03.501Z",
+  "generated_at": "2026-12-10T00:03:29.327Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 95,
+  "total_downloads": 126,
   "windows": {
-    "tag": "win-v1.0.1",
-    "version": "1.0.1",
-    "name": "Spaceray Windows 1.0.1",
-    "published_at": "2026-12-02T21:18:48Z",
-    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.1",
-    "changelog": "Были проведены работы по исправлению ошибок, улучшению дизайна и стабильности приложения.",
+    "tag": "win-v1.0.3",
+    "version": "1.0.3",
+    "name": "Spaceray Windows 1.0.3",
+    "published_at": "2026-12-10T00:03:15Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.3",
+    "changelog": "## Что нового в SpacerayVPN для Windows 1.0.3\n\n- **Фирменный кастомный трей:** добавлена всплывающая панель над панелью задач с пиксельным брендом `SPACERAY VPN`, градиентным фоном под статус и акцентный цвет, таймером активной защиты, флагами стран и быстрым переключением локаций (при желании можно переключаться на классическое меню Windows в «Оформлении» и «Параметрах Windows»).\n- **Проверка доступности сервисов:** в раздел «Настройки → Диагностика и сбои» добавлена живая проверка YouTube, Instagram, TikTok, X, ChatGPT, Gemini, Claude, Notion, Discord, Telegram, Spotify и Twitch прямо через активный туннель (с определением гео-блокировок) или напрямую.\n- **Обновлённые разделы настроек и маршрутизации:** новый дизайн главного меню настроек и экрана «Подписка», переключатель `Kill Switch` в корне настроек, скругление углов интерфейса и официальные иконки российских сервисов в маршрутизации.\n- **Улучшение иконок приложений и флагов:** извлечение чётких `64px` логотипов для добавляемых `.exe` и ярлыков без лишних рамок; очистка дублирующих букв флагов перед названиями локаций.\n\n### Файлы сборки\n- Установщик: `SpacerayVPN-Setup-1.0.3.exe`\n- Portable-архив: `SpacerayVPN-1.0.3-win-x64.zip`\n- Контрольные суммы: `SHA256SUMS.txt`",
     "installer": {
-      "name": "Spaceray-1.0.1-setup.exe",
-      "size": 170717689,
-      "downloads": 5,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/Spaceray-1.0.1-setup.exe",
-      "sha256": "ea888c3a5b5c001cc218d74a6035e02fb64011d733570d01ab0e93bd7f3a952b"
+      "name": "SpacerayVPN-Setup-1.0.3.exe",
+      "size": 170920106,
+      "downloads": 0,
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SpacerayVPN-Setup-1.0.3.exe",
+      "sha256": "a77ee13486821841532dd92f5d7d70db9e015fcb72f9ad93edd18f4f108f5f04"
     },
     "portable": {
-      "name": "Spaceray-1.0.1-win-x64.zip",
-      "size": 227002713,
-      "downloads": 3,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/Spaceray-1.0.1-win-x64.zip",
-      "sha256": "3893fcdb61fdaf611321cd82455353ac3cf6888ecf2cae4bcd1c1a3c532c2ec6"
+      "name": "SpacerayVPN-1.0.3-win-x64.zip",
+      "size": 227316214,
+      "downloads": 0,
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SpacerayVPN-1.0.3-win-x64.zip",
+      "sha256": "7ddf1ee00c332e5ca7eb349a4ba7e09c8bcc599294005e04e1d679631148a6fa"
     },
-    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.1/SHA256SUMS.txt"
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SHA256SUMS.txt"
   },
   "android": {
     "tag": "android-v1.0.10",
@@ -35,7 +35,7 @@
     "apk": {
       "name": "Spaceray-1.0.10.apk",
       "size": 22039721,
-      "downloads": 0,
+      "downloads": 4,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.10/Spaceray-1.0.10.apk",
       "sha256": "ea2ef4821ca5e8353a0d750f22d36f4d16afb7c793f656861c924a67620ca97f"
     },
