@@ -2,8 +2,12 @@ name: Update releases.json
 
 on:
   release:
-    types: [published, edited, deleted, released]
+    types: [published, edited, deleted]
   workflow_dispatch:
+
+concurrency:
+  group: update-releases-json
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -38,4 +42,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add releases.json
           git commit -m "chore: update releases.json"
+          git pull --rebase origin main
           git push origin HEAD:main
