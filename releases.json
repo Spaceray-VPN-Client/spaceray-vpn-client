@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T00:03:29.327Z",
+  "generated_at": "2026-12-13T09:45:23.840Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 126,
+  "total_downloads": 151,
   "windows": {
     "tag": "win-v1.0.3",
     "version": "1.0.3",
@@ -12,33 +12,33 @@
     "installer": {
       "name": "SpacerayVPN-Setup-1.0.3.exe",
       "size": 170920106,
-      "downloads": 0,
+      "downloads": 8,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SpacerayVPN-Setup-1.0.3.exe",
       "sha256": "a77ee13486821841532dd92f5d7d70db9e015fcb72f9ad93edd18f4f108f5f04"
     },
     "portable": {
       "name": "SpacerayVPN-1.0.3-win-x64.zip",
       "size": 227316214,
-      "downloads": 0,
+      "downloads": 2,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SpacerayVPN-1.0.3-win-x64.zip",
       "sha256": "7ddf1ee00c332e5ca7eb349a4ba7e09c8bcc599294005e04e1d679631148a6fa"
     },
     "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SHA256SUMS.txt"
   },
   "android": {
-    "tag": "android-v1.0.10",
-    "version": "1.0.10",
-    "name": "Spaceray Android 1.0.10",
-    "published_at": "2026-12-09T22:47:56Z",
-    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.10",
-    "changelog": "## Что нового в Spaceray VPN 1.0.10\n\n- Исправили отображение кастомного уведомления в светлой системной теме и на Xiaomi (HyperOS / MIUI) — текст, кнопки и индикатор статуса теперь всегда остаются чёткими при любом акцентном цвете и в зимней теме.\n- Обновили оформление уведомления при выключенном VPN: убрали лишнюю рамку, оставили чистую зелёную/красную точку статуса на флаге и добавили переключатель стиля уведомлений в «Уведомления» и «Оформление».\n- Повысили стабильность переключения между `LTE` и `Wi-Fi` из шторки и привели стиль кнопок в разделе замера пинга к общей теме приложения.",
+    "tag": "android-v1.0.11",
+    "version": "1.0.11",
+    "name": "Spaceray Android 1.0.11",
+    "published_at": "2026-12-13T09:45:13Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.11",
+    "changelog": "## Что нового в Spaceray VPN 1.0.11\n\n- Оптимизировали энергопотребление и расход батареи.",
     "apk": {
-      "name": "Spaceray-1.0.10.apk",
-      "size": 22039721,
-      "downloads": 4,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.10/Spaceray-1.0.10.apk",
-      "sha256": "ea2ef4821ca5e8353a0d750f22d36f4d16afb7c793f656861c924a67620ca97f"
+      "name": "Spaceray-1.0.11.apk",
+      "size": 22357900,
+      "downloads": 0,
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.11/Spaceray-1.0.11.apk",
+      "sha256": "4049a1e5292cd018bc8b380d9069d77ef9f59ae471acc4db214fe43ac064c317"
     },
-    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.10/SHA256SUMS.txt"
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.11/SHA256SUMS.txt"
   }
 }
