@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T09:45:23.840Z",
+  "generated_at": "2026-12-14T11:57:06.572Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 151,
+  "total_downloads": 176,
   "windows": {
     "tag": "win-v1.0.3",
     "version": "1.0.3",
@@ -12,33 +12,33 @@
     "installer": {
       "name": "SpacerayVPN-Setup-1.0.3.exe",
       "size": 170920106,
-      "downloads": 8,
+      "downloads": 10,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SpacerayVPN-Setup-1.0.3.exe",
       "sha256": "a77ee13486821841532dd92f5d7d70db9e015fcb72f9ad93edd18f4f108f5f04"
     },
     "portable": {
       "name": "SpacerayVPN-1.0.3-win-x64.zip",
       "size": 227316214,
-      "downloads": 2,
+      "downloads": 5,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SpacerayVPN-1.0.3-win-x64.zip",
       "sha256": "7ddf1ee00c332e5ca7eb349a4ba7e09c8bcc599294005e04e1d679631148a6fa"
     },
     "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SHA256SUMS.txt"
   },
   "android": {
-    "tag": "android-v1.0.11",
-    "version": "1.0.11",
-    "name": "Spaceray Android 1.0.11",
-    "published_at": "2026-12-13T09:45:13Z",
-    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.11",
-    "changelog": "## Что нового в Spaceray VPN 1.0.11\n\n- Оптимизировали энергопотребление и расход батареи.",
+    "tag": "android-v1.0.12",
+    "version": "1.0.12",
+    "name": "Spaceray Android 1.0.12",
+    "published_at": "2026-12-14T11:56:53Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.12",
+    "changelog": "## Что нового в Spaceray VPN 1.0.12\n\n- Добавили «Автосон VPN» в главном меню настроек — отключает VPN, пока экран выключен и нет активного трафика, для экономии заряда батареи.",
     "apk": {
-      "name": "Spaceray-1.0.11.apk",
-      "size": 22357900,
+      "name": "Spaceray-1.0.12.apk",
+      "size": 22365712,
       "downloads": 0,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.11/Spaceray-1.0.11.apk",
-      "sha256": "4049a1e5292cd018bc8b380d9069d77ef9f59ae471acc4db214fe43ac064c317"
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.12/Spaceray-1.0.12.apk",
+      "sha256": "7d251453bccc6d75c84562b845cac980808380064de2f27817613b72f88f83bd"
     },
-    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.11/SHA256SUMS.txt"
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.12/SHA256SUMS.txt"
   }
 }
