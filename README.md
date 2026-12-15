@@ -2,7 +2,7 @@
   <img src="./assets/icon.png" width="84" alt="Spaceray VPN" />
 </p>
 
-<h1 align="center">Spaceray VPN</h1>
+<h1 align="center">Spaceray VPN Client</h1>
 
 <p align="center">
   Клиент для <strong>Windows</strong> и <strong>Android</strong> на базе <a href="https://github.com/XTLS/Xray-core">Xray-core</a>
@@ -38,7 +38,7 @@
 
 ---
 
-## Spaceray VPN для Windows
+## Spaceray VPN Client для Windows
 
 Клиент для Windows 10 / 11 (x64).
 
@@ -52,7 +52,7 @@
 
 ---
 
-## Spaceray VPN для Android
+## Spaceray VPN Client для Android
 
 Клиент для Android 8.0 и выше.
 
