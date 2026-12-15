@@ -25,7 +25,7 @@
 
 Windows (PowerShell):
 ```powershell
-Get-FileHash .\SpacerayVPN-Setup-1.0.5.exe -Algorithm SHA256
+Get-FileHash .\SpacerayVPN-Setup-1.0.6.exe -Algorithm SHA256
 ```
 Сравните результат со значением на сайте загрузки или в `SHA256SUMS.txt`.
 
