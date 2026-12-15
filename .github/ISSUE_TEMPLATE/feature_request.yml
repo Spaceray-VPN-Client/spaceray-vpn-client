@@ -1,5 +1,5 @@
 name: Предложение или улучшение
-description: Предложить новую функцию для Windows, Android или сайта загрузки
+description: Предложить новую функцию для Windows, Android или сайта
 title: "[Идея] "
 labels: ["enhancement"]
 body:
@@ -11,15 +11,14 @@ body:
         - Windows
         - Android
         - Обе платформы
-        - Сайт загрузки / документация
+        - Сайт / документация
     validations:
       required: true
 
   - type: textarea
     id: problem
     attributes:
-      label: Какую задачу это решает?
-      placeholder: Опишите сценарий использования или неудобство, с которым столкнулись.
+      label: Что неудобно или чего не хватает?
     validations:
       required: true
 
@@ -27,6 +26,5 @@ body:
     id: proposal
     attributes:
       label: Предлагаемое решение
-      placeholder: Как вы видите реализацию этой возможности?
     validations:
       required: true

@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Политика конфиденциальности — Spaceray</title>
-  <meta name="description" content="Политика конфиденциальности клиента Spaceray и сайта загрузки: локальное хранение настроек, отсутствие скрытой телеметрии и порядок отправки добровольных отчётов." />
+  <title>Политика конфиденциальности — Spaceray VPN</title>
+  <meta name="description" content="Политика конфиденциальности Spaceray VPN: локальные данные, сетевые запросы, диагностика и сайт загрузки." />
   <meta name="theme-color" content="#070b14" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Политика конфиденциальности — Spaceray" />
-  <meta property="og:description" content="Какие данные хранятся локально в Spaceray, как работают сетевые запросы и сайт загрузки." />
+  <meta property="og:title" content="Политика конфиденциальности — Spaceray VPN" />
+  <meta property="og:description" content="Какие данные хранятся на устройстве и какие запросы выполняет Spaceray VPN." />
   <meta property="og:image" content="./assets/og-preview.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
@@ -23,7 +23,7 @@
   <div class="container">
     <header class="topbar">
       <a class="brand" href="./">
-        <img src="./assets/icon.png" alt="Spaceray" width="34" height="34" />
+        <img src="./assets/icon.png" alt="Spaceray VPN" width="34" height="34" />
         <span class="pixel-brand topbar-title">SPACERAY</span>
       </a>
 
@@ -39,44 +39,44 @@
     <main id="main-content">
       <section class="page-header">
         <h1 data-i18n="pageTitle">Политика конфиденциальности</h1>
-        <p data-i18n="pageSub">Обновлено: 15 декабря 2026 г. Кратко и честно о том, какие данные хранятся в приложении Spaceray и на сайте загрузки.</p>
+        <p data-i18n="pageSub">Обновлено: 15 декабря 2026 г. Какие данные хранит Spaceray VPN и как работает сайт загрузки.</p>
       </section>
 
       <div class="policy-grid">
         <article class="policy-card">
           <h2>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-            <span data-i18n="c1Title">Что хранится локально</span>
+            <span data-i18n="c1Title">Локальные данные</span>
           </h2>
-          <p data-i18n="c1Intro">Все пользовательские данные сохраняются на вашем устройстве:</p>
+          <p data-i18n="c1Intro">Настройки сохраняются на вашем устройстве:</p>
           <ul>
-            <li data-i18n="c1l1">ссылка вашей подписки и список локаций;</li>
-            <li data-i18n="c1l2">список приложений и правила маршрутизации;</li>
-            <li data-i18n="c1l3">настройки интерфейса, автозапуска и режимов TUN / Proxy.</li>
+            <li data-i18n="c1l1">ссылка подписки и список серверов;</li>
+            <li data-i18n="c1l2">выбранные приложения и правила маршрутизации;</li>
+            <li data-i18n="c1l3">параметры интерфейса, автозапуска и режимов TUN / Proxy.</li>
           </ul>
-          <p style="margin-top:8px" data-i18n="c1Note">На Windows чувствительные параметры локального прокси шифруются средствами ОС (safeStorage) и удаляются при сбросе настроек.</p>
+          <p style="margin-top:8px" data-i18n="c1Note">На Windows чувствительные параметры локального прокси шифруются системой и удаляются при сбросе настроек.</p>
         </article>
 
         <article class="policy-card">
           <h2>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-            <span data-i18n="c2Title">Сетевые запросы клиента</span>
+            <span data-i18n="c2Title">Сетевые запросы</span>
           </h2>
-          <p data-i18n="c2Intro">Приложение выполняет только необходимые для работы соединения:</p>
+          <p data-i18n="c2Intro">Клиент обращается только к нужным адресам:</p>
           <ul>
-            <li data-i18n="c2l1">обращение к серверу вашей подписки при её обновлении;</li>
-            <li data-i18n="c2l2">подключение к выбранному VPN-узлу и замер пинга;</li>
-            <li data-i18n="c2l3">проверка новых версий через GitHub Releases.</li>
+            <li data-i18n="c2l1">сервер вашей подписки при её обновлении;</li>
+            <li data-i18n="c2l2">выбранный VPN-сервер и замер пинга;</li>
+            <li data-i18n="c2l3">GitHub Releases для проверки обновлений.</li>
           </ul>
         </article>
 
         <article class="policy-card">
           <h2>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            <span data-i18n="c3Title">Телеметрия и отчёты об ошибках</span>
+            <span data-i18n="c3Title">Диагностика и отчёты</span>
           </h2>
-          <p data-i18n="c3p1">Скрытая рекламная или поведенческая телеметрия в Spaceray отсутствует. Для улучшения работы в вашем регионе приложение может 1 раз на версию отправить анонимный результат пинга (без IP, логов, подписки и HWID).</p>
-          <p style="margin-top:8px" data-i18n="c3p2">Пожелания по приложению и ручные диагностические отчёты отправляются только по вашему явному действию в настройках. Не вставляйте приватные ссылки подписок в текст отчётов.</p>
+          <p data-i18n="c3p1">Рекламной телеметрии нет. Для оценки доступности серверов клиент может 1 раз на версию отправить анонимный замер пинга без IP-адреса, логов, подписки и идентификаторов устройства.</p>
+          <p style="margin-top:8px" data-i18n="c3p2">Пожелания и ручные отчёты отправляются только по вашему действию в настройках. Не добавляйте приватные ссылки подписок в текст обращений.</p>
         </article>
 
         <article class="policy-card">
@@ -85,26 +85,26 @@
             <span data-i18n="c4Title">Сайт загрузки (GitHub Pages)</span>
           </h2>
           <ul>
-            <li data-i18n="c4l1">На сайте нет рекламных трекеров, пикселей и маркетинговых cookies.</li>
-            <li data-i18n="c4l2">В localStorage браузера хранится только выбранный язык (RU / EN).</li>
-            <li data-i18n="c4l3">Технические логи доставки страниц и скачивания файлов обрабатываются инфраструктурой GitHub Pages / GitHub Releases.</li>
+            <li data-i18n="c4l1">Рекламных трекеров и маркетинговых cookies нет.</li>
+            <li data-i18n="c4l2">В браузере сохраняется только выбранный язык (RU / EN).</li>
+            <li data-i18n="c4l3">Технические запросы при загрузке страниц и файлов обрабатываются GitHub Pages и GitHub Releases.</li>
           </ul>
         </article>
       </div>
 
       <section class="card-box">
-        <h2 class="card-title" data-i18n="contactTitle">Контакты по вопросам приватности и безопасности</h2>
+        <h2 class="card-title" data-i18n="contactTitle">Контакты</h2>
         <p>
-          <span data-i18n="contactBody">Если у вас есть вопросы по обработке данных или вы обнаружили уязвимость, напишите напрямую в</span>
+          <span data-i18n="contactBody">По вопросам приватности и безопасности пишите в</span>
           <a class="inline-link" href="https://t.me/SpaceraySupport" target="_blank" rel="noreferrer">Telegram (@SpaceraySupport)</a>
-          <span data-i18n="contactOr">или ознакомьтесь с</span>
+          <span data-i18n="contactOr">или смотрите</span>
           <a class="inline-link" href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/blob/main/SECURITY.md" target="_blank" rel="noreferrer">SECURITY.md</a>.
         </p>
       </section>
     </main>
 
     <footer class="footer">
-      <a href="./">Spaceray</a>
+      <a href="./">Spaceray VPN</a>
       <div class="footer-links">
         <a href="./" data-i18n="navDownload">Скачать</a>
         <a href="./help.html" data-i18n="navHelp">Помощь и FAQ</a>
@@ -132,28 +132,28 @@
           navPrivacy: 'Конфиденциальность',
           allReleases: 'Все версии',
           pageTitle: 'Политика конфиденциальности',
-          pageSub: 'Обновлено: 15 декабря 2026 г. Кратко и честно о том, какие данные хранятся в приложении Spaceray и на сайте загрузки.',
-          c1Title: 'Что хранится локально',
-          c1Intro: 'Все пользовательские данные сохраняются на вашем устройстве:',
-          c1l1: 'ссылка вашей подписки и список локаций;',
-          c1l2: 'список приложений и правила маршрутизации;',
-          c1l3: 'настройки интерфейса, автозапуска и режимов TUN / Proxy.',
-          c1Note: 'На Windows чувствительные параметры локального прокси шифруются средствами ОС (safeStorage) и удаляются при сбросе настроек.',
-          c2Title: 'Сетевые запросы клиента',
-          c2Intro: 'Приложение выполняет только необходимые для работы соединения:',
-          c2l1: 'обращение к серверу вашей подписки при её обновлении;',
-          c2l2: 'подключение к выбранному VPN-узлу и замер пинга;',
-          c2l3: 'проверка новых версий через GitHub Releases.',
-          c3Title: 'Телеметрия и отчёты об ошибках',
-          c3p1: 'Скрытая рекламная или поведенческая телеметрия в Spaceray отсутствует. Для улучшения работы в вашем регионе приложение может 1 раз на версию отправить анонимный результат пинга (без IP, логов, подписки и HWID).',
-          c3p2: 'Пожелания по приложению и ручные диагностические отчёты отправляются только по вашему явному действию в настройках. Не вставляйте приватные ссылки подписок в текст отчётов.',
+          pageSub: 'Обновлено: 15 декабря 2026 г. Какие данные хранит Spaceray VPN и как работает сайт загрузки.',
+          c1Title: 'Локальные данные',
+          c1Intro: 'Настройки сохраняются на вашем устройстве:',
+          c1l1: 'ссылка подписки и список серверов;',
+          c1l2: 'выбранные приложения и правила маршрутизации;',
+          c1l3: 'параметры интерфейса, автозапуска и режимов TUN / Proxy.',
+          c1Note: 'На Windows чувствительные параметры локального прокси шифруются системой и удаляются при сбросе настроек.',
+          c2Title: 'Сетевые запросы',
+          c2Intro: 'Клиент обращается только к нужным адресам:',
+          c2l1: 'сервер вашей подписки при её обновлении;',
+          c2l2: 'выбранный VPN-сервер и замер пинга;',
+          c2l3: 'GitHub Releases для проверки обновлений.',
+          c3Title: 'Диагностика и отчёты',
+          c3p1: 'Рекламной телеметрии нет. Для оценки доступности серверов клиент может 1 раз на версию отправить анонимный замер пинга без IP-адреса, логов, подписки и идентификаторов устройства.',
+          c3p2: 'Пожелания и ручные отчёты отправляются только по вашему действию в настройках. Не добавляйте приватные ссылки подписок в текст обращений.',
           c4Title: 'Сайт загрузки (GitHub Pages)',
-          c4l1: 'На сайте нет рекламных трекеров, пикселей и маркетинговых cookies.',
-          c4l2: 'В localStorage браузера хранится только выбранный язык (RU / EN).',
-          c4l3: 'Технические логи доставки страниц и скачивания файлов обрабатываются инфраструктурой GitHub Pages / GitHub Releases.',
-          contactTitle: 'Контакты по вопросам приватности и безопасности',
-          contactBody: 'Если у вас есть вопросы по обработке данных или вы обнаружили уязвимость, напишите напрямую в',
-          contactOr: 'или ознакомьтесь с'
+          c4l1: 'Рекламных трекеров и маркетинговых cookies нет.',
+          c4l2: 'В браузере сохраняется только выбранный язык (RU / EN).',
+          c4l3: 'Технические запросы при загрузке страниц и файлов обрабатываются GitHub Pages и GitHub Releases.',
+          contactTitle: 'Контакты',
+          contactBody: 'По вопросам приватности и безопасности пишите в',
+          contactOr: 'или смотрите'
         },
         en: {
           skipToMain: 'Skip to main content',
@@ -162,28 +162,28 @@
           navPrivacy: 'Privacy',
           allReleases: 'Releases',
           pageTitle: 'Privacy Policy',
-          pageSub: 'Updated: December 15, 2026. Clear summary of what Spaceray stores locally and how the download website works.',
-          c1Title: 'Stored Locally on Your Device',
-          c1Intro: 'Your personal settings remain on your device:',
-          c1l1: 'your subscription URL and fetched server list;',
-          c1l2: 'per-app routing selections and custom domain/IP rules;',
-          c1l3: 'UI preferences, autostart, and TUN / Proxy mode settings.',
-          c1Note: 'On Windows, sensitive local proxy credentials are encrypted using OS storage (safeStorage) and cleared when resetting settings.',
-          c2Title: 'Client Network Requests',
-          c2Intro: 'The client only connects to endpoints required to operate:',
-          c2l1: 'your subscription server when importing or refreshing nodes;',
-          c2l2: 'your chosen VPN server and ping checks;',
-          c2l3: 'GitHub Releases when checking for app updates.',
-          c3Title: 'Telemetry & Error Reports',
-          c3p1: 'Spaceray contains no hidden advertising or behavioral telemetry. To improve server availability in your region, the app may send an anonymous ping check once per app version (no IP, logs, subscription, or HWID).',
-          c3p2: 'Feedback and manual diagnostic reports are sent only when explicitly triggered by you in Settings. Never include private subscription URLs in reports.',
-          c4Title: 'Download Website (GitHub Pages)',
-          c4l1: 'No ad trackers, analytics pixels, or marketing cookies are used.',
-          c4l2: 'Browser localStorage only stores your chosen language (RU / EN).',
-          c4l3: 'Standard page delivery and file download logs are handled by GitHub Pages / GitHub Releases.',
-          contactTitle: 'Privacy & Security Contacts',
-          contactBody: 'For privacy questions or responsible vulnerability disclosure, contact',
-          contactOr: 'or review'
+          pageSub: 'Updated: December 15, 2026. What Spaceray VPN stores locally and how the download site works.',
+          c1Title: 'Local Data',
+          c1Intro: 'Settings are stored on your device:',
+          c1l1: 'your subscription link and server list;',
+          c1l2: 'selected apps and routing rules;',
+          c1l3: 'interface, autostart, and TUN / Proxy preferences.',
+          c1Note: 'On Windows, sensitive local proxy credentials are encrypted by the OS and cleared on reset.',
+          c2Title: 'Network Requests',
+          c2Intro: 'The client only connects where required:',
+          c2l1: 'your subscription server when refreshing locations;',
+          c2l2: 'the selected VPN server and ping checks;',
+          c2l3: 'GitHub Releases to check for updates.',
+          c3Title: 'Diagnostics & Reports',
+          c3p1: 'There is no ad telemetry. Once per version, the app may send an anonymous ping check without IP address, logs, subscription link, or device ID.',
+          c3p2: 'Feedback and manual reports are sent only when you submit them in Settings. Never include private subscription links.',
+          c4Title: 'Download Site (GitHub Pages)',
+          c4l1: 'No ad trackers or marketing cookies are used.',
+          c4l2: 'Only the selected language (RU / EN) is stored in the browser.',
+          c4l3: 'Standard page and file delivery requests are handled by GitHub Pages and GitHub Releases.',
+          contactTitle: 'Contacts',
+          contactBody: 'For privacy or security questions, contact',
+          contactOr: 'or check'
         }
       };
 

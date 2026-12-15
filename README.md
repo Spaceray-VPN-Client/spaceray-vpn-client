@@ -1,112 +1,111 @@
 <p align="center">
-  <img src="./assets/icon.png" width="84" alt="Spaceray" />
+  <img src="./assets/icon.png" width="84" alt="Spaceray VPN" />
 </p>
 
-<h1 align="center">Spaceray</h1>
+<h1 align="center">Spaceray VPN</h1>
 
 <p align="center">
-  Кроссплатформенный прокси-клиент на базе <a href="https://github.com/XTLS/Xray-core">Xray-core</a>
+  Клиент для <strong>Windows</strong> и <strong>Android</strong> на базе <a href="https://github.com/XTLS/Xray-core">Xray-core</a>
 </p>
 
 <p align="center">
-  <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/"><img src="https://img.shields.io/badge/Website-Spaceray-f97316?style=flat-square" alt="Website" /></a>
-  <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/help.html"><img src="https://img.shields.io/badge/Help_%26_FAQ-Docs-0ea5e9?style=flat-square" alt="Help and FAQ" /></a>
-  <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/privacy.html"><img src="https://img.shields.io/badge/Privacy-Policy-10b981?style=flat-square" alt="Privacy Policy" /></a>
-  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.3"><img src="https://img.shields.io/badge/Windows-v1.0.3-0078D6?style=flat-square&logo=windows" alt="Windows" /></a>
-  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.12"><img src="https://img.shields.io/badge/Android-v1.0.12-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" /></a>
+  <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/"><img src="https://img.shields.io/badge/Сайт-Скачать-f97316?style=flat-square" alt="Website" /></a>
+  <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/help.html"><img src="https://img.shields.io/badge/Помощь-FAQ-0ea5e9?style=flat-square" alt="Help" /></a>
+  <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/privacy.html"><img src="https://img.shields.io/badge/Приватность-Policy-10b981?style=flat-square" alt="Privacy" /></a>
+  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.5"><img src="https://img.shields.io/badge/Windows-v1.0.5-0078D6?style=flat-square&logo=windows" alt="Windows" /></a>
+  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.13"><img src="https://img.shields.io/badge/Android-v1.0.13-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" /></a>
   <a href="https://t.me/SpaceraySupport"><img src="https://img.shields.io/badge/Telegram-Поддержка-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases"><img src="https://img.shields.io/github/downloads/Spaceray-VPN-Client/spaceray-vpn-client/total?style=flat-square&label=Downloads&color=f97316" alt="Downloads" /></a>
 </p>
 
-## Загрузки (Downloads)
+## Скачать
 
-> [!WARNING]
-> Приложение находится в **бета-версии** и активно дорабатывается — в первую очередь учитываются ваши пожелания. Отправить предложения можно анонимно прямо в приложении (**Настройки → Пожелания по приложению**) или через [GitHub Issues](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/issues/new/choose).
-
-Актуальные ссылки, размеры и контрольные суммы автоматически синхронизируются в [`releases.json`](./releases.json) при публикации релиза.
+Приложение находится в бета-тестировании. Идеи и замечания можно отправить прямо из приложения (**Настройки → Пожелания**) или через [GitHub Issues](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/issues/new/choose).
 
 ### Mobile
 
-| Платформа | Ссылка | Контрольная сумма | Версия |
+| Платформа | Файл | Контрольная сумма | Версия |
 | :--- | :--- | :--- | :--- |
-| Android (APK) | [Скачать APK](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.12/Spaceray-1.0.12.apk) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.12/SHA256SUMS.txt) | `v1.0.12` |
-| iOS | Скоро | — | — |
+| Android (APK) | [Скачать APK](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.13/Spaceray-1.0.13.apk) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.13/SHA256SUMS.txt) | `v1.0.13` |
+| iOS | Скоро | - | - |
 
 ### Desktop
 
 | Платформа | Установщик | Portable | Контрольная сумма | Версия |
 | :--- | :--- | :--- | :--- | :--- |
-| Windows (x64) | [Setup (.exe)](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SpacerayVPN-Setup-1.0.3.exe) | [Portable (.zip)](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SpacerayVPN-1.0.3-win-x64.zip) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SHA256SUMS.txt) | `v1.0.3` |
-| macOS (Apple Silicon / Intel) | Скоро | — | — | — |
+| Windows (x64) | [Setup (.exe)](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.5/SpacerayVPN-Setup-1.0.5.exe) | [Portable (.zip)](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.5/SpacerayVPN-1.0.5-win-x64.zip) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.5/SHA256SUMS.txt) | `v1.0.5` |
+| macOS | Скоро | - | - | - |
 
 ---
 
-## Spaceray для Windows
+## Spaceray VPN для Windows
 
-Клиент для **Windows 10 / 11 (x64)** на базе **Xray-core** с интерактивным 3D-глобусом, режимами **TUN** и **Proxy**, выборочной маршрутизацией по программам/играм и кастомной панелью в трее:
+Клиент для Windows 10 / 11 (x64).
 
-- **Гибкое разделение трафика:** весь компьютер через VPN или только выбранные программы и игры.
-- **Удобный трей и диагностика:** быстрая панель управления в трее с флагами и проверкой доступности популярных сервисов прямо через туннель.
+- **Режимы TUN и Proxy:** можно пустить через VPN весь компьютер или только выбранные программы и игры.
+- **Панель в трее:** быстрое включение, таймер и смена локации без открытия главного окна.
+- **Восстановление сети:** сброс прокси, маршрутов и кэша DNS в один клик.
 
 <p align="center">
-  <img src="./assets/screenshots/windows-home.jpg" alt="SpacerayVPN для Windows — главный экран" width="840" />
+  <img src="./assets/screenshots/windows-home.jpg" alt="Spaceray VPN для Windows" width="840" />
 </p>
 
 ---
 
-## Spaceray для Android
+## Spaceray VPN для Android
 
-Быстрый и настраиваемый клиент для Android на базе **Xray-core** с раздельным туннелированием, быстрыми профилями **LTE / Wi-Fi** и встроенными инструментами диагностики:
+Клиент для Android 8.0 и выше.
 
-- **2 режима главного экрана:**
-  - **Лёгкий** — минималистичный главный экран с крупной кнопкой подключения, таймером сессии, выбранной локацией и быстрым переключением **LTE / Wi-Fi**.
-  - **Классический** — полный список всех доступных локаций с пингом, избранным и профилями **LTE / Wi-Fi** сразу на главном экране.
-- **Раздел «Доступность сервисов»:** встроенная проверка популярных сервисов (YouTube, Instagram, TikTok, X, ChatGPT, Gemini, Claude, Notion и других) прямо через активный VPN с замером отклика в миллисекундах.
-- **Удобное управление:** кастомизация оформления (темы, акцентные цвета, стиль кнопок, зимний режим), быстрая плитка в шторке и настраиваемое уведомление с управлением **LTE / Wi-Fi**.
+- **Два вида главного экрана:**
+  - **Классический:** список всех локаций с пингом, избранным и профилями LTE / Wi-Fi сразу на экране.
+  - **Лёгкий:** крупная кнопка подключения, таймер и быстрый выбор локации.
+- **Автоматизация:** авто-VPN при открытии выбранных приложений и автосон при выключенном экране.
+- **Проверка сервисов:** тест доступности YouTube, соцсетей и AI-сервисов прямо через VPN.
+- **Оформление и шторка:** темы, акцентные цвета, зимний режим и управление LTE / Wi-Fi из уведомления.
 
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="./assets/screenshots/android-home-light.jpg" alt="Главный экран — Лёгкий режим" width="240" /><br />
-      <sub><strong>Лёгкий режим</strong><br />Компактный главный экран и быстрый выбор локации</sub>
+      <img src="./assets/screenshots/android-home-light.jpg" alt="Лёгкий режим" width="240" /><br />
+      <sub><strong>Лёгкий режим</strong><br />Кнопка подключения и быстрый выбор локации</sub>
     </td>
     <td align="center" width="33%">
-      <img src="./assets/screenshots/android-home-classic.jpg" alt="Главный экран — Классический режим" width="240" /><br />
-      <sub><strong>Классический режим</strong><br />Все локации, пинг и LTE / Wi-Fi сразу на экране</sub>
+      <img src="./assets/screenshots/android-home-classic.jpg" alt="Классический режим" width="240" /><br />
+      <sub><strong>Классический режим</strong><br />Локации, пинг и LTE / Wi-Fi на одном экране</sub>
     </td>
     <td align="center" width="33%">
-      <img src="./assets/screenshots/android-service-check.jpg" alt="Проверка доступности сервисов" width="240" /><br />
-      <sub><strong>Доступность сервисов</strong><br />Проверка соцсетей, AI и стриминга через VPN</sub>
+      <img src="./assets/screenshots/android-service-check.jpg" alt="Доступность сервисов" width="240" /><br />
+      <sub><strong>Доступность сервисов</strong><br />Проверка сайтов и сервисов через VPN</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## Проверка подлинности (`SHA-256`)
+## Проверка файлов (SHA-256)
 
-Для каждого файла публикуется контрольная сумма `SHA-256` (в [`releases.json`](./releases.json), на сайте и в `SHA256SUMS.txt` релиза).
+Контрольные суммы каждого релиза указаны на сайте и в файле `SHA256SUMS.txt`.
 
-**Windows (PowerShell):**
+Windows (PowerShell):
 ```powershell
-Get-FileHash .\SpacerayVPN-Setup-1.0.3.exe -Algorithm SHA256
+Get-FileHash .\SpacerayVPN-Setup-1.0.5.exe -Algorithm SHA256
 ```
 
-Поскольку установщик Windows на этапе беты ещё не подписан платным EV-сертификатом, Windows Defender SmartScreen может показывать предупреждение при первом запуске. Подробнее — в [SECURITY.md](./SECURITY.md) и на странице [Помощь и FAQ](https://spaceray-vpn-client.github.io/spaceray-vpn-client/help.html).
+На этапе беты установщик Windows не подписан платным сертификатом, поэтому SmartScreen может показать предупреждение при первом запуске. Подробнее: [SECURITY.md](./SECURITY.md) и [Помощь и FAQ](https://spaceray-vpn-client.github.io/spaceray-vpn-client/help.html).
 
 ---
 
-## Полезные разделы и документация
+## Документация
 
-- [Сайт загрузки Spaceray](https://spaceray-vpn-client.github.io/spaceray-vpn-client/)
-- [Помощь и подробный FAQ](https://spaceray-vpn-client.github.io/spaceray-vpn-client/help.html) — установка, права TUN, выборочный режим для игр, восстановление сети, Android
+- [Сайт загрузки](https://spaceray-vpn-client.github.io/spaceray-vpn-client/)
+- [Помощь и FAQ](https://spaceray-vpn-client.github.io/spaceray-vpn-client/help.html)
 - [Политика конфиденциальности](./PRIVACY.md) ([веб-версия](https://spaceray-vpn-client.github.io/spaceray-vpn-client/privacy.html))
-- [Политика безопасности (SECURITY.md)](./SECURITY.md)
-- [Как помочь проекту (CONTRIBUTING.md)](./CONTRIBUTING.md)
-- [Лицензия (MIT)](./LICENSE)
+- [Безопасность (SECURITY.md)](./SECURITY.md)
+- [Участие в проекте (CONTRIBUTING.md)](./CONTRIBUTING.md)
+- [Лицензия MIT](./LICENSE)
 
 ---
 
 ## Правовая информация
 
-Клиент **Spaceray** создан исключительно для работы с пользовательскими подписками в образовательных и научных целях. Пользователи полностью несут ответственность за свои действия и обязаны соблюдать местное законодательство.
+Spaceray VPN предназначен для работы с пользовательскими подписками. Пользователь самостоятельно несёт ответственность за соблюдение законодательства своей страны.

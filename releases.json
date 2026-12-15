@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-15T02:30:15.624Z",
+  "generated_at": "2026-12-15T15:39:40.049Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 215,
+  "total_downloads": 230,
   "windows": {
     "tag": "win-v1.0.5",
     "version": "1.0.5",
     "name": "Spaceray Windows 1.0.5",
     "published_at": "2026-12-15T02:29:57Z",
     "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.5",
-    "changelog": "## Что нового в Spaceray VPN для Windows 1.0.5\n\n- **Улучшили систему безопасности:**\n  - защита от инъекций в JSON-конфигах подписок (вырезаются `reverse`, `metrics`, `fakedns`, `+local` DNS, недоверенные `dns.hosts`, `certificates`, `ext:` и вложенный `allowInsecure`, загрузка подписок строго по HTTPS с лимитом размера);\n  - исправлен пробой Kill Switch при автопереподключении, закрыт SSRF на `localhost` при включённом Hotspot и рандомизированы внутренние локальные порты Xray;\n  - усилен установщик и автообновление: установка по умолчанию в `C:\\Program Files\\SpacerayVPN`, защищённые временные каталоги с правами только Администратора/SYSTEM, отказ от `HKCU` и устранение окна подмены TOCTOU перед установкой;\n  - включена изоляция GPU-процесса Chromium, fail-closed проверка SHA-256 для геобаз, удаление `config.json` после отключения, убрано дублирование пароля прокси в `localStorage` и вычищены неиспользуемые бинарники из сборки.\n\n### Файлы сборки\n- Установщик: `SpacerayVPN-Setup-1.0.5.exe`\n- Portable-архив: `SpacerayVPN-1.0.5-win-x64.zip`\n- Контрольные суммы: `SHA256SUMS.txt`",
+    "changelog": "## Что нового в 1.0.5\n\n- Усилена защита подписок и локальных данных приложения.\n- Исправлена работа Kill Switch при автопереподключении.\n- Улучшена безопасность установщика и автообновления.\n- Общие исправления стабильности.\n\n### Файлы\n- Установщик: `SpacerayVPN-Setup-1.0.5.exe`\n- Portable: `SpacerayVPN-1.0.5-win-x64.zip`\n- Контрольные суммы: `SHA256SUMS.txt`",
     "installer": {
       "name": "SpacerayVPN-Setup-1.0.5.exe",
       "size": 147342680,
-      "downloads": 0,
+      "downloads": 3,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.5/SpacerayVPN-Setup-1.0.5.exe",
       "sha256": "e082c85e4d8b711a6eea7d053b75e3000e55d61a791c2b5b3307fb8c97ecb280"
     },
     "portable": {
       "name": "SpacerayVPN-1.0.5-win-x64.zip",
       "size": 192507204,
-      "downloads": 0,
+      "downloads": 2,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.5/SpacerayVPN-1.0.5-win-x64.zip",
       "sha256": "a5edda820e367a8db5a21ae55eff7e60b7a92d614b7942693badc2875825054c"
     },
@@ -31,7 +31,7 @@
     "name": "Spaceray Android 1.0.13",
     "published_at": "2026-12-15T01:26:52Z",
     "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.13",
-    "changelog": "## Что нового в Spaceray VPN 1.0.13\n\n- **Добавили «Авто-VPN для приложений»:** автоматическое подключение VPN при открытии выбранных приложений (находится в Настройки → Автоматизация).\n- **Улучшили систему безопасности:**\n  - защита от инъекций в JSON-конфигах подписок (вырезаются `metrics`, `fakedns`, `+local` DNS, недоверенные `dns.hosts`, `ext:`-правила и вложенный `allowInsecure`);\n  - проверка пакета и подписи APK перед установкой обновлений, fail-closed проверка SHA-256 и туннелирование обновлений geo-баз через VPN;\n  - строгий Kill Switch и режим `GLOBAL` без скрытых исключений, зашифрованное хранение статуса туннеля и очистка временных конфигов при отключении;\n  - защита ссылки подписки в буфере обмена (`EXTRA_IS_SENSITIVE`), защита `x-hwid` при кросс-доменных редиректах и проверка `check-url-via-proxy`.\n- Ускорили открытие списка приложений, сделали «Классический» режим главным по умолчанию и упростили раздел «Работа в фоне».",
+    "changelog": "## Что нового в 1.0.13\n\n- Добавлен «Авто-VPN для приложений» (Настройки → Автоматизация): VPN включается сам при открытии выбранных приложений.\n- Усилена защита подписок, обновлений и работы Kill Switch.\n- Список приложений открывается быстрее, «Классический» режим установлен по умолчанию.\n- Упрощён раздел «Работа в фоне».",
     "apk": {
       "name": "Spaceray-1.0.13.apk",
       "size": 22537629,

@@ -1,19 +1,19 @@
 name: Ошибка в Windows-клиенте
-description: Сообщить о проблеме в SpacerayVPN для Windows
+description: Сообщить о проблеме в Spaceray VPN для Windows
 title: "[Windows] "
 labels: ["bug", "windows"]
 body:
   - type: markdown
     attributes:
       value: |
-        > **Важно:** никогда не вставляйте сюда приватные ссылки подписок, ключи (`vless://`, `vmess://`, `trojan://`) или полные JSON-конфигурации.
-        > Перед созданием тикета проверьте [Помощь и FAQ](https://spaceray-vpn-client.github.io/spaceray-vpn-client/help.html).
+        Не вставляйте приватные ссылки подписок, ключи и конфигурации серверов.
+        Перед созданием обращения проверьте [Помощь и FAQ](https://spaceray-vpn-client.github.io/spaceray-vpn-client/help.html).
 
   - type: input
     id: app_version
     attributes:
-      label: Версия SpacerayVPN
-      placeholder: например, 1.0.2
+      label: Версия Spaceray VPN
+      placeholder: например, 1.0.5
     validations:
       required: true
 
@@ -21,7 +21,7 @@ body:
     id: os_version
     attributes:
       label: Версия Windows
-      placeholder: например, Windows 11 23H2 x64
+      placeholder: например, Windows 11 x64
     validations:
       required: true
 
@@ -33,7 +33,7 @@ body:
         - TUN (Весь компьютер)
         - TUN (Только выбранные программы)
         - Proxy
-        - Не подключается ни в одном режиме
+        - Не подключается
     validations:
       required: true
 
@@ -42,9 +42,9 @@ body:
     attributes:
       label: Шаги воспроизведения
       placeholder: |
-        1. Открыл приложение и выбрал режим...
+        1. Открыл приложение...
         2. Нажал подключение...
-        3. Возникла ошибка...
+        3. Произошла ошибка...
     validations:
       required: true
 
@@ -52,7 +52,6 @@ body:
     id: expected_actual
     attributes:
       label: Ожидаемый и фактический результат
-      placeholder: Что должно было произойти и что произошло на самом деле.
     validations:
       required: true
 
@@ -61,5 +60,5 @@ body:
     attributes:
       label: Проверка приватности
       options:
-        - label: Я проверил(а), что в описании и на скриншотах нет приватных ссылок подписок, ключей и секретов.
+        - label: В описании и на скриншотах нет приватных ссылок подписок и ключей.
           required: true
