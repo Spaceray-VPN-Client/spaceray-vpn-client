@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-15T15:40:02.237Z",
+  "generated_at": "2026-12-15T17:57:43.235Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 230,
+  "total_downloads": 256,
   "windows": {
-    "tag": "win-v1.0.5",
-    "version": "1.0.5",
-    "name": "Spaceray Windows 1.0.5",
-    "published_at": "2026-12-15T02:29:57Z",
-    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.5",
-    "changelog": "## Что нового в 1.0.5\n\n- Усилена защита подписок и локальных данных приложения.\n- Исправлена работа Kill Switch при автопереподключении.\n- Улучшена безопасность установщика и автообновления.\n- Общие исправления стабильности.\n\n### Файлы\n- Установщик: `SpacerayVPN-Setup-1.0.5.exe`\n- Portable: `SpacerayVPN-1.0.5-win-x64.zip`\n- Контрольные суммы: `SHA256SUMS.txt`",
+    "tag": "win-v1.0.6",
+    "version": "1.0.6",
+    "name": "Spaceray Windows 1.0.6",
+    "published_at": "2026-12-15T17:57:29Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.6",
+    "changelog": "## Что нового в 1.0.6\n\n- Повышена стабильность режима TUN: исправлены сбои при автопереподключении и работе выбранных приложений.\n- Добавлена мгновенная очередь для пожеланий и отчётов об ошибках с автоматической отправкой при подключении VPN.\n\n### Файлы\n- Установщик: `SpacerayVPN-Setup-1.0.6.exe`\n- Portable: `SpacerayVPN-1.0.6-win-x64.zip`\n- Контрольные суммы: `SHA256SUMS.txt`",
     "installer": {
-      "name": "SpacerayVPN-Setup-1.0.5.exe",
-      "size": 147342680,
-      "downloads": 3,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.5/SpacerayVPN-Setup-1.0.5.exe",
-      "sha256": "e082c85e4d8b711a6eea7d053b75e3000e55d61a791c2b5b3307fb8c97ecb280"
+      "name": "SpacerayVPN-Setup-1.0.6.exe",
+      "size": 147347039,
+      "downloads": 0,
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.6/SpacerayVPN-Setup-1.0.6.exe",
+      "sha256": "06c9896a751ecdc71b5cbcaeeea86cfed768ef4752e0d3657a9d3b391951faf6"
     },
     "portable": {
-      "name": "SpacerayVPN-1.0.5-win-x64.zip",
-      "size": 192507204,
-      "downloads": 2,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.5/SpacerayVPN-1.0.5-win-x64.zip",
-      "sha256": "a5edda820e367a8db5a21ae55eff7e60b7a92d614b7942693badc2875825054c"
+      "name": "SpacerayVPN-1.0.6-win-x64.zip",
+      "size": 132692470,
+      "downloads": 0,
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.6/SpacerayVPN-1.0.6-win-x64.zip",
+      "sha256": "e02c01d22361a7330923a564083095b80abf99227cd755582307ca3424e579c3"
     },
-    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.5/SHA256SUMS.txt"
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.6/SHA256SUMS.txt"
   },
   "android": {
     "tag": "android-v1.0.13",
@@ -35,7 +35,7 @@
     "apk": {
       "name": "Spaceray-1.0.13.apk",
       "size": 22537629,
-      "downloads": 1,
+      "downloads": 2,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.13/Spaceray-1.0.13.apk",
       "sha256": "513507cc1bb891b8b56c2f738b854f511c8a3329a9949b87c2f46b6cd7505b3d"
     },
