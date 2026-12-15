@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T11:57:06.572Z",
+  "generated_at": "2026-12-15T01:27:04.572Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 176,
+  "total_downloads": 203,
   "windows": {
     "tag": "win-v1.0.3",
     "version": "1.0.3",
@@ -12,33 +12,33 @@
     "installer": {
       "name": "SpacerayVPN-Setup-1.0.3.exe",
       "size": 170920106,
-      "downloads": 10,
+      "downloads": 12,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SpacerayVPN-Setup-1.0.3.exe",
       "sha256": "a77ee13486821841532dd92f5d7d70db9e015fcb72f9ad93edd18f4f108f5f04"
     },
     "portable": {
       "name": "SpacerayVPN-1.0.3-win-x64.zip",
       "size": 227316214,
-      "downloads": 5,
+      "downloads": 9,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SpacerayVPN-1.0.3-win-x64.zip",
       "sha256": "7ddf1ee00c332e5ca7eb349a4ba7e09c8bcc599294005e04e1d679631148a6fa"
     },
     "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.3/SHA256SUMS.txt"
   },
   "android": {
-    "tag": "android-v1.0.12",
-    "version": "1.0.12",
-    "name": "Spaceray Android 1.0.12",
-    "published_at": "2026-12-14T11:56:53Z",
-    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.12",
-    "changelog": "## Что нового в Spaceray VPN 1.0.12\n\n- Добавили «Автосон VPN» в главном меню настроек — отключает VPN, пока экран выключен и нет активного трафика, для экономии заряда батареи.",
+    "tag": "android-v1.0.13",
+    "version": "1.0.13",
+    "name": "Spaceray Android 1.0.13",
+    "published_at": "2026-12-15T01:26:52Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.13",
+    "changelog": "## Что нового в Spaceray VPN 1.0.13\n\n- **Добавили «Авто-VPN для приложений»:** автоматическое подключение VPN при открытии выбранных приложений (находится в Настройки → Автоматизация).\n- **Улучшили систему безопасности:**\n  - защита от инъекций в JSON-конфигах подписок (вырезаются `metrics`, `fakedns`, `+local` DNS, недоверенные `dns.hosts`, `ext:`-правила и вложенный `allowInsecure`);\n  - проверка пакета и подписи APK перед установкой обновлений, fail-closed проверка SHA-256 и туннелирование обновлений geo-баз через VPN;\n  - строгий Kill Switch и режим `GLOBAL` без скрытых исключений, зашифрованное хранение статуса туннеля и очистка временных конфигов при отключении;\n  - защита ссылки подписки в буфере обмена (`EXTRA_IS_SENSITIVE`), защита `x-hwid` при кросс-доменных редиректах и проверка `check-url-via-proxy`.\n- Ускорили открытие списка приложений, сделали «Классический» режим главным по умолчанию и упростили раздел «Работа в фоне».",
     "apk": {
-      "name": "Spaceray-1.0.12.apk",
-      "size": 22365712,
+      "name": "Spaceray-1.0.13.apk",
+      "size": 22537629,
       "downloads": 0,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.12/Spaceray-1.0.12.apk",
-      "sha256": "7d251453bccc6d75c84562b845cac980808380064de2f27817613b72f88f83bd"
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.13/Spaceray-1.0.13.apk",
+      "sha256": "513507cc1bb891b8b56c2f738b854f511c8a3329a9949b87c2f46b6cd7505b3d"
     },
-    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.12/SHA256SUMS.txt"
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.13/SHA256SUMS.txt"
   }
 }
