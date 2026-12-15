@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T17:57:32.039Z",
+  "generated_at": "2026-12-15T21:36:54.955Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 256,
+  "total_downloads": 276,
   "windows": {
     "tag": "win-v1.0.6",
     "version": "1.0.6",
@@ -12,33 +12,33 @@
     "installer": {
       "name": "SpacerayVPN-Setup-1.0.6.exe",
       "size": 147347039,
-      "downloads": 0,
+      "downloads": 2,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.6/SpacerayVPN-Setup-1.0.6.exe",
       "sha256": "06c9896a751ecdc71b5cbcaeeea86cfed768ef4752e0d3657a9d3b391951faf6"
     },
     "portable": {
       "name": "SpacerayVPN-1.0.6-win-x64.zip",
       "size": 132692470,
-      "downloads": 0,
+      "downloads": 4,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.6/SpacerayVPN-1.0.6-win-x64.zip",
       "sha256": "e02c01d22361a7330923a564083095b80abf99227cd755582307ca3424e579c3"
     },
     "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.6/SHA256SUMS.txt"
   },
   "android": {
-    "tag": "android-v1.0.13",
-    "version": "1.0.13",
-    "name": "Spaceray Android 1.0.13",
-    "published_at": "2026-12-15T01:26:52Z",
-    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.13",
-    "changelog": "## Что нового в 1.0.13\n\n- Добавлен «Авто-VPN для приложений» (Настройки → Автоматизация): VPN включается сам при открытии выбранных приложений.\n- Усилена защита подписок, обновлений и работы Kill Switch.\n- Список приложений открывается быстрее, «Классический» режим установлен по умолчанию.\n- Упрощён раздел «Работа в фоне».",
+    "tag": "android-v1.0.14",
+    "version": "1.0.14",
+    "name": "Spaceray Android 1.0.14",
+    "published_at": "2026-12-15T21:36:41Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.14",
+    "changelog": "Улучшили автоматизацию VPN",
     "apk": {
-      "name": "Spaceray-1.0.13.apk",
-      "size": 22537629,
-      "downloads": 2,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.13/Spaceray-1.0.13.apk",
-      "sha256": "513507cc1bb891b8b56c2f738b854f511c8a3329a9949b87c2f46b6cd7505b3d"
+      "name": "Spaceray-1.0.14.apk",
+      "size": 22554237,
+      "downloads": 0,
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.14/Spaceray-1.0.14.apk",
+      "sha256": "7e0cd0860edbf359c205b99b93107b767d8ac2b842c575d06d1fd3badb0ec795"
     },
-    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.13/SHA256SUMS.txt"
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.14/SHA256SUMS.txt"
   }
 }
