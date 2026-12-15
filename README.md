@@ -20,7 +20,7 @@
 
 ## Скачать
 
-Приложение находится в бета-тестировании. Идеи и замечания можно отправить прямо из приложения (**Настройки → Пожелания**) или через [GitHub Issues](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/issues/new/choose).
+Приложение находится в бета-тестировании. Идеи и замечания можно отправить прямо из приложения (Настройки - Пожелания) или через [GitHub Issues](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/issues/new/choose).
 
 ### Mobile
 

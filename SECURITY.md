@@ -14,7 +14,7 @@
 Не публикуйте детали уязвимостей в открытых GitHub Issues.
 
 Отправьте сообщение приватно:
-1. Через вкладку **Security → Advisories → Report a vulnerability** в этом репозитории, либо
+1. Через вкладку Security / Advisories / Report a vulnerability в этом репозитории, либо
 2. В Telegram: [@SpaceraySupport](https://t.me/SpaceraySupport) с пометкой `SECURITY`.
 
 Укажите платформу, версию клиента и шаги воспроизведения.
