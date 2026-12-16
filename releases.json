@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T21:47:27.361Z",
+  "generated_at": "2026-12-16T09:59:35.226Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 281,
+  "total_downloads": 345,
   "windows": {
     "tag": "win-v1.0.6",
     "version": "1.0.6",
@@ -12,33 +12,33 @@
     "installer": {
       "name": "SpacerayVPN-Setup-1.0.6.exe",
       "size": 147347039,
-      "downloads": 3,
+      "downloads": 8,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.6/SpacerayVPN-Setup-1.0.6.exe",
       "sha256": "06c9896a751ecdc71b5cbcaeeea86cfed768ef4752e0d3657a9d3b391951faf6"
     },
     "portable": {
       "name": "SpacerayVPN-1.0.6-win-x64.zip",
       "size": 132692470,
-      "downloads": 4,
+      "downloads": 12,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.6/SpacerayVPN-1.0.6-win-x64.zip",
       "sha256": "e02c01d22361a7330923a564083095b80abf99227cd755582307ca3424e579c3"
     },
     "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.6/SHA256SUMS.txt"
   },
   "android": {
-    "tag": "android-v1.0.14",
-    "version": "1.0.14",
-    "name": "Spaceray Android 1.0.14",
-    "published_at": "2026-12-15T21:36:41Z",
-    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.14",
-    "changelog": "Улучшили автоматизацию VPN.",
+    "tag": "android-v1.0.15",
+    "version": "1.0.15",
+    "name": "Spaceray Android 1.0.15",
+    "published_at": "2026-12-16T09:59:12Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.15",
+    "changelog": "Что нового в 1.0.15\n\nИсправлена работа Авто-VPN.\nДобавлена функция автоматического выбора локации для ИИ при запуске нейросетей, с возвратом обратно после выхода.\nПоправлено отображение интерфейса на разных экранах.\n\nФайлы\nAPK для Android: Spaceray-1.0.15.apk\nКонтрольные суммы: SHA256SUMS.txt",
     "apk": {
-      "name": "Spaceray-1.0.14.apk",
-      "size": 22554237,
+      "name": "Spaceray-1.0.15.apk",
+      "size": 22556909,
       "downloads": 0,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.14/Spaceray-1.0.14.apk",
-      "sha256": "7e0cd0860edbf359c205b99b93107b767d8ac2b842c575d06d1fd3badb0ec795"
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.15/Spaceray-1.0.15.apk",
+      "sha256": "b752e9ca5dbd467356ac6ed797b0b4e23f7bedf54dc3c1f427c717854591cd6c"
     },
-    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.14/SHA256SUMS.txt"
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.15/SHA256SUMS.txt"
   }
 }
