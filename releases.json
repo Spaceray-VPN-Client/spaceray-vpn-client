@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T14:10:27.983Z",
+  "generated_at": "2026-12-17T10:41:06.743Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 365,
+  "total_downloads": 394,
   "windows": {
     "tag": "win-v1.0.7",
     "version": "1.0.7",
@@ -12,33 +12,33 @@
     "installer": {
       "name": "SpacerayVPN-Setup-1.0.7.exe",
       "size": 147349317,
-      "downloads": 0,
+      "downloads": 3,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.7/SpacerayVPN-Setup-1.0.7.exe",
       "sha256": "681768cff04e347ee7ccadb9800e66214e50c3d4470eb9bc42edb9766537dc3d"
     },
     "portable": {
       "name": "SpacerayVPN-1.0.7-win-x64.zip",
       "size": 132679948,
-      "downloads": 0,
+      "downloads": 5,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.7/SpacerayVPN-1.0.7-win-x64.zip",
       "sha256": "16e44f615db02d27392bb1e61a4f50110be04479155f981095d38eec8893747e"
     },
     "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.7/SHA256SUMS.txt"
   },
   "android": {
-    "tag": "android-v1.0.15",
-    "version": "1.0.15",
-    "name": "Spaceray Android 1.0.15",
-    "published_at": "2026-12-16T09:59:12Z",
-    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.15",
-    "changelog": "Что нового в 1.0.15\n\nИсправлена работа Авто-VPN.\nДобавлена функция автоматического выбора локации для ИИ при запуске нейросетей, с возвратом обратно после выхода.\nПоправлено отображение интерфейса на разных экранах.\n\nФайлы\nAPK для Android: Spaceray-1.0.15.apk\nКонтрольные суммы: SHA256SUMS.txt",
+    "tag": "android-v1.0.16",
+    "version": "1.0.16",
+    "name": "Spaceray Android 1.0.16",
+    "published_at": "2026-12-17T10:40:51Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.16",
+    "changelog": "Улучшена стабильность на мобильной сети и при переходе с Wi-Fi на LTE, соединение быстрее восстанавливается после просадок.\nОбновлено уведомление о новой версии, теперь список изменений можно раскрыть прямо на главном экране.\nОсвежён интерфейс приложения, тексты и элементы стали аккуратнее и лучше читаются.",
     "apk": {
-      "name": "Spaceray-1.0.15.apk",
-      "size": 22556909,
-      "downloads": 3,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.15/Spaceray-1.0.15.apk",
-      "sha256": "b752e9ca5dbd467356ac6ed797b0b4e23f7bedf54dc3c1f427c717854591cd6c"
+      "name": "Spaceray-1.0.16.apk",
+      "size": 22557997,
+      "downloads": 0,
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.16/Spaceray-1.0.16.apk",
+      "sha256": "e82f58819bd9189ac5ab2f8a63cb621fd81a204e5d613033186854dbb3b30934"
     },
-    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.15/SHA256SUMS.txt"
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.16/SHA256SUMS.txt"
   }
 }
