@@ -13,7 +13,7 @@
   <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/help.html"><img src="https://img.shields.io/badge/Помощь-FAQ-0ea5e9?style=flat-square" alt="Help" /></a>
   <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/privacy.html"><img src="https://img.shields.io/badge/Приватность-Policy-10b981?style=flat-square" alt="Privacy" /></a>
   <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.7"><img src="https://img.shields.io/badge/Windows-v1.0.7-0078D6?style=flat-square&logo=windows" alt="Windows" /></a>
-  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.15"><img src="https://img.shields.io/badge/Android-v1.0.15-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" /></a>
+  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.16"><img src="https://img.shields.io/badge/Android-v1.0.16-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" /></a>
   <a href="https://t.me/SpaceraySupport"><img src="https://img.shields.io/badge/Telegram-Поддержка-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases"><img src="https://img.shields.io/github/downloads/Spaceray-VPN-Client/spaceray-vpn-client/total?style=flat-square&label=Downloads&color=f97316" alt="Downloads" /></a>
 </p>
@@ -26,7 +26,7 @@
 
 | Платформа | Файл | Контрольная сумма | Версия |
 | :--- | :--- | :--- | :--- |
-| Android (APK) | [Скачать APK](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.15/Spaceray-1.0.15.apk) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.15/SHA256SUMS.txt) | `v1.0.15` |
+| Android (APK) | [Скачать APK](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.16/Spaceray-1.0.16.apk) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.16/SHA256SUMS.txt) | `v1.0.16` |
 | iOS | Скоро | - | - |
 
 ### Desktop
