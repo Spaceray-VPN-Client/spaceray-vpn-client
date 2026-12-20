@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T20:27:37.438Z",
+  "generated_at": "2026-12-20T20:55:26.820Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 484,
+  "total_downloads": 507,
   "windows": {
     "tag": "win-v1.0.9",
     "version": "1.0.9",
@@ -12,33 +12,33 @@
     "installer": {
       "name": "SpacerayVPN-Setup-1.0.9.exe",
       "size": 145769972,
-      "downloads": 2,
+      "downloads": 3,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.9/SpacerayVPN-Setup-1.0.9.exe",
       "sha256": "9854086423718858232dd3760a274ab0243a2a0b6d645e8b31736da0f7f12973"
     },
     "portable": {
       "name": "SpacerayVPN-1.0.9-win-x64.zip",
       "size": 191344343,
-      "downloads": 3,
+      "downloads": 5,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.9/SpacerayVPN-1.0.9-win-x64.zip",
       "sha256": "2e647f29168109904ea86dcac168221b199e8295a7bd1b2f1f0487969d774f19"
     },
     "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.9/SHA256SUMS.txt"
   },
   "android": {
-    "tag": "android-v1.0.18",
-    "version": "1.0.18",
-    "name": "Spaceray Android 1.0.18",
-    "published_at": "2026-12-20T20:27:21Z",
-    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.18",
-    "changelog": "Проведена оптимизация для слабых и старых телефонов: снижено потребление оперативной памяти ядром VPN, облегчён космический фон и снегопад, уменьшена нагрузка на процессор и графику. Исправлена загрузка обновлений приложения и добавлено автовосстановление соединения на Wi-Fi.",
+    "tag": "android-v1.0.18.1",
+    "version": "1.0.18.1",
+    "name": "Spaceray Android 1.0.18.1",
+    "published_at": "2026-12-20T20:55:08Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.18.1",
+    "changelog": "Исправлена загрузка и установка обновлений приложения.",
     "apk": {
-      "name": "Spaceray-1.0.18-arm64-v8a.apk",
-      "size": 22593653,
+      "name": "Spaceray-1.0.18.1-arm64-v8a.apk",
+      "size": 22691744,
       "downloads": 0,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.18/Spaceray-1.0.18-arm64-v8a.apk",
-      "sha256": "89b1c6774770ff4b32101ca8589144d1c511789f59ca70464491bdd5e5925b72"
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.18.1/Spaceray-1.0.18.1-arm64-v8a.apk",
+      "sha256": "294328c9b45b5e2c7a0936ee53af509e6245892bfc11c00898ca1ec7fe6a9321"
     },
-    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.18/SHA256SUMS.txt"
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.18.1/SHA256SUMS.txt"
   }
 }
