@@ -27,7 +27,6 @@
 | Платформа | Файл | Контрольная сумма | Версия |
 | :--- | :--- | :--- | :--- |
 | Android (APK) | [Скачать APK](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.18.1/Spaceray-1.0.18.1-arm64-v8a.apk) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.18.1/SHA256SUMS.txt) | `v1.0.18.1` |
-| iOS | Скоро | - | - |
 
 ### Desktop
 
