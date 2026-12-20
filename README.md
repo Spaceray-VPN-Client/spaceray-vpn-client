@@ -33,7 +33,6 @@
 | Платформа | Установщик | Portable | Контрольная сумма | Версия |
 | :--- | :--- | :--- | :--- | :--- |
 | Windows (x64) | [Setup (.exe)](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.9/SpacerayVPN-Setup-1.0.9.exe) | [Portable (.zip)](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.9/SpacerayVPN-1.0.9-win-x64.zip) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.9/SHA256SUMS.txt) | `v1.0.9` |
-| macOS | Скоро | - | - | - |
 
 ---
 
