@@ -12,7 +12,7 @@
   <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/"><img src="https://img.shields.io/badge/Сайт-Скачать-f97316?style=flat-square" alt="Website" /></a>
   <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/help.html"><img src="https://img.shields.io/badge/Помощь-FAQ-0ea5e9?style=flat-square" alt="Help" /></a>
   <a href="https://spaceray-vpn-client.github.io/spaceray-vpn-client/privacy.html"><img src="https://img.shields.io/badge/Приватность-Policy-10b981?style=flat-square" alt="Privacy" /></a>
-  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.8"><img src="https://img.shields.io/badge/Windows-v1.0.8-0078D6?style=flat-square&logo=windows" alt="Windows" /></a>
+  <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.9"><img src="https://img.shields.io/badge/Windows-v1.0.9-0078D6?style=flat-square&logo=windows" alt="Windows" /></a>
   <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.17"><img src="https://img.shields.io/badge/Android-v1.0.17-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" /></a>
   <a href="https://t.me/SpaceraySupport"><img src="https://img.shields.io/badge/Telegram-Поддержка-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases"><img src="https://img.shields.io/github/downloads/Spaceray-VPN-Client/spaceray-vpn-client/total?style=flat-square&label=Downloads&color=f97316" alt="Downloads" /></a>
@@ -33,7 +33,7 @@
 
 | Платформа | Установщик | Portable | Контрольная сумма | Версия |
 | :--- | :--- | :--- | :--- | :--- |
-| Windows (x64) | [Setup (.exe)](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.8/SpacerayVPN-Setup-1.0.8.exe) | [Portable (.zip)](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.8/SpacerayVPN-1.0.8-win-x64.zip) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.8/SHA256SUMS.txt) | `v1.0.8` |
+| Windows (x64) | [Setup (.exe)](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.9/SpacerayVPN-Setup-1.0.9.exe) | [Portable (.zip)](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.9/SpacerayVPN-1.0.9-win-x64.zip) | [SHA-256](https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.9/SHA256SUMS.txt) | `v1.0.9` |
 | macOS | Скоро | - | - | - |
 
 ---
