@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T21:01:47.149Z",
+  "generated_at": "2026-12-20T00:53:17.698Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 416,
+  "total_downloads": 437,
   "windows": {
     "tag": "win-v1.0.8",
     "version": "1.0.8",
@@ -12,33 +12,33 @@
     "installer": {
       "name": "SpacerayVPN-Setup-1.0.8.exe",
       "size": 147419023,
-      "downloads": 0,
+      "downloads": 2,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.8/SpacerayVPN-Setup-1.0.8.exe",
       "sha256": "9f9802850bb392d6ceaf928d24e120564c4da36acc38becd998d6b29e26e510e"
     },
     "portable": {
       "name": "SpacerayVPN-1.0.8-win-x64.zip",
       "size": 132808829,
-      "downloads": 0,
+      "downloads": 4,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.8/SpacerayVPN-1.0.8-win-x64.zip",
       "sha256": "cc65548bbf2cfe171862936d639b8b85c6159268b58c7c8fda81dc9993d7375d"
     },
     "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.8/SHA256SUMS.txt"
   },
   "android": {
-    "tag": "android-v1.0.16",
-    "version": "1.0.16",
-    "name": "Spaceray Android 1.0.16",
-    "published_at": "2026-12-17T10:40:51Z",
-    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.16",
-    "changelog": "Улучшена стабильность на мобильной сети и при переходе с Wi-Fi на LTE, соединение быстрее восстанавливается после просадок.\nОбновлено уведомление о новой версии, теперь список изменений можно раскрыть прямо на главном экране.\nОсвежён интерфейс приложения, тексты и элементы стали аккуратнее и лучше читаются.",
+    "tag": "android-v1.0.17",
+    "version": "1.0.17",
+    "name": "Spaceray Android 1.0.17",
+    "published_at": "2026-12-20T00:52:43Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.17",
+    "changelog": "Обновлён интерфейс системы: переработаны кнопки, переключатели, список локаций, раздел оформления и зимняя тема.\nПроведена оптимизация батареи, памяти и процессора: заметно снижен расход заряда в фоне и при работе Авто-VPN, ускорен запуск и повышена плавность интерфейса.",
     "apk": {
-      "name": "Spaceray-1.0.16.apk",
-      "size": 22557997,
-      "downloads": 5,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.16/Spaceray-1.0.16.apk",
-      "sha256": "e82f58819bd9189ac5ab2f8a63cb621fd81a204e5d613033186854dbb3b30934"
+      "name": "Spaceray-1.0.17.apk",
+      "size": 22586625,
+      "downloads": 0,
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.17/Spaceray-1.0.17.apk",
+      "sha256": "700ecbb5aa31aad9de40c0a3d3fff3f2711010069f2ffd714b5ca4c19c2d087d"
     },
-    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.16/SHA256SUMS.txt"
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.17/SHA256SUMS.txt"
   }
 }
