@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T19:48:00.000Z",
+  "generated_at": "2026-12-20T19:49:55.282Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 437,
+  "total_downloads": 460,
   "windows": {
     "tag": "win-v1.0.9",
     "version": "1.0.9",
     "name": "Spaceray Windows 1.0.9",
-    "published_at": "2026-12-20T19:48:00Z",
+    "published_at": "2026-12-20T19:49:25Z",
     "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.9",
     "changelog": "Оптимизирована работа клиента на слабых ПК: снижена нагрузка на процессор и память, ускорен запуск и отклик интерфейса.\nОбновлена зимняя тема, снегопад, снежные шапки на карточках, самолёт на глобусе и плавные скользящие переключатели.\nИсправлена работа с другими VPN-клиентами и добавлена возможность скачать обновление без доступа к GitHub.",
     "installer": {
@@ -35,7 +35,7 @@
     "apk": {
       "name": "Spaceray-1.0.17.apk",
       "size": 22586625,
-      "downloads": 0,
+      "downloads": 6,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.17/Spaceray-1.0.17.apk",
       "sha256": "700ecbb5aa31aad9de40c0a3d3fff3f2711010069f2ffd714b5ca4c19c2d087d"
     },
