@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T21:36:26.308Z",
+  "generated_at": "2026-12-21T18:21:44.289Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 526,
+  "total_downloads": 553,
   "windows": {
     "tag": "win-v1.0.9",
     "version": "1.0.9",
@@ -12,33 +12,33 @@
     "installer": {
       "name": "SpacerayVPN-Setup-1.0.9.exe",
       "size": 145769972,
-      "downloads": 4,
+      "downloads": 7,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.9/SpacerayVPN-Setup-1.0.9.exe",
       "sha256": "9854086423718858232dd3760a274ab0243a2a0b6d645e8b31736da0f7f12973"
     },
     "portable": {
       "name": "SpacerayVPN-1.0.9-win-x64.zip",
       "size": 191344343,
-      "downloads": 7,
+      "downloads": 11,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.9/SpacerayVPN-1.0.9-win-x64.zip",
       "sha256": "2e647f29168109904ea86dcac168221b199e8295a7bd1b2f1f0487969d774f19"
     },
     "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.9/SHA256SUMS.txt"
   },
   "android": {
-    "tag": "android-v1.0.18.1",
-    "version": "1.0.18.1",
-    "name": "Spaceray Android 1.0.18.1",
-    "published_at": "2026-12-20T20:55:08Z",
-    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.18.1",
-    "changelog": "Исправлена загрузка и установка обновлений приложения.\n\nПри установке обновления Google Play Защита может временно показать предупреждение, так как приложение распространяется напрямую через GitHub вне Google Play. Заявка на проверку уже отправлена в Google. Если появится окно блокировки, нажмите Подробнее и выберите Все равно установить.",
+    "tag": "android-v1.0.19",
+    "version": "1.0.19",
+    "name": "Spaceray Android 1.0.19",
+    "published_at": "2026-12-21T18:21:25Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.19",
+    "changelog": "Улучшена оптимизация работы приложения и возвращен предпросмотр в списке недавних вкладок.\n\n------------------------\n\nПри установке обновления Google Play Защита может временно показать предупреждение, так как приложение распространяется напрямую через GitHub вне Google Play. Заявка на проверку уже отправлена в Google. Если появится окно блокировки, нажмите Подробнее и выберите Все равно установить.",
     "apk": {
-      "name": "Spaceray-1.0.18.1-arm64-v8a.apk",
-      "size": 22691744,
-      "downloads": 4,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.18.1/Spaceray-1.0.18.1-arm64-v8a.apk",
-      "sha256": "294328c9b45b5e2c7a0936ee53af509e6245892bfc11c00898ca1ec7fe6a9321"
+      "name": "Spaceray-1.0.19-arm64-v8a.apk",
+      "size": 22692052,
+      "downloads": 0,
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.19/Spaceray-1.0.19-arm64-v8a.apk",
+      "sha256": "a8a16bfeec482495f0bb625c16f6bc19d0e6d3c8d63394e77a08bbadbd682791"
     },
-    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.18.1/SHA256SUMS.txt"
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.19/SHA256SUMS.txt"
   }
 }
