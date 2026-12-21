@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-21T20:20:00.000Z",
+  "generated_at": "2026-12-21T21:22:30.000Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
   "total_downloads": 564,
   "windows": {
-    "tag": "win-v1.0.10",
-    "version": "1.0.10",
-    "name": "Spaceray Windows 1.0.10",
-    "published_at": "2026-12-21T20:20:00Z",
-    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.10",
-    "changelog": "Оптимизирован запуск и отклик интерфейса — приложение открывается быстрее и больше не подвисает при старте.\nИсправлено автообновление приложения, автозапуск с Windows и стабильность первого подключения.",
+    "tag": "win-v1.0.11",
+    "version": "1.0.11",
+    "name": "Spaceray Windows 1.0.11",
+    "published_at": "2026-12-21T21:22:30Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.11",
+    "changelog": "Ускорена работа TUN и Proxy, а также смена локаций.\nПовышена стабильность подключения, автопереподключения и работы Kill Switch.\nИсправлено зависание на этапе подключения после обновления и перезапуска клиента.",
     "installer": {
-      "name": "SpacerayVPN-Setup-1.0.10.exe",
-      "size": 145774669,
+      "name": "SpacerayVPN-Setup-1.0.11.exe",
+      "size": 145776364,
       "downloads": 0,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.10/SpacerayVPN-Setup-1.0.10.exe",
-      "sha256": "e430aba923cf1b0f0ddf56d5608b875d2a19d52ba0c88255d8b565828bd91bc4"
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.11/SpacerayVPN-Setup-1.0.11.exe",
+      "sha256": "0128d113273f44394790e1474c080fd2f87746a2a4bb7627188a7e36d9a33660"
     },
     "portable": {
-      "name": "SpacerayVPN-1.0.10-win-x64.zip",
-      "size": 191348445,
+      "name": "SpacerayVPN-1.0.11-win-x64.zip",
+      "size": 191351977,
       "downloads": 0,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.10/SpacerayVPN-1.0.10-win-x64.zip",
-      "sha256": "87c017f9d09b4a44692d8c087aee4b2ab0b1083fab2f36f244205dfffe4eb17e"
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.11/SpacerayVPN-1.0.11-win-x64.zip",
+      "sha256": "78dd9452f908cb86e660eba783b820d7a4fffd7cf93d3fde45434b2d975653b3"
     },
-    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.10/SHA256SUMS.txt"
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.11/SHA256SUMS.txt"
   },
   "android": {
     "tag": "android-v1.0.19",
