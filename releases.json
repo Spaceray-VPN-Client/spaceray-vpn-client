@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T20:21:47.763Z",
+  "generated_at": "2026-12-21T20:20:00.000Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 562,
+  "total_downloads": 564,
   "windows": {
     "tag": "win-v1.0.10",
     "version": "1.0.10",
     "name": "Spaceray Windows 1.0.10",
-    "published_at": "2026-12-21T20:21:11Z",
+    "published_at": "2026-12-21T20:20:00Z",
     "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/win-v1.0.10",
     "changelog": "Оптимизирован запуск и отклик интерфейса — приложение открывается быстрее и больше не подвисает при старте.\nИсправлено автообновление приложения, автозапуск с Windows и стабильность первого подключения.",
     "installer": {
@@ -35,7 +35,7 @@
     "apk": {
       "name": "Spaceray-1.0.19-arm64-v8a.apk",
       "size": 22692052,
-      "downloads": 5,
+      "downloads": 2,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.19/Spaceray-1.0.19-arm64-v8a.apk",
       "sha256": "a8a16bfeec482495f0bb625c16f6bc19d0e6d3c8d63394e77a08bbadbd682791"
     },
