@@ -14,6 +14,7 @@ permissions:
 
 jobs:
   update-releases:
+    if: github.event_name != 'release' || github.event.release.tag_name != 'latest-files'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -44,3 +45,33 @@ jobs:
           git commit -m "chore: update releases.json"
           git pull --rebase origin main
           git push origin HEAD:main
+
+      - name: Sync permanent direct download assets (latest-files prerelease)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          AND_URL=$(node -e "const r=require('./releases.json'); console.log(r.android?.apk?.url || '')")
+          AND_VER=$(node -e "const r=require('./releases.json'); console.log(r.android?.version || '')")
+          WIN_URL=$(node -e "const r=require('./releases.json'); console.log(r.windows?.installer?.url || '')")
+          WIN_VER=$(node -e "const r=require('./releases.json'); console.log(r.windows?.version || '')")
+
+          mkdir -p /tmp/latest-files
+          FILES=()
+          if [ -n "$AND_URL" ]; then
+            curl -fSL "$AND_URL" -o /tmp/latest-files/Spaceray-Android.apk
+            FILES+=(/tmp/latest-files/Spaceray-Android.apk)
+          fi
+          if [ -n "$WIN_URL" ]; then
+            curl -fSL "$WIN_URL" -o /tmp/latest-files/Spaceray-Windows-Setup.exe
+            FILES+=(/tmp/latest-files/Spaceray-Windows-Setup.exe)
+          fi
+
+          NOTES=$(printf 'Автоматически обновляемые прямые ссылки на актуальные версии Spaceray VPN:\n- Android: v%s (Spaceray-Android.apk)\n- Windows: v%s (Spaceray-Windows-Setup.exe)\n' "$AND_VER" "$WIN_VER")
+
+          if gh release view latest-files >/dev/null 2>&1; then
+            gh release edit latest-files --prerelease --latest=false --title "Direct Downloads (Latest)" --notes "$NOTES"
+            gh release upload latest-files "${FILES[@]}" --clobber
+          else
+            gh release create latest-files "${FILES[@]}" --prerelease --latest=false --target main --title "Direct Downloads (Latest)" --notes "$NOTES"
+          fi
