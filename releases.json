@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:48:52.674Z",
+  "generated_at": "2026-12-30T20:49:34.893Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
   "total_downloads": 621,
   "windows": {
@@ -26,19 +26,19 @@
     "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.1.0/SHA256SUMS.txt"
   },
   "android": {
-    "tag": "android-v1.0.19",
-    "version": "1.0.19",
-    "name": "Spaceray Android 1.0.19",
-    "published_at": "2026-12-21T18:21:25Z",
-    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.0.19",
-    "changelog": "Улучшена оптимизация работы приложения и возвращен предпросмотр в списке недавних вкладок.",
+    "tag": "android-v1.1.0",
+    "version": "1.1.0",
+    "name": "Spaceray Android 1.1.0",
+    "published_at": "2026-12-30T20:49:16Z",
+    "release_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/tag/android-v1.1.0",
+    "changelog": "- Ускорена работа соцсетей, мессенджеров и игр, а также переключение локаций и стабильность соединения на Wi-Fi и мобильном интернете.\n- Обновлён интерфейс: новая тактильная кнопка подключения, аккуратный список локаций, обновлённые стили кнопок («Заливка» и «Стекло») и раздельные цвета акцента для обычного и зимнего режимов.\n- Оптимизирован пиксельный режим: плавнее прокрутка со снегом и единый шрифт во всех окнах и полях ввода.\n- Добавлен импорт подписки в 1 клик со страницы подписки, улучшены виджеты, уведомления и автообновление.\n- Исправлены ошибки и повышена общая стабильность. Универсальный APK подходит для новых и старых Android-устройств.",
     "apk": {
-      "name": "Spaceray-1.0.19-arm64-v8a.apk",
-      "size": 22692052,
-      "downloads": 14,
-      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.19/Spaceray-1.0.19-arm64-v8a.apk",
-      "sha256": "a8a16bfeec482495f0bb625c16f6bc19d0e6d3c8d63394e77a08bbadbd682791"
+      "name": "Spaceray-1.1.0-universal.apk",
+      "size": 62054182,
+      "downloads": 0,
+      "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.1.0/Spaceray-1.1.0-universal.apk",
+      "sha256": "0a24576a37261839045ac1ba596b23f1c69e48fa09c9279679c21db011bbaf1c"
     },
-    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.19/SHA256SUMS.txt"
+    "checksums_url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.1.0/SHA256SUMS.txt"
   }
 }
