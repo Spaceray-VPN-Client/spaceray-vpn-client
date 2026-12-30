@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T21:24:04.734Z",
+  "generated_at": "2026-12-30T14:18:39.777Z",
   "repository": "Spaceray-VPN-Client/spaceray-vpn-client",
-  "total_downloads": 587,
+  "total_downloads": 607,
   "windows": {
     "tag": "win-v1.0.11",
     "version": "1.0.11",
@@ -12,14 +12,14 @@
     "installer": {
       "name": "SpacerayVPN-Setup-1.0.11.exe",
       "size": 145776364,
-      "downloads": 0,
+      "downloads": 4,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.11/SpacerayVPN-Setup-1.0.11.exe",
       "sha256": "0128d113273f44394790e1474c080fd2f87746a2a4bb7627188a7e36d9a33660"
     },
     "portable": {
       "name": "SpacerayVPN-1.0.11-win-x64.zip",
       "size": 191351977,
-      "downloads": 0,
+      "downloads": 2,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/win-v1.0.11/SpacerayVPN-1.0.11-win-x64.zip",
       "sha256": "78dd9452f908cb86e660eba783b820d7a4fffd7cf93d3fde45434b2d975653b3"
     },
@@ -35,7 +35,7 @@
     "apk": {
       "name": "Spaceray-1.0.19-arm64-v8a.apk",
       "size": 22692052,
-      "downloads": 7,
+      "downloads": 9,
       "url": "https://github.com/Spaceray-VPN-Client/spaceray-vpn-client/releases/download/android-v1.0.19/Spaceray-1.0.19-arm64-v8a.apk",
       "sha256": "a8a16bfeec482495f0bb625c16f6bc19d0e6d3c8d63394e77a08bbadbd682791"
     },

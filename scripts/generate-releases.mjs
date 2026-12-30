@@ -82,7 +82,9 @@ async function main() {
     const portableZip = assets.find(a => /\.zip$/i.test(String(a.name || '')))
       || assets.find(a => /\.exe$/i.test(String(a.name || '')) && a !== exeSetup);
     const shaAsset = assets.find(a => /sha256/i.test(String(a.name || '')));
-    const apkAsset = assets.find(a => /\.apk$/i.test(String(a.name || '')));
+    const apkAsset = assets.find(a => /universal.*\.apk$/i.test(String(a.name || '')))
+      || assets.find(a => /arm64-v8a.*\.apk$/i.test(String(a.name || '')))
+      || assets.find(a => /\.apk$/i.test(String(a.name || '')));
 
     if (!winRel && (/^win/i.test(tag) || exeSetup) && exeSetup) {
       const shaMap = await parseShaFile(shaAsset?.browser_download_url);
