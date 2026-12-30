@@ -1,11 +1,9 @@
 <p align="center">
-  <img src="./assets/icon.png" width="84" alt="Spaceray VPN" />
+  <img src="./assets/og-preview.png" alt="Spaceray VPN — Windows и Android" width="820" />
 </p>
 
-<h1 align="center">Spaceray VPN Client</h1>
-
 <p align="center">
-  Клиент для <strong>Windows</strong> и <strong>Android</strong> на базе <a href="https://github.com/XTLS/Xray-core">Xray-core</a>
+  Официальные клиенты для <strong>Windows</strong> и <strong>Android</strong> на базе <a href="https://github.com/XTLS/Xray-core">Xray-core</a>
 </p>
 
 <p align="center">
@@ -36,6 +34,10 @@
 
 ---
 
+<p align="center">
+  <img src="./assets/screenshots/showcase.png" alt="Spaceray VPN для Windows и Android" width="860" />
+</p>
+
 ## Spaceray VPN Client для Windows
 
 Клиент для Windows 10 / 11 (x64).
@@ -43,12 +45,6 @@
 - **Режимы TUN и Proxy:** можно пустить через VPN весь компьютер или только выбранные программы и игры.
 - **Панель в трее:** быстрое включение, таймер и смена локации без открытия главного окна.
 - **Восстановление сети:** сброс прокси, маршрутов и кэша DNS в один клик.
-
-<p align="center">
-  <img src="./assets/screenshots/windows-home.png" alt="Spaceray VPN для Windows" width="840" />
-</p>
-
----
 
 ## Spaceray VPN Client для Android
 
@@ -60,10 +56,6 @@
 - **Автоматизация:** авто-VPN при открытии выбранных приложений и автосон при выключенном экране.
 - **Проверка сервисов:** тест доступности YouTube, соцсетей и AI-сервисов прямо через VPN.
 - **Оформление и шторка:** темы, акцентные цвета, зимний режим и управление LTE / Wi-Fi из уведомления.
-
-<p align="center">
-  <img src="./assets/screenshots/android-home.png" alt="Spaceray VPN для Android" width="290" />
-</p>
 
 ---
 
